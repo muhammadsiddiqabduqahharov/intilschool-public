@@ -1,0 +1,8 @@
+{
+  "Ruxsat yo‘q.": ["Нет доступа.", "Access denied.", "Ruxsat joq."],
+  "Faol ustozni tanlang.": ["Выберите активного учителя.", "Select an active teacher.", "Belsendi muǵallimdi tańlań."],
+  "Ustozni tanlang va u dars beradigan 8–11-sinfdan oyiga 3 nafargacha o‘quvchini belgilang.": ["Выберите учителя и до 3 учеников в месяц из каждого 8–11 класса, в котором он преподаёт.", "Choose a teacher and up to 3 students per month from each grade 8–11 class they teach.", "Muǵallimdi tańlap, ol sabaq beretuǵın hár bir 8–11-klasstan ayına 3 oqıwshıǵa shekem belgileń."],
+  "Bu sinf uchun shu oyda: {count} / 3 ta tanlov.": ["Выбрано в этом классе за месяц: {count} / 3.", "Selections for this class this month: {count} / 3.", "Bul klass ushın usı ayda: {count} / 3 ta tańlaw."],
+  "Bu ustozga biriktirilgan 8–11-sinflarda faol o‘quvchilar topilmadi. Dars jadvalini tekshiring.": ["В закреплённых за учителем 8–11 классах нет активных учеников. Проверьте расписание.", "No active students were found in this teacher’s assigned grade 8–11 classes. Check the timetable.", "Bul muǵallimge biriktirilgen 8–11-klasslarda belsendi oqıwshılar tabılmadı. Sabaq kestesin tekseriń."],
+  "Shu oyda tanlangan o‘quvchilar": ["Ученики, выбранные в этом месяце", "Students selected this month", "Usı ayda tańlanǵan oqıwshılar"]
+}

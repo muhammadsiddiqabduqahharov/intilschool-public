@@ -1,0 +1,5 @@
+{
+ "beruvchi: {0}": ["выдал: {0}", "issued by: {0}", "bergen: {0}"],
+ "kiritgan: {0}": ["внёс: {0}", "submitted by: {0}", "kiritken: {0}"],
+ "raqami: {0}": ["номер: {0}", "number: {0}", "nomeri: {0}"]
+}

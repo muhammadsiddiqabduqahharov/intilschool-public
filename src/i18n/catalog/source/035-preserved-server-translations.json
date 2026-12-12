@@ -1,0 +1,567 @@
+{
+  "{0} ta tasdiqlangan sertifikat XP si yangi jadval bo‘yicha qayta hisoblandi.": [
+    "XP {0} подтверждённых сертификатов пересчитан по новой шкале.",
+    "XP of {0} verified certificates was recalculated with the new scale.",
+    "{0} tastıyıqlanǵan sertifikattıń XP ı jańa keste boyınsha qayta esaplandı."
+  ],
+  "{0}-soat jadvalda ishlatilgan. Avval shu darslarni ko‘chiring yoki darslar sonini kamaytirmang.": [
+    "Урок {0} используется в расписании. Сначала перенесите эти уроки или не уменьшайте количество уроков.",
+    "Period {0} is used in the timetable. First move these lessons or do not reduce the number of periods.",
+    "{0}-saat kestede qollanılǵan. Aldın bul sabaqlardı kóshiriń yamasa sabaqlar sanın kemeytpeń."
+  ],
+  "{count} ta akkaunt uchun yangi parol yaratildi.": [
+    "Созданы новые пароли для {count} аккаунтов.",
+    "New passwords created for {count} accounts.",
+    "{count} akkaunt ushın jańa parol jaratıldı."
+  ],
+  "{count} tasi bo‘sh": [
+    "без руководителя: {count}",
+    "{count} unassigned",
+    "{count} bos"
+  ],
+  "{holderName} · {title}. XP yangi sananing oyiga o‘tadi.": [
+    "{holderName} · {title}. XP перейдёт в месяц новой даты.",
+    "{holderName} · {title}. The XP moves to the month of the new date.",
+    "{holderName} · {title}. XP jańa sáneniń ayına ótedi."
+  ],
+  "{name} sinf rahbari": [
+    "Классный руководитель {name}",
+    "{name} class teacher",
+    "{name} klass basshısı"
+  ],
+  "{step} ga karrali bo‘lsin.": [
+    "должно быть кратно {step}.",
+    "must be a multiple of {step}.",
+    "{step} qa eselik bolsın."
+  ],
+  "{value} · avtomatik": [
+    "{value} · автоматически",
+    "{value} · automatic",
+    "{value} · avtomatikalıq"
+  ],
+  "{value} daqiqa": [
+    "{value} минут",
+    "{value} minutes",
+    "{value} minut"
+  ],
+  "{value}-sinflar": [
+    "{value} классы",
+    "Grades {value}",
+    "{value}-klasslar"
+  ],
+  "{value}-soat": [
+    "{value}-й урок",
+    "Period {value}",
+    "{value}-saat"
+  ],
+  "{value}-soatdan keyin": [
+    "после {value}-го урока",
+    "after period {value}",
+    "{value}-saattan keyin"
+  ],
+  "5 daqiqa": [
+    "5 минут",
+    "5 minutes",
+    "5 minut"
+  ],
+  "5–8-sinflar": [
+    "5–8 классы",
+    "Grades 5–8",
+    "5–8-klasslar"
+  ],
+  "9–11-sinflar": [
+    "9–11 классы",
+    "Grades 9–11",
+    "9–11-klasslar"
+  ],
+  "Administratorlar va super adminlar ro‘yxatga kirmaydi.": [
+    "Администраторы и супер-админы в список не входят.",
+    "Administrators and super admins are not included.",
+    "Administratorlar hám super adminler dizimge kirmeydi."
+  ],
+  "Amal qilish muddati yangi berilgan sanadan oldin bo‘lib qoladi.": [
+    "Срок действия окажется раньше новой даты выдачи.",
+    "The expiry date would fall before the new issue date.",
+    "Ámel etiw múddeti jańa berilgen sáneden aldın bolıp qaladı."
+  ],
+  "Amaldagi parolingiz noto‘g‘ri.": [
+    "Текущий пароль неверен.",
+    "Your current password is incorrect.",
+    "Ámeldegi parolıńız qáte."
+  ],
+  "Ball ≥": [
+    "Балл ≥",
+    "Score ≥",
+    "Ball ≥"
+  ],
+  "Ballni {0}–{1} oralig‘ida{2} kiriting.": [
+    "Введите балл в диапазоне {0}–{1}{2}.",
+    "Enter the score between {0} and {1}{2}.",
+    "Ballı {0}–{1} aralıǵında{2} kiritiń."
+  ],
+  "Ballni {min}–{max} oralig‘ida kiriting.": [
+    "Введите балл в диапазоне {min}–{max}.",
+    "Enter the score in the range {min}–{max}.",
+    "Ballı {min}–{max} aralıǵında kiritiń."
+  ],
+  "Barcha akkauntlar uchun login va yangi vaqtinchalik parollarni bitta faylda yuklab oling.": [
+    "Скачайте логины и новые временные пароли всех аккаунтов одним файлом.",
+    "Download the logins and new temporary passwords of all accounts in one file.",
+    "Barlıq akkauntlardıń login hám jańa waqtınsha parolların bir faylda júklep alıń."
+  ],
+  "Barcha fanlar": [
+    "Все предметы",
+    "All subjects",
+    "Barlıq pánler"
+  ],
+  "Barcha sinflar bir vaqtda boshlaydi. Oddiy tanaffus doim 5 daqiqa; katta tanaffus sinf guruhiga qarab belgilanadi.": [
+    "Все классы начинают одновременно. Обычная перемена всегда 5 минут; большая перемена определяется по группе классов.",
+    "All classes start at the same time. Regular breaks are always 5 minutes; the long break is set by class group.",
+    "Barlıq klasslar bir waqıtta baslaydı. Ápiwayı tánepis hárdayım 5 minut; úlken tánepis klass toparına qarap belgilenedi."
+  ],
+  "Berilgan sana o‘zgartirildi; XP shu oyga o‘tkazildi.": [
+    "Дата выдачи изменена; XP перенесён в этот месяц.",
+    "Issue date changed; the XP was moved to that month.",
+    "Berilgen sáne ózgertildi; XP usı ayǵa ótkerildi."
+  ],
+  "Berilgan sanani faqat super admin o‘zgartiradi.": [
+    "Дату выдачи может изменить только супер-админ.",
+    "Only a super admin can change the issue date.",
+    "Berilgen sáneni tek super admin ózgertedi."
+  ],
+  "Berilgan sanani o‘zgartirish": [
+    "Изменить дату выдачи",
+    "Change issue date",
+    "Berilgen sáneni ózgertiw"
+  ],
+  "Birinchi dars": [
+    "Первый урок",
+    "First lesson",
+    "Birinshi sabaq"
+  ],
+  "Bu amal identifikatori boshqa ro‘yxat uchun ishlatilgan. Oynani qayta oching.": [
+    "Этот идентификатор операции использован для другого списка. Откройте окно заново.",
+    "This operation id was used for another list. Reopen the window.",
+    "Bul ámel identifikatorı basqa dizim ushın paydalanılǵan. Aynanı qayta ashıń."
+  ],
+  "Bu sertifikat turi uchun XP jadvali mavjud emas.": [
+    "Для этого типа сертификата шкала XP отсутствует.",
+    "No XP scale exists for this certificate type.",
+    "Bul sertifikat túri ushın XP kestesi joq."
+  ],
+  "Bu sinflar guruhga biriktirilmagan: {0}": [
+    "Эти классы не привязаны к группе: {0}",
+    "These classes are not assigned to a group: {0}",
+    "Bul klasslar toparǵa biriktirilmegen: {0}"
+  ],
+  "Bu o‘quvchiga shu sertifikat uchun qo‘lda XP berilgan: “{0}”. Avval o‘sha yozuvni bekor qiling.": [
+    "Этому ученику уже вручную начислен XP за этот сертификат: «{0}». Сначала отмените эту запись.",
+    "This pupil already received manual XP for this certificate: “{0}”. Revoke that entry first.",
+    "Bul oqıwshıǵa usı sertifikat ushın qolda XP berilgen: “{0}”. Aldın sol jazıwdı biykar etiń."
+  ],
+  "Bo‘lim": [
+    "Раздел",
+    "Section",
+    "Bólim"
+  ],
+  "Dars davomiyligi": [
+    "Длительность урока",
+    "Lesson duration",
+    "Sabaq dawamlılıǵı"
+  ],
+  "Dars jadvalida darsi yo‘q": [
+    "Нет уроков в расписании",
+    "No lessons in the timetable",
+    "Sabaq kestesinde sabaǵı joq"
+  ],
+  "Dars o‘tadigan sinflar": [
+    "Классы, где ведёт уроки",
+    "Classes taught",
+    "Sabaq ótetuǵın klasslar"
+  ],
+  "Darslar bir kun ichida tugashi kerak.": [
+    "Уроки должны закончиться в течение одного дня.",
+    "Lessons must end within the same day.",
+    "Sabaqlar bir kún ishinde tamamlanıwı kerek."
+  ],
+  "Darslar soni": [
+    "Количество уроков",
+    "Number of lessons",
+    "Sabaqlar sanı"
+  ],
+  "Excel faylini yuklab olish": [
+    "Скачать файл Excel",
+    "Download Excel file",
+    "Excel faylın júklep alıw"
+  ],
+  "Fan biriktirilmagan": [
+    "Предмет не назначен",
+    "No subject assigned",
+    "Pán biriktirilmegen"
+  ],
+  "Fan bo‘yicha filtr": [
+    "Фильтр по предмету",
+    "Filter by subject",
+    "Pán boyınsha filtr"
+  ],
+  "Fan XP": [
+    "XP предмета",
+    "Subject XP",
+    "Pán XP"
+  ],
+  "Faqat tekshiruvdagi yoki tasdiqlangan sertifikat sanasini o‘zgartirish mumkin.": [
+    "Дату можно изменить только у сертификата на проверке или подтверждённого.",
+    "Only a pending or verified certificate's date can be changed.",
+    "Tek tekseriwdegi yamasa tastıyıqlanǵan sertifikat sánesin ózgertiw múmkin."
+  ],
+  "Faylni hozir yuklab oling yoki chop eting: oyna yopilgach parollarni qayta ko‘rib bo‘lmaydi.": [
+    "Скачайте или распечатайте файл сейчас: после закрытия окна пароли больше не показать.",
+    "Download or print the file now: the passwords cannot be shown again once this window is closed.",
+    "Fayldı házir júklep alıń yamasa basıp shıǵarıń: ayna jabılǵannan keyin parollardı qayta kórip bolmaydı."
+  ],
+  "Guruhga kiradigan sinflar": [
+    "Классы, входящие в группу",
+    "Classes in this group",
+    "Toparǵa kiretuǵın klasslar"
+  ],
+  "Haftalik darslar": [
+    "Уроков в неделю",
+    "Weekly lessons",
+    "Háptelik sabaqlar"
+  ],
+  "haftasiga {count} soat": [
+    "{count} ч в неделю",
+    "{count} lessons a week",
+    "háptesine {count} saat"
+  ],
+  "Hali kirmagan": [
+    "Ещё не входил",
+    "Has not signed in yet",
+    "Ele kirmegen"
+  ],
+  "Har bir dars davomiyligi": [
+    "Длительность каждого урока",
+    "Duration of each lesson",
+    "Hár bir sabaq dawamlılıǵı"
+  ],
+  "Har bir dars uchun davomiylik kiriting.": [
+    "Укажите длительность каждого урока.",
+    "Enter duration for each lesson.",
+    "Hár bir sabaq ushın dawamlılıqtı kiritiń."
+  ],
+  "Har bir sertifikat turi va darajasi uchun beriladigan standart XP miqdorlarini sozlang. O‘zgarishlar faqat yangi tasdiqlanadigan sertifikatlarga ta’sir qiladi.": [
+    "Настройте стандартные значения XP для каждого типа и уровня сертификата. Изменения действуют только на новые подтверждения.",
+    "Configure default XP amounts for each certificate type and level. Changes apply only to newly verified certificates.",
+    "Hár bir sertifikat túri hám dárejesi ushın beriletuǵın standart XP muǵdarın sazlań. Ózgerisler tek jańadan tastıyıqlanatuǵın sertifikatlarǵa tásir etedi."
+  ],
+  "Har kim birinchi kirishda parolini almashtiradi. Ro‘yxatni tarqatib bo‘lgach yo‘q qiling.": [
+    "Каждый меняет пароль при первом входе. После раздачи уничтожьте список.",
+    "Everyone changes their password at first sign-in. Destroy the list once it has been handed out.",
+    "Hár kim birinshi kiriwde parolın almastıradı. Dizimdi tarqatıp bolǵannan keyin joq etiń."
+  ],
+  "Har kim birinchi kirishda o‘z parolini almashtiradi.": [
+    "Каждый меняет свой пароль при первом входе.",
+    "Everyone changes their own password at first sign-in.",
+    "Hár kim birinshi kiriwde óz parolın almastıradı."
+  ],
+  "Ikkala sinf guruhi ham kiritilishi kerak.": [
+    "Необходимо указать обе группы классов.",
+    "Both class groups must be specified.",
+    "Hár eki klass toparı da kiritiliwi kerek."
+  ],
+  "Ism yoki fan bo‘yicha qidirish…": [
+    "Поиск по имени или предмету…",
+    "Search by name or subject…",
+    "At yamasa pán boyınsha izlew…"
+  ],
+  "Jadvalni saqlab bo‘lmadi.": [
+    "Не удалось сохранить расписание.",
+    "Failed to save the timetable.",
+    "Kesteni saqlap bolmadı."
+  ],
+  "Katta tanaffus": [
+    "Большая перемена",
+    "Long break",
+    "Úlken tánepis"
+  ],
+  "Katta tanaffus (daqiqa)": [
+    "Большая перемена (минут)",
+    "Long break (minutes)",
+    "Úlken tánepis (minut)"
+  ],
+  "Katta tanaffus oxirgi darsdan oldin bo‘lishi kerak.": [
+    "Большая перемена должна быть до последнего урока.",
+    "The long break must be before the last lesson.",
+    "Úlken tánepis sońǵı sabaqtan aldın bolıwı kerek."
+  ],
+  "Keyingi vaqtlar avtomatik siljiydi": [
+    "Последующее время сдвинется автоматически",
+    "Subsequent times shift automatically",
+    "Keyingi waqıtlar avtomatikalıq jıljıydı"
+  ],
+  "Kimlar uchun": [
+    "Для кого",
+    "For whom",
+    "Kimler ushın"
+  ],
+  "Kimlar uchun ekanini tanlang va parolingizni kiriting.": [
+    "Выберите, для кого, и введите свой пароль.",
+    "Choose who it is for and enter your password.",
+    "Kimler ushın ekenin tańlań hám parolıńızdı kirgiziń."
+  ],
+  "Login va parollar ({count} ta)": [
+    "Логины и пароли ({count})",
+    "Logins and passwords ({count})",
+    "Login hám parollar ({count})"
+  ],
+  "Login va parollarni tayyorlash": [
+    "Подготовить логины и пароли",
+    "Prepare logins and passwords",
+    "Login hám parollardı tayarlaw"
+  ],
+  "Milliy va xalqaro sertifikatlar": [
+    "Национальные и международные сертификаты",
+    "National and international certificates",
+    "Milliy hám xalıqaralıq sertifikatlar"
+  ],
+  "Moslashtirilgan": [
+    "Настроенный",
+    "Custom",
+    "Sazlanǵan"
+  ],
+  "Nechanchi soatdan keyin": [
+    "После какого урока",
+    "After which period",
+    "Neshinshi saattan keyin"
+  ],
+  "Oddiy tanaffus": [
+    "Обычная перемена",
+    "Regular break",
+    "Ápiwayı tánepis"
+  ],
+  "Ona tili XP": [
+    "XP родного языка",
+    "Native language XP",
+    "Ana tili XP"
+  ],
+  "Oraliq qo‘shish": [
+    "Добавить диапазон",
+    "Add band",
+    "Aralıq qosıw"
+  ],
+  "Oxirgi kirish: {date}": [
+    "Последний вход: {date}",
+    "Last sign-in: {date}",
+    "Aqırǵı kiriw: {date}"
+  ],
+  "Pedagoglar": [
+    "Педагоги",
+    "Teaching staff",
+    "Pedagoglar"
+  ],
+  "Qayta urinsangiz, yangi parol yaratilmaydi: allaqachon yaratilgan ro‘yxat qaytariladi.": [
+    "Повторная попытка не создаёт новых паролей: вернётся уже созданный список.",
+    "Retrying creates no new passwords: the list already issued is returned.",
+    "Qayta urınsańız, jańa parol jaratılmaydı: aldın jaratılǵan dizim qaytarıladı."
+  ],
+  "Qidirish": [
+    "Поиск",
+    "Search",
+    "Izlew"
+  ],
+  "Qidiruv yoki filtrni o‘zgartiring.": [
+    "Измените поиск или фильтр.",
+    "Change the search or the filter.",
+    "Izlewdi yamasa filtrdi ózgertiń."
+  ],
+  "Qo‘ng‘iroqlar jadvali saqlandi.": [
+    "Расписание звонков сохранено.",
+    "Bell schedule saved.",
+    "Qońırawlar kestesi saqlandı."
+  ],
+  "Qo‘ng‘iroqlar jadvali yangilandi": [
+    "Расписание звонков обновлено",
+    "Bell schedule updated",
+    "Qońırawlar kestesi jańalandı"
+  ],
+  "Qo‘ng‘iroqlar jadvalini tekshiring.": [
+    "Проверьте расписание звонков.",
+    "Check the bell schedule.",
+    "Qońırawlar kestesin tekseriń."
+  ],
+  "Qo‘ng‘iroqlar sozlamasini yuklab bo‘lmadi.": [
+    "Не удалось загрузить настройки звонков.",
+    "Failed to load bell settings.",
+    "Qońırawlar sazlawların júklep bolmadı."
+  ],
+  "Qo‘ng‘iroqlar va tanaffuslar": [
+    "Звонки и перемены",
+    "Bells and breaks",
+    "Qońırawlar hám tánepisler"
+  ],
+  "Ro‘yxat tayyorlanmadi. Qayta urinib ko‘ring.": [
+    "Список не подготовлен. Попробуйте ещё раз.",
+    "The list was not prepared. Try again.",
+    "Dizim tayarlanbadı. Qayta urınıp kóriń."
+  ],
+  "Sana saqlanmadi.": [
+    "Дата не сохранена.",
+    "The date was not saved.",
+    "Sáne saqlanbadı."
+  ],
+  "Sanani o‘zgartirish": [
+    "Изменить дату",
+    "Change date",
+    "Sáneni ózgertiw"
+  ],
+  "Saqlash va barcha darslarga qo‘llash": [
+    "Сохранить и применить ко всем урокам",
+    "Save and apply to all lessons",
+    "Saqlaw hám barlıq sabaqlarǵa qollanıw"
+  ],
+  "Sertifikat berilgan sanasi o‘zgartirildi": [
+    "Изменена дата выдачи сертификата",
+    "Certificate issue date changed",
+    "Sertifikattıń berilgen sánesi ózgertildi"
+  ],
+  "Sertifikat XP mezonlari o‘zgartirildi": [
+    "Шкала XP сертификатов обновлена",
+    "Certificate XP scale updated",
+    "Sertifikat XP kestesi jańalandı"
+  ],
+  "Sertifikatlar bo‘yicha XP mezonlari": [
+    "Критерии XP сертификатов",
+    "Certificate XP criteria",
+    "Sertifikatlar boyınsha XP ólshemleri"
+  ],
+  "Sinf rahbari biriktirilgan sinflar": [
+    "Классы с классным руководителем",
+    "Classes with a class teacher",
+    "Klass basshısı biriktirilgen klasslar"
+  ],
+  "Sinf rahbari: {classes}": [
+    "Классный руководитель: {classes}",
+    "Class teacher: {classes}",
+    "Klass basshısı: {classes}"
+  ],
+  "Sinf rahbarlari": [
+    "Классные руководители",
+    "Class teachers",
+    "Klass basshıları"
+  ],
+  "Sinflar ikki guruhda takrorlangan: {0}": [
+    "Классы дублируются в двух группах: {0}",
+    "Classes duplicated across two groups: {0}",
+    "Klasslar eki toparda tákirarlanǵan: {0}"
+  ],
+  "Standart": [
+    "Стандартный",
+    "Default",
+    "Standart"
+  ],
+  "Standartga qaytarish": [
+    "Сбросить к стандарту",
+    "Reset to default",
+    "Standartqa qaytarıw"
+  ],
+  "Tanlangan guruhda faol akkaunt yo‘q.": [
+    "В выбранной группе нет активных аккаунтов.",
+    "The selected group has no active accounts.",
+    "Tańlanǵan toparda aktiv akkaunt joq."
+  ],
+  "Tanlangan guruhdagi hammaning eski paroli shu zahoti ishlamay qoladi va ular tizimdan chiqariladi.": [
+    "Старые пароли всей выбранной группы сразу перестанут работать, а сеансы будут закрыты.",
+    "Everyone in the selected group loses their old password at once and is signed out.",
+    "Tańlanǵan topardaǵı hámmeniń eski parolı dárhal islemey qaladı hám olar sistemadan shıǵarıladı."
+  ],
+  "Tasdiqlash uchun parolingizni kiriting.": [
+    "Введите пароль для подтверждения.",
+    "Enter your password to confirm.",
+    "Tastıyıqlaw ushın parolıńızdı kirgiziń."
+  ],
+  "Tasdiqlash uchun o‘z parolingiz": [
+    "Ваш пароль для подтверждения",
+    "Your password, to confirm",
+    "Tastıyıqlaw ushın óz parolıńız"
+  ],
+  "Umumiy ball ({min}–{max})": [
+    "Общий балл ({min}–{max})",
+    "Total score ({min}–{max})",
+    "Ulıwma ball ({min}–{max})"
+  ],
+  "Ustoz topilmadi": [
+    "Учитель не найден",
+    "No teacher found",
+    "Ustaz tabılmadı"
+  ],
+  "Ustozlar yuklanmadi": [
+    "Не удалось загрузить учителей",
+    "Teachers could not be loaded",
+    "Ustazlar júklenbedi"
+  ],
+  "Ustozlar, ular o‘tadigan fanlar va sinflar hamda har bir sinfning sinf rahbari.": [
+    "Учителя, их предметы и классы, а также классный руководитель каждого класса.",
+    "Teachers, the subjects and classes they teach, and each class's class teacher.",
+    "Ustazlar, olar ótetuǵın pánler hám klasslar, sonday-aq hár bir klasstıń klass basshısı."
+  ],
+  "Xatolik yuz berdi.": [
+    "Произошла ошибка.",
+    "An error occurred.",
+    "Qátelik júz berdi."
+  ],
+  "XP jadvali saqlandi.": [
+    "Шкала XP сохранена.",
+    "XP scale saved.",
+    "XP kestesi saqlandı."
+  ],
+  "XP mezonlari": [
+    "Критерии XP",
+    "XP criteria",
+    "XP ólshemleri"
+  ],
+  "XP mezonlari yuklanmadi": [
+    "Критерии XP не загрузились",
+    "XP criteria could not be loaded",
+    "XP ólshemleri júklenbedi"
+  ],
+  "XP qoidasini tanlang": [
+    "Выберите правило XP",
+    "Select XP rule",
+    "XP qáydesin tańlań"
+  ],
+  "XP:": [
+    "XP:",
+    "XP:",
+    "XP:"
+  ],
+  "Yangi parollar yaratilsinmi?": [
+    "Создать новые пароли?",
+    "Create new passwords?",
+    "Jańa parollar jaratılsın ba?"
+  ],
+  "Yangi vaqtlar sinf yoki o‘qituvchi jadvalida to‘qnashuv hosil qildi.": [
+    "Новое время вызвало конфликт в расписании класса или учителя.",
+    "The new times created a conflict in class or teacher schedule.",
+    "Jańa waqıtlar klass yamasa muǵallim kestesinda soqlıǵısıw keltirip shıǵardı."
+  ],
+  "Yangi vaqtlar to‘garak jadvali bilan to‘qnashdi.": [
+    "Новое время конфликтует с расписанием кружков.",
+    "The new times conflict with club schedule.",
+    "Jańa waqıtlar dógerek kestesi menen soqlıǵıstı."
+  ],
+  "O‘qituvchi va ma’muriyat — login va parollar": [
+    "Учителя и администрация — логины и пароли",
+    "Teachers and administration — logins and passwords",
+    "Muǵallimler hám basqarma — login hám parollar"
+  ],
+  "O‘qituvchi va ma’muriyat loginlari": [
+    "Логины учителей и администрации",
+    "Teacher and administration logins",
+    "Muǵallim hám basqarma loginleri"
+  ],
+  "O‘qituvchi va ma’muriyatga yangi parollar berildi": [
+    "Учителям и администрации выданы новые пароли",
+    "New passwords issued to teachers and administration",
+    "Muǵallimler hám basqarmaǵa jańa parollar berildi"
+  ]
+}

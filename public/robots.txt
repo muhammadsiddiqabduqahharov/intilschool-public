@@ -1,0 +1,17 @@
+# INTILSCHOOL — https://intilschool.uz
+User-agent: *
+Allow: /
+Allow: /yangiliklar
+Allow: /ustozlar
+Allow: /reyting
+Allow: /dars-jadvali
+Allow: /togaraklar
+Disallow: /api/
+Disallow: /dashboard
+Disallow: /admin
+Disallow: /operations
+Disallow: /backups
+Disallow: /security
+Disallow: /change-password
+
+Sitemap: https://intilschool.uz/sitemap.xml

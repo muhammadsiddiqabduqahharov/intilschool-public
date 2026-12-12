@@ -1,0 +1,952 @@
+{
+ "Aniq fanlar": [
+  "Точные науки",
+  "Exact sciences",
+  "Anıq pánler"
+ ],
+ "Aniq fanlar va IT": [
+  "Точные науки и ИТ",
+  "Exact sciences and IT",
+  "Anıq pánler hám IT"
+ ],
+ "Aniq fanlar yo‘nalishi": [
+  "Направление точных наук",
+  "Exact sciences track",
+  "Anıq pánler baǵdarı"
+ ],
+ "API manzili topilmadi.": [
+  "Адрес API не найден.",
+  "API address not found.",
+  "API mánzili tabılmadı."
+ ],
+ "Ariza avval ko‘rib chiqilgan.": [
+  "Заявка уже рассмотрена.",
+  "The request has already been reviewed.",
+  "Arza aldın kórip shıǵılǵan."
+ ],
+ "Ariza ma’lumotlari yoki sanasini tekshiring.": [
+  "Проверьте данные заявки или дату.",
+  "Check the request details or date.",
+  "Arza maǵlıwmatların yamasa sánesin tekseriń."
+ ],
+ "Ariza topilmadi.": [
+  "Заявка не найдена.",
+  "Request not found.",
+  "Arza tabılmadı."
+ ],
+ "Ariza yuborildi. Tasdiqlanmaguncha XP berilmaydi.": [
+  "Заявка отправлена. XP не начисляется до подтверждения.",
+  "Request sent. No XP is given until it is approved.",
+  "Arza jiberildi. Tastıyıqlanbaǵansha XP berilmeydi."
+ ],
+ "Arxiv": [
+  "Архив",
+  "Archive",
+  "Arxiv"
+ ],
+ "Arxiv bo‘sh.": [
+  "Архив пуст.",
+  "The archive is empty.",
+  "Arxiv bos."
+ ],
+ "Arxivlangan": [
+  "Архивировано",
+  "Archived",
+  "Arxivlengen"
+ ],
+ "Arxivlangan akkauntlar ma’lumotlari saqlanadi va qayta faollashtirilishi mumkin.": [
+  "Данные архивированных учётных записей сохраняются, их можно снова активировать.",
+  "Archived accounts keep their data and can be reactivated.",
+  "Arxivlengen akkauntlar maǵlıwmatları saqlanadı hám qayta aktivlestiriliwi múmkin."
+ ],
+ "Asosiy ko‘rsatkichlar": [
+  "Основные показатели",
+  "Key indicators",
+  "Tiykarǵı kórsetkishler"
+ ],
+ "Asosiy ma’lumotlar": [
+  "Основные данные",
+  "Main details",
+  "Tiykarǵı maǵlıwmatlar"
+ ],
+ "Asosiy xavfsizlik va ma’lumot sifati tekshiruvlari muvaffaqiyatli.": [
+  "Основные проверки безопасности и качества данных пройдены.",
+  "The main security and data quality checks passed.",
+  "Tiykarǵı qáwipsizlik hám maǵlıwmat sapası tekseriwleri tabıslı."
+ ],
+ "Audit amallari hali mavjud emas.": [
+  "Действий в журнале аудита пока нет.",
+  "No audit entries yet.",
+  "Audit ámelleri ele joq."
+ ],
+ "Audit tarixining xavfsiz, maxfiy ma’lumotsiz ko‘rinishi": [
+  "Безопасное представление журнала аудита без конфиденциальных данных",
+  "A safe view of the audit history without confidential data",
+  "Audit tariyxınıń qáwipsiz, jasırın maǵlıwmatsız kórinisi"
+ ],
+ "Auditoriya oldida ishonch bilan so‘zlaydi.": [
+  "Уверенно выступает перед аудиторией.",
+  "Speaks confidently in front of an audience.",
+  "Auditoriya aldında isenim menen sóyleydi."
+ ],
+ "Authenticator kodi yoki tiklash kodini kiriting.": [
+  "Введите код аутентификатора или код восстановления.",
+  "Enter the authenticator code or a recovery code.",
+  "Authenticator kodın yamasa tiklew kodın kirgiziń."
+ ],
+ "Avtomatik himoya": [
+  "Автоматическая защита",
+  "Automatic protection",
+  "Avtomat qorǵaw"
+ ],
+ "Avval backup oling va tiklanishini tekshiring.": [
+  "Сначала сделайте резервную копию и проверьте её восстановление.",
+  "First make a backup and check that it restores.",
+  "Aldın backup alıń hám tikleniwin tekseriń."
+ ],
+ "Avval bu ustozning darslarini boshqa ustozga o‘tkazing va faol to‘garaklarini yangilang.": [
+  "Сначала передайте уроки этого учителя другому учителю и обновите его активные кружки.",
+  "First move this teacher's lessons to another teacher and update their active clubs.",
+  "Aldın bul muǵallimniń sabaqların basqa muǵallimge ótkiziń hám aktiv úyirmelerin jańalań."
+ ],
+ "Avval fanni tanlang": [
+  "Сначала выберите предмет",
+  "Choose a subject first",
+  "Aldın pándi tańlań"
+ ],
+ "Avval foydalanuvchini tanlang": [
+  "Сначала выберите пользователя",
+  "Choose a user first",
+  "Aldın paydalanıwshını tańlań"
+ ],
+ "Avval oxirgi 24 soatda recovery backup oling va alohida nusxada tiklanishini tekshiring.": [
+  "Сначала сделайте резервную копию для восстановления за последние 24 часа и проверьте её восстановление на отдельной копии.",
+  "First make a recovery backup within the last 24 hours and check that it restores on a separate copy.",
+  "Aldın sońǵı 24 saatta recovery backup alıń hám bólek nusqada tikleniwin tekseriń."
+ ],
+ "Avval sinfni tanlang": [
+  "Сначала выберите класс",
+  "Choose a class first",
+  "Aldın klastı tańlań"
+ ],
+ "Avval vaqtinchalik parolni almashtiring.": [
+  "Сначала смените временный пароль.",
+  "Change the temporary password first.",
+  "Aldın waqıtsha paroldi almastırıń."
+ ],
+ "Backup boshqaruvi": [
+  "Управление резервными копиями",
+  "Backup management",
+  "Backup basqarıwı"
+ ],
+ "Backup eskirgan": [
+  "Резервная копия устарела",
+  "The backup is out of date",
+  "Backup eskirgen"
+ ],
+ "Backup fayli paroli (eski shifrlanmagan fayl uchun bo‘sh)": [
+  "Пароль файла резервной копии (пусто для старого незашифрованного файла)",
+  "Backup file password (empty for an old unencrypted file)",
+  "Backup faylı paroli (eski shifrlanbaǵan fayl ushın bos)"
+ ],
+ "Backup hajmi noto‘g‘ri.": [
+  "Неверный размер резервной копии.",
+  "Invalid backup size.",
+  "Backup kólemi qáte."
+ ],
+ "Backup holati yuklanmadi": [
+  "Состояние резервных копий не загрузилось",
+  "Backup status did not load",
+  "Backup jaǵdayı júklenbedi"
+ ],
+ "Backup paroli kamida 12 belgidan iborat bo‘lsin.": [
+  "Пароль резервной копии должен содержать не менее 12 символов.",
+  "The backup password must be at least 12 characters.",
+  "Backup paroli keminde 12 belgiden ibarat bolsın."
+ ],
+ "Backup paroli noto‘g‘ri yoki fayl buzilgan.": [
+  "Неверный пароль резервной копии или файл повреждён.",
+  "Wrong backup password, or the file is damaged.",
+  "Backup paroli qáte yamasa fayl buzılǵan."
+ ],
+ "Backup qismi hajmi noto‘g‘ri.": [
+  "Неверный размер части резервной копии.",
+  "Invalid backup part size.",
+  "Backup bólimi kólemi qáte."
+ ],
+ "Backup qismi noto‘g‘ri.": [
+  "Неверная часть резервной копии.",
+  "Invalid backup part.",
+  "Backup bólimi qáte."
+ ],
+ "Backup qismi topilmadi.": [
+  "Часть резервной копии не найдена.",
+  "Backup part not found.",
+  "Backup bólimi tabılmadı."
+ ],
+ "Backup rasmlari bilan tiklandi. Texnik tanaffus holati saqlandi. admin login bilan qayta kiring.": [
+  "Восстановлено из резервной копии вместе с изображениями. Режим технических работ сохранён. Войдите снова под логином admin.",
+  "Restored from the backup with its images. Maintenance mode was kept. Sign in again with the admin login.",
+  "Backup súwretleri menen tiklendi. Texnikalıq tánepis jaǵdayı saqlandı. admin login menen qayta kiriń."
+ ],
+ "Backup so‘raldi": [
+  "Резервная копия запрошена",
+  "Backup requested",
+  "Backup soraldı"
+ ],
+ "Backup tanlandi. Tarkibi tiklashdan oldin serverda tekshiriladi.": [
+  "Резервная копия выбрана. Её содержимое проверяется на сервере перед восстановлением.",
+  "Backup selected. Its contents are checked on the server before restoring.",
+  "Backup tańlandı. Mazmunı tiklewden aldın serverde tekseriledi."
+ ],
+ "Backup tanlanmagan.": [
+  "Резервная копия не выбрана.",
+  "No backup selected.",
+  "Backup tańlanbaǵan."
+ ],
+ "Backup tanlash": [
+  "Выбрать резервную копию",
+  "Choose a backup",
+  "Backup tańlaw"
+ ],
+ "Backup tayyorlanmadi. Rasmlar mavjudligini va uzatish hajmini tekshiring.": [
+  "Резервная копия не подготовлена. Проверьте наличие изображений и объём передачи.",
+  "The backup was not prepared. Check that the images exist and the transfer size.",
+  "Backup tayarlanbadı. Súwretler barlıǵın hám uzatıw kólemin tekseriń."
+ ],
+ "Backup tekshirilgani, parol va tasdiq talab qilinadi.": [
+  "Требуются проверенная резервная копия, пароль и подтверждение.",
+  "A checked backup, a password and confirmation are required.",
+  "Backup tekserilgeni, parol hám tastıyıq talap etiledi."
+ ],
+ "Backup tiklandi": [
+  "Резервная копия восстановлена",
+  "Backup restored",
+  "Backup tiklendi"
+ ],
+ "Backup tiklanishini tekshirish": [
+  "Проверить восстановление резервной копии",
+  "Check that the backup restores",
+  "Backup tikleniwin tekseriw"
+ ],
+ "Backup tiklanmadi: fayl, bog‘lanishlar, jadval yoki admin ma’lumotlari noto‘g‘ri. Mavjud baza saqlandi.": [
+  "Резервная копия не восстановлена: файл, связи, расписание или данные администратора неверны. Текущая база сохранена.",
+  "The backup was not restored: the file, links, timetable or admin details are invalid. The current database was kept.",
+  "Backup tiklenbedi: fayl, baylanıslar, keste yamasa admin maǵlıwmatları qáte. Bar baza saqlandı."
+ ],
+ "Backup tiklanmadi.": [
+  "Резервная копия не восстановлена.",
+  "The backup was not restored.",
+  "Backup tiklenbedi."
+ ],
+ "Backup uzatishi topilmadi.": [
+  "Передача резервной копии не найдена.",
+  "Backup transfer not found.",
+  "Backup uzatıwı tabılmadı."
+ ],
+ "Backup uchun alohida parol (kamida 12 belgi)": [
+  "Отдельный пароль для резервной копии (не менее 12 символов)",
+  "A separate backup password (at least 12 characters)",
+  "Backup ushın bólek parol (keminde 12 belgi)"
+ ],
+ "Backup uchun rasm topilmadi:": [
+  "Для резервной копии не найдено изображение:",
+  "Image for the backup not found:",
+  "Backup ushın súwret tabılmadı:"
+ ],
+ "Backup va eksport": [
+  "Резервные копии и экспорт",
+  "Backup and export",
+  "Backup hám eksport"
+ ],
+ "Backup va tiklash": [
+  "Резервное копирование и восстановление",
+  "Backup and restore",
+  "Backup hám tiklew"
+ ],
+ "Backup yaratildi": [
+  "Резервная копия создана",
+  "Backup created",
+  "Backup jaratıldı"
+ ],
+ "Backup yaratilmadi.": [
+  "Резервная копия не создана.",
+  "The backup was not created.",
+  "Backup jaratılmadı."
+ ],
+ "Backupni tekshirish": [
+  "Проверить резервную копию",
+  "Check the backup",
+  "Backupti tekseriw"
+ ],
+ "Backupni tiklash": [
+  "Восстановить резервную копию",
+  "Restore the backup",
+  "Backupti tiklew"
+ ],
+ "Baho emas: dalilga asoslangan ko‘nikma kuzatuvi, qobiliyatlar xaritasi va tasdiqlangan sertifikatlar.": [
+  "Не оценки: наблюдение навыков на основе доказательств, карта способностей и подтверждённые сертификаты.",
+  "Not grades: evidence-based skill observation, an ability map and verified certificates.",
+  "Baha emes: dálilge tiykarlanǵan kónlikpe baqlawı, qábiletler kartası hám tastıyıqlanǵan sertifikatlar."
+ ],
+ "Ball, sabab va yutuqlar tarixi": [
+  "История баллов, причин и достижений",
+  "History of points, reasons and achievements",
+  "Ball, sebep hám jetiskenlikler tariyxı"
+ ],
+ "Barcha asosiy tizimlar barqaror": [
+  "Все основные системы работают стабильно",
+  "All main systems are stable",
+  "Barlıq tiykarǵı sistemalar turaqlı"
+ ],
+ "Barcha ma’lumotlarni saqlash": [
+  "Сохранить все данные",
+  "Save all details",
+  "Barlıq maǵlıwmatlardı saqlaw"
+ ],
+ "Barcha profil ma’lumotlari muvaffaqiyatli saqlandi.": [
+  "Все данные профиля успешно сохранены.",
+  "All profile details were saved.",
+  "Barlıq profil maǵlıwmatları tabıslı saqlandı."
+ ],
+ "Barcha profil ma’lumotlarini tahrirlash": [
+  "Редактировать все данные профиля",
+  "Edit all profile details",
+  "Barlıq profil maǵlıwmatların ózgertiw"
+ ],
+ "Barcha qurilmalardan chiqarish": [
+  "Выход на всех устройствах",
+  "Sign out on every device",
+  "Barlıq qurılmalardan shıǵarıw"
+ ],
+ "Barcha rollar": [
+  "Все роли",
+  "All roles",
+  "Barlıq roller"
+ ],
+ "Barcha sinf rahbarlarini o‘z sinfiga tayinlash": [
+  "Назначить всех классных руководителей их классам",
+  "Appoint every class teacher to their own class",
+  "Barlıq klass basshıların óz klasına tayınlaw"
+ ],
+ "Barcha sinflar": [
+  "Все классы",
+  "All classes",
+  "Barlıq klaslar"
+ ],
+ "Barcha sinflar uchun": [
+  "Для всех классов",
+  "For all classes",
+  "Barlıq klaslar ushın"
+ ],
+ "Barcha sinflar uchun ochiq": [
+  "Открыто для всех классов",
+  "Open to all classes",
+  "Barlıq klaslar ushın ashıq"
+ ],
+ "Barcha uchun": [
+  "Для всех",
+  "For everyone",
+  "Barlıǵı ushın"
+ ],
+ "Barcha yillar": [
+  "Все годы",
+  "All years",
+  "Barlıq jıllar"
+ ],
+ "Barcha yillar tarixi": [
+  "История за все годы",
+  "History of all years",
+  "Barlıq jıllar tariyxı"
+ ],
+ "Barcha yillarda": [
+  "За все годы",
+  "In all years",
+  "Barlıq jıllarda"
+ ],
+ "Barcha yutuqlar": [
+  "Все достижения",
+  "All achievements",
+  "Barlıq jetiskenlikler"
+ ],
+ "Barcha o‘quv yillari bo‘yicha: nima uchun, qancha XP, kim kiritgan va kim tasdiqlagan": [
+  "По всем учебным годам: за что, сколько XP, кто внёс и кто подтвердил",
+  "Across all academic years: what for, how much XP, who entered it and who approved it",
+  "Barlıq oqıw jılları boyınsha: ne ushın, qansha XP, kim kirgizgen hám kim tastıyıqlaǵan"
+ ],
+ "Barchasi": [
+  "Все",
+  "All",
+  "Barlıǵı"
+ ],
+ "Barchasi ({length})": [
+  "Все ({length})",
+  "All ({length})",
+  "Barlıǵı ({length})"
+ ],
+ "Batafsil izoh": [
+  "Подробный комментарий",
+  "Detailed comment",
+  "Tolıq túsindirme"
+ ],
+ "Batafsil o‘qish": [
+  "Читать далее",
+  "Read more",
+  "Tolıq oqıw"
+ ],
+ "Bekor qilgan: {value}{value2} — {revokeReason}": [
+  "Отменил: {value}{value2} — {revokeReason}",
+  "Revoked by: {value}{value2} — {revokeReason}",
+  "Biykar etken: {value}{value2} — {revokeReason}"
+ ],
+ "Bekor qilingan": [
+  "Отменено",
+  "Revoked",
+  "Biykar etilgen"
+ ],
+ "Bekor qilinmadi.": [
+  "Не отменено.",
+  "Not revoked.",
+  "Biykar etilmedi."
+ ],
+ "Bekor qilish": [
+  "Отмена",
+  "Cancel",
+  "Biykar etiw"
+ ],
+ "Bekor qilish sababini kamida {0} belgida yozing.": [
+  "Укажите причину отмены не менее чем в {0} символах.",
+  "Write the reason for revoking in at least {0} characters.",
+  "Biykar etiw sebebin keminde {0} belgide jazıń."
+ ],
+ "Belgilagan: {author}": [
+  "Отметил: {author}",
+  "Marked by: {author}",
+  "Belgilegen: {author}"
+ ],
+ "Belgilanmagan": [
+  "Не отмечено",
+  "Not marked",
+  "Belgilenbegen"
+ ],
+ "Belgilansa, kunlik davomat saqlanganda bu oy qayta hisoblanmaydi. Belgilanmasa, oy kunlik davomatdan avtomatik hisoblanadi.": [
+  "Если отмечено, этот месяц не пересчитывается при сохранении ежедневной посещаемости. Если не отмечено, месяц считается автоматически по ежедневной посещаемости.",
+  "If ticked, this month is not recalculated when daily attendance is saved. If not, the month is calculated automatically from daily attendance.",
+  "Belgilense, kúndelikli qatnasıw saqlanǵanda bul ay qayta esaplanbaydı. Belgilenbese, ay kúndelikli qatnasıwdan avtomat esaplanadı."
+ ],
+ "Belgilash": [
+  "Отметить",
+  "Mark",
+  "Belgilew"
+ ],
+ "Bergan tashkilot": [
+  "Выдавшая организация",
+  "Issuing organisation",
+  "Bergen shólkem"
+ ],
+ "Beriladigan XP": [
+  "Начисляемые XP",
+  "XP to give",
+  "Beriletuǵın XP"
+ ],
+ "Berilgan {xpAwarded} XP ham qaytarib olinadi.": [
+  "Начисленные {xpAwarded} XP тоже будут отозваны.",
+  "The {xpAwarded} XP given will be taken back too.",
+  "Berilgen {xpAwarded} XP da qaytarıp alınadı."
+ ],
+ "Berilgan sana": [
+  "Дата выдачи",
+  "Issue date",
+  "Berilgen sáne"
+ ],
+ "Berilgan sana kelajakda bo‘lishi mumkin emas.": [
+  "Дата выдачи не может быть в будущем.",
+  "The issue date cannot be in the future.",
+  "Berilgen sáne keleshekte bolıwı múmkin emes."
+ ],
+ "Berilgan sanani to‘g‘ri kiriting.": [
+  "Правильно укажите дату выдачи.",
+  "Enter a valid issue date.",
+  "Berilgen sáneni durıs kirgiziń."
+ ],
+ "Berilgan: {date}": [
+  "Выдан: {date}",
+  "Issued: {date}",
+  "Berilgen: {date}"
+ ],
+ "Bio": [
+  "О себе",
+  "Bio",
+  "Bio"
+ ],
+ "Biologiya": [
+  "Биология",
+  "Biology",
+  "Biologiya"
+ ],
+ "Bir vaqtda ko‘pi bilan 3 ta backup uzatish mumkin. Oldingisini yakunlang.": [
+  "Одновременно можно передавать не более 3 резервных копий. Завершите предыдущую.",
+  "At most 3 backup transfers can run at once. Finish the previous one.",
+  "Bir waqıtta kóbi menen 3 backup uzatıw múmkin. Aldınǵısın juwmaqlań."
+ ],
+ "Bir o‘quvchi takrorlangan.": [
+  "Ученик повторяется.",
+  "A student is repeated.",
+  "Bir oqıwshı qaytalanǵan."
+ ],
+ "Biriktirilgan fanlar": [
+  "Закреплённые предметы",
+  "Assigned subjects",
+  "Biriktirilgen pánler"
+ ],
+ "Biriktirilmagan": [
+  "Не назначен",
+  "Not assigned",
+  "Biriktirilmegen"
+ ],
+ "Birinchi administrator yaratildi.": [
+  "Первый администратор создан.",
+  "The first administrator has been created.",
+  "Birinshi administrator jaratıldı."
+ ],
+ "Birinchi administrator yaratildi. Endi login va parolingiz bilan kiring.": [
+  "Первый администратор создан. Теперь войдите со своим логином и паролем.",
+  "The first administrator has been created. Now sign in with your login and password.",
+  "Birinshi administrator jaratıldı. Endi login hám parolıńız benen kiriń."
+ ],
+ "Birinchi jamoa a’zosini qo‘shing. Barcha qo‘shimcha maydonlar ixtiyoriy.": [
+  "Добавьте первого участника команды. Все дополнительные поля необязательны.",
+  "Add the first team member. All extra fields are optional.",
+  "Birinshi komanda aǵzasın qosıń. Barlıq qosımsha maydanlar mindetli emes."
+ ],
+ "Birinchi to‘garakni qo‘shing. Ustozlar va kunlar bo‘yicha to‘qnashuvlar avtomatik tekshiriladi.": [
+  "Добавьте первый кружок. Пересечения по учителям и дням проверяются автоматически.",
+  "Add the first club. Clashes by teacher and day are checked automatically.",
+  "Birinshi úyirmeni qosıń. Muǵallimler hám kúnler boyınsha soqlıǵısıwlar avtomat tekseriledi."
+ ],
+ "Birinchi yangilik yoki e’lonni yarating.": [
+  "Создайте первую новость или объявление.",
+  "Create the first news item or announcement.",
+  "Birinshi jańalıq yamasa daǵazanı jaratıń."
+ ],
+ "Bitiruvchi": [
+  "Выпускник",
+  "Graduate",
+  "Pitkeriwshi"
+ ],
+ "Bitta o‘quvchi ro‘yxatda ikki marta bo‘lishi mumkin emas.": [
+  "Один ученик не может быть в списке дважды.",
+  "One student cannot be on the list twice.",
+  "Bir oqıwshı dizimde eki ret bolıwı múmkin emes."
+ ],
+ "Bizning jamoa": [
+  "Наша команда",
+  "Our team",
+  "Bizdiń komanda"
+ ],
+ "Bosqich va o‘rin": [
+  "Этап и место",
+  "Stage and place",
+  "Basqısh hám orın"
+ ],
+ "Bog‘liq sertifikat ham bekor qilinadi.": [
+  "Связанный сертификат тоже будет отменён.",
+  "The linked certificate will be revoked too.",
+  "Baylanıslı sertifikat ta biykar etiledi."
+ ],
+ "Bosh Administrator": [
+  "Главный администратор",
+  "Chief administrator",
+  "Bas administrator"
+ ],
+ "Bosh administrator logini admin bo‘lishi kerak.": [
+  "Логин главного администратора должен быть admin.",
+  "The chief administrator's login must be admin.",
+  "Bas administrator logini admin bolıwı kerek."
+ ],
+ "Bosh adminning admin logini, roli va faol holati o‘zgartirilmaydi.": [
+  "Логин admin, роль и активный статус главного администратора не меняются.",
+  "The chief admin's admin login, role and active status cannot be changed.",
+  "Bas adminniń admin logini, roli hám aktiv jaǵdayı ózgertilmeydi."
+ ],
+ "Bosh hisobchi": [
+  "Главный бухгалтер",
+  "Chief accountant",
+  "Bas buxgalter"
+ ],
+ "Boshlangan: {date}": [
+  "Начато: {date}",
+  "Started: {date}",
+  "Baslanǵan: {date}"
+ ],
+ "Boshlanish vaqti": [
+  "Время начала",
+  "Start time",
+  "Baslanıw waqtı"
+ ],
+ "Boshlanish vaqti *": [
+  "Время начала *",
+  "Start time *",
+  "Baslanıw waqtı *"
+ ],
+ "Boshlang‘ich": [
+  "Начальный",
+  "Beginner",
+  "Baslanǵısh"
+ ],
+ "Boshlang‘ich sozlash kaliti noto‘g‘ri.": [
+  "Неверный ключ начальной настройки.",
+  "The initial setup key is wrong.",
+  "Baslanǵısh sazlaw gilti qáte."
+ ],
+ "Boshqa": [
+  "Другое",
+  "Other",
+  "Basqa"
+ ],
+ "Boshqa barcha qurilmalardan chiqish": [
+  "Выйти на всех других устройствах",
+  "Sign out on all other devices",
+  "Basqa barlıq qurılmalardan shıǵıw"
+ ],
+ "Boshqa lavozim": [
+  "Другая должность",
+  "Other position",
+  "Basqa lawazım"
+ ],
+ "Boshqa lavozim nomi": [
+  "Название другой должности",
+  "Name of the other position",
+  "Basqa lawazım atı"
+ ],
+ "Boshqa rasm tanlash": [
+  "Выбрать другое изображение",
+  "Choose another image",
+  "Basqa súwret tańlaw"
+ ],
+ "Boshqa sertifikat": [
+  "Другой сертификат",
+  "Other certificate",
+  "Basqa sertifikat"
+ ],
+ "Boshqa so‘rov identifikatoridan foydalaning.": [
+  "Используйте другой идентификатор запроса.",
+  "Use a different request identifier.",
+  "Basqa soraw identifikatorın qollanıń."
+ ],
+ "Boshqaruv modullari": [
+  "Модули управления",
+  "Management modules",
+  "Basqarıw modulleri"
+ ],
+ "Brauzer rasmni qayta ishlay olmadi.": [
+  "Браузер не смог обработать изображение.",
+  "The browser could not process the image.",
+  "Brauzer súwretti qayta isley almadı."
+ ],
+ "Breadcrumb": [
+  "Навигационная цепочка",
+  "Breadcrumb",
+  "Navigaciya jolı"
+ ],
+ "Bu admin akkaunti uchun amal ruxsat etilmagan. Administratorlarni faqat admin loginli bosh admin o‘chiradi.": [
+  "Это действие не разрешено для этой учётной записи администратора. Администраторов удаляет только главный администратор с логином admin.",
+  "This action is not allowed for this admin account. Only the chief admin with the admin login deletes administrators.",
+  "Bul admin akkauntı ushın ámel ruxsat etilmegen. Administratorlardı tek admin loginli bas admin óshiredi."
+ ],
+ "Bu amal joriy ma’lumotlarni tanlangan backup holatiga qaytaradi.": [
+  "Это действие вернёт текущие данные к состоянию выбранной резервной копии.",
+  "This returns the current data to the state of the chosen backup.",
+  "Bul ámel ámeldegi maǵlıwmatlardı tańlanǵan backup jaǵdayına qaytaradı."
+ ],
+ "Bu amal ruxsat etilmagan.": [
+  "Это действие не разрешено.",
+  "This action is not allowed.",
+  "Bul ámel ruxsat etilmegen."
+ ],
+ "Bu amal uchun ruxsatingiz yo‘q.": [
+  "У вас нет прав на это действие.",
+  "You do not have permission for this action.",
+  "Bul ámel ushın ruxsatıńız joq."
+ ],
+ "Bu bo‘lim uchun migratsiya hali qo‘llanmagan. Avval backup va alohida sinov talab qilinadi.": [
+  "Миграция для этого раздела ещё не применена. Сначала нужны резервная копия и отдельная проверка.",
+  "The migration for this section has not been applied yet. A backup and a separate test are needed first.",
+  "Bul bólim ushın migraciya ele qollanılmaǵan. Aldın backup hám bólek sınaq talap etiledi."
+ ],
+ "Bu dars uchun o‘quvchilar ro‘yxati bo‘sh.": [
+  "Список учеников этого урока пуст.",
+  "The student list for this lesson is empty.",
+  "Bul sabaq ushın oqıwshılar dizimi bos."
+ ],
+ "Bu darsning davomati yoki o‘rinbosarlik tarixi bor. Darsni tahrirlang; tarixni o‘chirish mumkin emas.": [
+  "У этого урока есть история посещаемости или замен. Редактируйте урок; удалить историю нельзя.",
+  "This lesson has attendance or substitution history. Edit the lesson; the history cannot be deleted.",
+  "Bul sabaqtıń qatnasıw yamasa orınbasarlıq tariyxı bar. Sabaqtı ózgertiń; tariyxtı óshiriw múmkin emes."
+ ],
+ "Bu davr uchun maktab TOP-{CONDUCT_SCHOOL_LIMIT} hali e’lon qilinmagan.": [
+  "Школьный ТОП-{CONDUCT_SCHOOL_LIMIT} за этот период ещё не объявлен.",
+  "The school TOP-{CONDUCT_SCHOOL_LIMIT} for this period has not been announced yet.",
+  "Bul dáwir ushın mektep TOP-{CONDUCT_SCHOOL_LIMIT} ele járiyalanbaǵan."
+ ],
+ "Bu davr uchun ro‘yxatni butunlay tozalaysizmi?": [
+  "Полностью очистить список за этот период?",
+  "Clear the list for this period completely?",
+  "Bul dáwir ushın dizimdi tolıq tazalaysız ba?"
+ ],
+ "Bu davrda e’tirof mavjud emas": [
+  "За этот период признаний нет",
+  "No recognition in this period",
+  "Bul dáwirde tanıw joq"
+ ],
+ "Bu davrda e’tirof yo‘q": [
+  "За этот период признаний нет",
+  "No recognition in this period",
+  "Bul dáwirde tanıw joq"
+ ],
+ "Bu fan nofaol. Avval fanlar bo‘limida uni faollashtiring.": [
+  "Этот предмет неактивен. Сначала активируйте его в разделе предметов.",
+  "This subject is inactive. Activate it in the subjects section first.",
+  "Bul pán aktiv emes. Aldın pánler bóliminde onı aktivlestiriń."
+ ],
+ "Bu fan tanlangan o‘qituvchiga biriktirilmagan.": [
+  "Этот предмет не закреплён за выбранным учителем.",
+  "This subject is not assigned to the chosen teacher.",
+  "Bul pán tańlanǵan muǵallimge biriktirilmegen."
+ ],
+ "Bu fanga biriktirilgan faol ustoz yo‘q.": [
+  "За этим предметом не закреплён ни один активный учитель.",
+  "No active teacher is assigned to this subject.",
+  "Bul pánge biriktirilgen aktiv muǵallim joq."
+ ],
+ "Bu faylda login hashlar mavjud. Xavfsizlik uchun amaldagi admin parolini qayta tasdiqlang.": [
+  "В этом файле есть хеши логинов. В целях безопасности повторно подтвердите текущий пароль администратора.",
+  "This file contains login hashes. For security, confirm the current admin password again.",
+  "Bul faylda login hashları bar. Qáwipsizlik ushın ámeldegi admin parolin qayta tastıyıqlań."
+ ],
+ "Bu foydalanuvchi jadvalda ishlatilgan; avval bog‘lanishlarni yangilang.": [
+  "Этот пользователь используется в расписании; сначала обновите связи.",
+  "This user is used in the timetable; update the links first.",
+  "Bul paydalanıwshı kestede qollanılǵan; aldın baylanıslardı jańalań."
+ ],
+ "Bu foydalanuvchilar ilk kirishda parolini almashtirishi kerak.": [
+  "Эти пользователи должны сменить пароль при первом входе.",
+  "These users must change their password at first sign-in.",
+  "Bul paydalanıwshılar birinshi kiriwde parolin almastırıwı kerek."
+ ],
+ "Bu kunga darslar kiritilmagan.": [
+  "На этот день уроков нет.",
+  "No lessons on this day.",
+  "Bul kúnge sabaqlar kirgizilmegen."
+ ],
+ "Bu login yoki o‘quvchi kodi allaqachon mavjud.": [
+  "Такой логин или код ученика уже существует.",
+  "This login or student code already exists.",
+  "Bul login yamasa oqıwshı kodı aldınnan bar."
+ ],
+ "Bu manzil uchun so‘rov usuli ruxsat etilmagan.": [
+  "Этот метод запроса не разрешён для этого адреса.",
+  "This request method is not allowed for this address.",
+  "Bul mánzil ushın soraw usılı ruxsat etilmegen."
+ ],
+ "Bu ro‘yxat ustoz va ma’muriyat uchun.": [
+  "Этот список предназначен для учителей и администрации.",
+  "This list is for teachers and management.",
+  "Bul dizim muǵallim hám basqarma ushın."
+ ],
+ "Bu sahifa shaxsiy: siz boshqa o‘qituvchilarning natijalarini, ular esa siznikini ko‘ra olmaydi. Taqdirlash huquqi direktor va tizim administratorida.": [
+  "Эта страница личная: вы не видите результаты других учителей, а они — ваши. Право награждать есть у директора и системного администратора.",
+  "This page is private: you cannot see other teachers' results, and they cannot see yours. The director and system administrator give awards.",
+  "Bul bet jeke: siz basqa muǵallimlerdiń nátiyjelerin, olar bolsa sizikin kóre almaydı. Sıylıqlaw huqıǵı direktor hám sistema administratorında."
+ ],
+ "Bu sana uchun davomat hali belgilanmagan.": [
+  "Посещаемость на эту дату ещё не отмечена.",
+  "Attendance for this date has not been marked yet.",
+  "Bul sáne ushın qatnasıw ele belgilenbegen."
+ ],
+ "Bu sertifikat (ID raqami bilan) allaqachon kiritilgan.": [
+  "Этот сертификат (с таким номером) уже внесён.",
+  "This certificate (with this number) has already been entered.",
+  "Bul sertifikat (ID nomeri menen) aldınnan kirgizilgen."
+ ],
+ "Bu sertifikat (shu tur, sana va natija) allaqachon kiritilgan.": [
+  "Этот сертификат (тот же тип, дата и результат) уже внесён.",
+  "This certificate (same type, date and result) has already been entered.",
+  "Bul sertifikat (usı túr, sáne hám nátiyje) aldınnan kirgizilgen."
+ ],
+ "Bu sinf ushbu o‘quv yilida allaqachon mavjud.": [
+  "Этот класс уже есть в этом учебном году.",
+  "This class already exists in this academic year.",
+  "Bul klass usı oqıw jılında aldınnan bar."
+ ],
+ "Bu sinf uchun nominatsiya belgilash huquqi sizga berilmagan.": [
+  "Вам не дано право отмечать номинации для этого класса.",
+  "You have not been given the right to mark nominations for this class.",
+  "Bul klass ushın nominaciya belgilew huqıǵı sizge berilmegen."
+ ],
+ "Bu sinf uchun oylik 3 ta Teacher’s Choice limiti to‘lgan.": [
+  "Месячный лимит из 3 Teacher’s Choice для этого класса исчерпан.",
+  "This class has used its monthly limit of 3 Teacher’s Choice awards.",
+  "Bul klass ushın aylıq 3 Teacher’s Choice limiti tolǵan."
+ ],
+ "Bu sinfda faol o‘quvchi topilmadi.": [
+  "В этом классе нет активных учеников.",
+  "No active students in this class.",
+  "Bul klasta aktiv oqıwshı tabılmadı."
+ ],
+ "Bu sinfga hali faol o‘quvchi biriktirilmagan.": [
+  "В этот класс ещё не зачислены активные ученики.",
+  "No active students are in this class yet.",
+  "Bul klasqa ele aktiv oqıwshı biriktirilmegen."
+ ],
+ "Bu tur ustozlar uchun.": [
+  "Этот тип для учителей.",
+  "This type is for teachers.",
+  "Bul túr muǵallimler ushın."
+ ],
+ "Bu tur o‘quvchilar uchun.": [
+  "Этот тип для учеников.",
+  "This type is for students.",
+  "Bul túr oqıwshılar ushın."
+ ],
+ "Bu ustoz XP’si o‘quvchi natijasiga bog‘langan. Uni o‘quvchining asosiy yutug‘ini bekor qilish orqali boshqaring.": [
+  "XP этого учителя связаны с результатом ученика. Управляйте ими через отмену основного достижения ученика.",
+  "This teacher's XP is linked to a student's result. Manage it by revoking the student's main achievement.",
+  "Bul muǵallim XP-ı oqıwshı nátiyjesine baylanıslı. Onı oqıwshınıń tiykarǵı jetiskenligin biykar etiw arqalı basqarıń."
+ ],
+ "Bu vaqtda sinf yoki o‘qituvchining boshqa darsi bor.": [
+  "В это время у класса или учителя есть другой урок.",
+  "The class or the teacher has another lesson at this time.",
+  "Bul waqıtta klass yamasa muǵallimniń basqa sabaǵı bar."
+ ],
+ "Bu vaqtda sinf yoki o‘qituvchining to‘garak mashg‘uloti bor.": [
+  "В это время у класса или учителя есть занятие кружка.",
+  "The class or the teacher has a club session at this time.",
+  "Bul waqıtta klass yamasa muǵallimniń úyirme sabaǵı bar."
+ ],
+ "Bu vaqtda tanlangan sinf yoki ustozning boshqa darsi/to‘garagi bor.": [
+  "В это время у выбранного класса или учителя есть другой урок или кружок.",
+  "The chosen class or teacher has another lesson or club at this time.",
+  "Bul waqıtta tańlanǵan klass yamasa muǵallimniń basqa sabaǵı/úyirmesi bar."
+ ],
+ "Bu XP allaqachon bekor qilingan.": [
+  "Эти XP уже отменены.",
+  "This XP has already been revoked.",
+  "Bul XP aldınnan biykar etilgen."
+ ],
+ "Bu yil XP kiritilmagan": [
+  "В этом году XP не вносились",
+  "No XP entered this year",
+  "Bul jılı XP kirgizilmegen"
+ ],
+ "Bu yil yutuq kiritilmagan": [
+  "В этом году достижения не вносились",
+  "No achievements entered this year",
+  "Bul jılı jetiskenlik kirgizilmegen"
+ ],
+ "Bu yuborish identifikatori boshqa yutuq uchun ishlatilgan. Oynani qayta oching.": [
+  "Этот идентификатор отправки уже использован для другого достижения. Откройте окно заново.",
+  "This submission ID was used for another achievement. Reopen the window.",
+  "Bul jiberiw identifikatorı basqa jetiskenlik ushın qollanılǵan. Aynanı qayta ashıń."
+ ],
+ "Bu o‘qituvchi dars yoki to‘garak jadvalida ishlatilgan. Avval mashg‘ulotlarni boshqa o‘qituvchiga o‘tkazing.": [
+  "Этот учитель используется в расписании уроков или кружков. Сначала передайте занятия другому учителю.",
+  "This teacher is used in the lesson or club timetable. Move the sessions to another teacher first.",
+  "Bul muǵallim sabaq yamasa úyirme kestesinde qollanılǵan. Aldın sabaqlardı basqa muǵallimge ótkiziń."
+ ],
+ "Bu o‘quv yili avval yakunlangan.": [
+  "Этот учебный год уже завершён.",
+  "This academic year has already been closed.",
+  "Bul oqıw jılı aldınnan juwmaqlanǵan."
+ ],
+ "Bu o‘quvchi uchun ariza yubora olmaysiz.": [
+  "Вы не можете отправить заявку для этого ученика.",
+  "You cannot send a request for this student.",
+  "Bul oqıwshı ushın arza jibere almaysız."
+ ],
+ "Bu o‘quvchi shu davrda boshqa sinf ro‘yxatida turibdi.": [
+  "В этот период этот ученик числится в списке другого класса.",
+  "In this period this student is on another class's list.",
+  "Bul oqıwshı usı dáwirde basqa klass diziminde tur."
+ ],
+ "Bu o‘quvchi shu oyda allaqachon tanlangan.": [
+  "Этот ученик уже выбран в этом месяце.",
+  "This student has already been chosen this month.",
+  "Bul oqıwshı usı ayda aldınnan tańlanǵan."
+ ],
+ "Bugun": [
+  "Сегодня",
+  "Today",
+  "Búgin"
+ ],
+ "Bugungi darslar, davomat, o‘rinbosarlik va murojaatlar bitta joyda.": [
+  "Сегодняшние уроки, посещаемость, замены и обращения в одном месте.",
+  "Today's lessons, attendance, substitutions and requests in one place.",
+  "Búgingi sabaqlar, qatnasıw, orınbasarlıq hám múrájátlar bir jerde."
+ ],
+ "Butun bazani almashtirishni faqat bosh admin bajaradi.": [
+  "Заменить всю базу может только главный администратор.",
+  "Only the chief administrator can replace the whole database.",
+  "Pútkil bazanı almastırıwdı tek bas admin orınlaydı."
+ ],
+ "Butun bazani tiklashni faqat admin loginli bosh admin bajaradi.": [
+  "Восстановить всю базу может только главный администратор с логином admin.",
+  "Only the chief admin with the admin login can restore the whole database.",
+  "Pútkil bazanı tiklewdi tek admin loginli bas admin orınlaydı."
+ ],
+ "Butun maktab": [
+  "Вся школа",
+  "The whole school",
+  "Pútkil mektep"
+ ],
+ "Bo‘lim hozircha ishlamayapti": [
+  "Раздел пока не работает",
+  "This section is not working yet",
+  "Bólim házirshe islemey tur"
+ ],
+ "Bo‘limlar": [
+  "Разделы",
+  "Sections",
+  "Bólimler"
+ ],
+ "Bo‘sh qoldirilsa: {suggestedExpiry}": [
+  "Если оставить пустым: {suggestedExpiry}",
+  "If left empty: {suggestedExpiry}",
+  "Bos qaldırılsa: {suggestedExpiry}"
+ ],
+ "Bo‘sh qoldirilsa: muddatsiz": [
+  "Если оставить пустым: бессрочно",
+  "If left empty: no expiry",
+  "Bos qaldırılsa: múddetsiz"
+ ],
+ "CEFR (ingliz tili, multilevel)": [
+  "CEFR (английский язык, multilevel)",
+  "CEFR (English, multilevel)",
+  "CEFR (inglis tili, multilevel)"
+ ],
+ "CEFR B1": [
+  "CEFR B1",
+  "CEFR B1",
+  "CEFR B1"
+ ],
+ "CEFR B2": [
+  "CEFR B2",
+  "CEFR B2",
+  "CEFR B2"
+ ],
+ "CEFR C1": [
+  "CEFR C1",
+  "CEFR C1",
+  "CEFR C1"
+ ],
+ "Close": [
+  "Закрыть",
+  "Close",
+  "Jabıw"
+ ],
+ "Command Palette": [
+  "Палитра команд",
+  "Command palette",
+  "Buyrıqlar paneli"
+ ]
+}

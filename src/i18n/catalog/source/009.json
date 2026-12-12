@@ -1,0 +1,962 @@
+{
+ "Xo‘jalik ishlari bo‘yicha direktor o‘rinbosari": [
+  "Заместитель директора по хозяйственной части",
+  "Deputy director for facilities",
+  "Xojalıq isleri boyınsha direktor orınbasarı"
+ ],
+ "Yagona maktab sozlamalari": [
+  "Единые настройки школы",
+  "School settings",
+  "Birden-bir mektep sazlamaları"
+ ],
+ "Yakunlangan o‘quv yillari": [
+  "Завершённые учебные годы",
+  "Closed academic years",
+  "Juwmaqlanǵan oqıw jılları"
+ ],
+ "Yangi akkaunt yaratildi.": [
+  "Новая учётная запись создана.",
+  "New account created.",
+  "Jańa akkaunt jaratıldı."
+ ],
+ "Yangi e’lon qilingan epizodlar tez orada chiqadi.": [
+  "Новые выпуски скоро появятся.",
+  "New episodes are coming soon.",
+  "Jańa járiyalanǵan epizodlar tez arada shıǵadı."
+ ],
+ "Yangi fan": [
+  "Новый предмет",
+  "New subject",
+  "Jańa pán"
+ ],
+ "Yangi foydalanuvchi": [
+  "Новый пользователь",
+  "New user",
+  "Jańa paydalanıwshı"
+ ],
+ "Yangi murojaat": [
+  "Новое обращение",
+  "New request",
+  "Jańa múráját"
+ ],
+ "Yangi oy fani e’lon qilindi.": [
+  "Объявлен новый предмет месяца.",
+  "The new subject of the month was announced.",
+  "Jańa ay páni járiyalandı."
+ ],
+ "Yangi oy fanini e’lon qilishdan oldin oldingi oy g‘olibini tanlang.": [
+  "Перед объявлением нового предмета месяца выберите победителя прошлого месяца.",
+  "Choose last month's winner before announcing the new subject of the month.",
+  "Jańa ay pánin járiyalawdan aldın aldınǵı ay jeńimpazın tańlań."
+ ],
+ "Yangi oy uchun faol fan tanlang.": [
+  "Выберите активный предмет на новый месяц.",
+  "Choose an active subject for the new month.",
+  "Jańa ay ushın aktiv pán tańlań."
+ ],
+ "Yangi parol": [
+  "Новый пароль",
+  "New password",
+  "Jańa parol"
+ ],
+ "Yangi parol avvalgisidan farq qilishi kerak.": [
+  "Новый пароль должен отличаться от прежнего.",
+  "The new password must differ from the old one.",
+  "Jańa parol aldınǵısınan parıq qılıwı kerek."
+ ],
+ "Yangi parol berilsa, o‘quvchi keyingi kirishda uni almashtiradi.": [
+  "Если задан новый пароль, ученик сменит его при следующем входе.",
+  "If a new password is set, the student changes it at their next sign-in.",
+  "Jańa parol berilse, oqıwshı keyingi kiriwde onı almastıradı."
+ ],
+ "Yangi parol o‘rnatildi.": [
+  "Новый пароль установлен.",
+  "New password set.",
+  "Jańa parol ornatıldı."
+ ],
+ "Yangi parolni saqlash": [
+  "Сохранить новый пароль",
+  "Save new password",
+  "Jańa paroldi saqlaw"
+ ],
+ "Yangi parolni takrorlang": [
+  "Повторите новый пароль",
+  "Repeat the new password",
+  "Jańa paroldi qaytalań"
+ ],
+ "Yangi podcast qo‘shib, unga havola va o‘z rasmingizni yuklang.": [
+  "Добавьте новый подкаст, ссылку на него и своё изображение.",
+  "Add a new podcast with its link and your own image.",
+  "Jańa podcast qosıp, oǵan silteme hám óz súwretińizdi júkleń."
+ ],
+ "Yangi podcast qo‘shish": [
+  "Добавить новый подкаст",
+  "Add a new podcast",
+  "Jańa podcast qosıw"
+ ],
+ "Yangi sinf": [
+  "Новый класс",
+  "New class",
+  "Jańa klass"
+ ],
+ "Yangi tayinlanadigan sinf rahbari topilmadi.": [
+  "Новый классный руководитель для назначения не найден.",
+  "No new class teacher to appoint was found.",
+  "Jańa tayınlanatuǵın klass basshısı tabılmadı."
+ ],
+ "Yangi to‘garak qo‘shish": [
+  "Добавить новый кружок",
+  "Add a new club",
+  "Jańa úyirme qosıw"
+ ],
+ "Yangi ustoz": [
+  "Новый учитель",
+  "New teacher",
+  "Jańa muǵallim"
+ ],
+ "Yangi vaqtinchalik parol": [
+  "Новый временный пароль",
+  "New temporary password",
+  "Jańa waqıtsha parol"
+ ],
+ "Yangi vaqtinchalik parol (o‘zgartirmaslik uchun bo‘sh qoldiring)": [
+  "Новый временный пароль (оставьте пустым, чтобы не менять)",
+  "New temporary password (leave empty to keep it)",
+  "Jańa waqıtsha parol (ózgertpew ushın bos qaldırıń)"
+ ],
+ "Yangi xabarlar shu yerda paydo bo‘ladi.": [
+  "Здесь будут появляться новые сообщения.",
+  "New messages will appear here.",
+  "Jańa xabarlar usı jerde payda boladı."
+ ],
+ "Yangi yangilik yaratish": [
+  "Создать новость",
+  "Create a news item",
+  "Jańa jańalıq jaratıw"
+ ],
+ "yangi yozuvlar": [
+  "новых записей",
+  "new entries",
+  "jańa jazıwlar"
+ ],
+ "Yangi g‘oya va yechim taklif qiladi.": [
+  "Предлагает новые идеи и решения.",
+  "Suggests new ideas and solutions.",
+  "Jańa ideya hám sheshim usınadı."
+ ],
+ "Yangi shaxsiy parol": [
+  "Новый личный пароль",
+  "New personal password",
+  "Jańa jeke parol"
+ ],
+ "Yangilangan: {date}": [
+  "Обновлено: {date}",
+  "Updated: {date}",
+  "Jańalanǵan: {date}"
+ ],
+ "Yangilash": [
+  "Обновить",
+  "Refresh",
+  "Jańalaw"
+ ],
+ "yangiligini o‘chirmoqchimisiz? Ushbu amalni ortga qaytarib bo‘lmaydi.": [
+  "— удалить эту новость? Это действие нельзя отменить.",
+  "— delete this news item? This cannot be undone.",
+  "jańalıǵın óshirmekshisiz be? Bul ámeldi keri qaytarıp bolmaydı."
+ ],
+ "Yangilik": [
+  "Новость",
+  "News",
+  "Jańalıq"
+ ],
+ "Yangilik ma’lumotlarini tekshiring.": [
+  "Проверьте данные новости.",
+  "Check the news details.",
+  "Jańalıq maǵlıwmatların tekseriń."
+ ],
+ "Yangilik muqovasi": [
+  "Обложка новости",
+  "News cover",
+  "Jańalıq muqabası"
+ ],
+ "Yangilik topilmadi.": [
+  "Новость не найдена.",
+  "News item not found.",
+  "Jańalıq tabılmadı."
+ ],
+ "Yangilik yangilandi": [
+  "Новость обновлена",
+  "News updated",
+  "Jańalıq jańalandı"
+ ],
+ "Yangilik yangilandi.": [
+  "Новость обновлена.",
+  "News updated.",
+  "Jańalıq jańalandı."
+ ],
+ "Yangilik yaratildi": [
+  "Новость создана",
+  "News created",
+  "Jańalıq jaratıldı"
+ ],
+ "Yangilik yaratish": [
+  "Создать новость",
+  "Create news",
+  "Jańalıq jaratıw"
+ ],
+ "Yangilik yoki e’lonning to‘liq matni…": [
+  "Полный текст новости или объявления…",
+  "Full text of the news or announcement…",
+  "Jańalıq yamasa daǵazanıń tolıq teksti…"
+ ],
+ "Yangilik o‘chirildi.": [
+  "Новость удалена.",
+  "News deleted.",
+  "Jańalıq óshirildi."
+ ],
+ "Yangilik o‘chirilmadi.": [
+  "Новость не удалена.",
+  "The news item was not deleted.",
+  "Jańalıq óshirilmedi."
+ ],
+ "Yangiliklar": [
+  "Новости",
+  "News",
+  "Jańalıqlar"
+ ],
+ "Yangiliklar hali yo‘q": [
+  "Новостей пока нет",
+  "No news yet",
+  "Jańalıqlar ele joq"
+ ],
+ "Yangiliklar va e’lonlar": [
+  "Новости и объявления",
+  "News and announcements",
+  "Jańalıqlar hám daǵazalar"
+ ],
+ "Yangiliklar yuklanmadi": [
+  "Новости не загрузились",
+  "News did not load",
+  "Jańalıqlar júklenbedi"
+ ],
+ "Yangilikni tahrirlash": [
+  "Редактировать новость",
+  "Edit news",
+  "Jańalıqtı ózgertiw"
+ ],
+ "Yangilikni o‘chirish": [
+  "Удалить новость",
+  "Delete news",
+  "Jańalıqtı óshiriw"
+ ],
+ "Yaqin 60 kunda muddati tugaydigan sertifikat yo‘q.": [
+  "Сертификатов со сроком, истекающим в ближайшие 60 дней, нет.",
+  "No certificates expire in the next 60 days.",
+  "Jaqın 60 kúnde múddeti tawsılatuǵın sertifikat joq."
+ ],
+ "Yaratilmoqda…": [
+  "Создание…",
+  "Creating…",
+  "Jaratılıp atır…"
+ ],
+ "Yashirilgan": [
+  "Скрыто",
+  "Hidden",
+  "Jasırılǵan"
+ ],
+ "Yashirish": [
+  "Скрыть",
+  "Hide",
+  "Jasırıw"
+ ],
+ "Yil": [
+  "Год",
+  "Year",
+  "Jıl"
+ ],
+ "Yil 4 ta raqamdan iborat bo‘lishi kerak, masalan 2026.": [
+  "Год должен состоять из 4 цифр, например 2026.",
+  "The year must be 4 digits, e.g. 2026.",
+  "Jıl 4 sannan ibarat bolıwı kerek, mısalı 2026."
+ ],
+ "Yil 4 ta raqamdan iborat bo‘lishi kerak.": [
+  "Год должен состоять из 4 цифр.",
+  "The year must be 4 digits.",
+  "Jıl 4 sannan ibarat bolıwı kerek."
+ ],
+ "Yil ustozi": [
+  "Учитель года",
+  "Teacher of the year",
+  "Jıl muǵallimi"
+ ],
+ "Yillik e’tirofim": [
+  "Моё годовое признание",
+  "My yearly recognition",
+  "Jıllıq tanıwım"
+ ],
+ "Yilning eng yaxshi ustozi": [
+  "Лучший учитель года",
+  "Teacher of the year",
+  "Jıldıń eń jaqsı muǵallimi"
+ ],
+ "Yopish": [
+  "Закрыть",
+  "Close",
+  "Jabıw"
+ ],
+ "Yoqilgan": [
+  "Включено",
+  "On",
+  "Qosılǵan"
+ ],
+ "Yoqilsa dars jadvaliga shanba kuni ham dars qo‘shish mumkin.": [
+  "Если включено, в расписание можно добавлять уроки и в субботу.",
+  "If on, Saturday lessons can also be added to the timetable.",
+  "Qosılsa sabaq kestesine shembi kúni de sabaq qosıw múmkin."
+ ],
+ "Yorug‘ rejim": [
+  "Светлый режим",
+  "Light mode",
+  "Jaqtı rejim"
+ ],
+ "Yorug‘ rejimni yoqish": [
+  "Включить светлый режим",
+  "Turn on light mode",
+  "Jaqtı rejimdi qosıw"
+ ],
+ "Yozib olingan": [
+  "Записан",
+  "Recorded",
+  "Jazıp alınǵan"
+ ],
+ "Yozib olingan sana kelajakda bo‘lishi mumkin emas.": [
+  "Дата записи не может быть в будущем.",
+  "The recording date cannot be in the future.",
+  "Jazıp alınǵan sáne keleshekte bolıwı múmkin emes."
+ ],
+ "Yozib olingan vaqt": [
+  "Время записи",
+  "Recording time",
+  "Jazıp alınǵan waqıt"
+ ],
+ "Yozilgan:": [
+  "Записано:",
+  "Recorded:",
+  "Jazılǵan:"
+ ],
+ "Yozma muloqot": [
+  "Письменное общение",
+  "Written communication",
+  "Jazba baylanıs"
+ ],
+ "Yoshlar yetakchisi": [
+  "Молодёжный лидер",
+  "Youth leader",
+  "Jaslar jetekshisi"
+ ],
+ "Yuborish": [
+  "Отправить",
+  "Send",
+  "Jiberiw"
+ ],
+ "Yuklamalarim holati (faqat sizga ko‘rinadi)": [
+  "Статус моих загрузок (видно только вам)",
+  "Status of my uploads (visible only to you)",
+  "Júklemelerimniń jaǵdayı (tek sizge kórinedi)"
+ ],
+ "Yuklandi: {uploadProgress}% · tekshirish va tiklash tugashini kuting.": [
+  "Загружено: {uploadProgress}% · дождитесь окончания проверки и восстановления.",
+  "Uploaded: {uploadProgress}% · wait for the check and restore to finish.",
+  "Júklendi: {uploadProgress}% · tekseriw hám tiklew tawsılıwın kútiń."
+ ],
+ "Yuklanmoqda": [
+  "Загрузка",
+  "Loading",
+  "Júklenip atır"
+ ],
+ "Yuklanmoqda…": [
+  "Загрузка…",
+  "Loading…",
+  "Júklenip atır…"
+ ],
+ "Yunusobod tumani": [
+  "Юнусабадский район",
+  "Yunusobod district",
+  "Yunusobod rayonı"
+ ],
+ "Yuqoridagi katta blokda birinchi ko‘rsatiladi.": [
+  "Показывается первым в большом блоке сверху.",
+  "Shown first in the large block at the top.",
+  "Joqarıdaǵı úlken blokta birinshi kórsetiledi."
+ ],
+ "Yutuq": [
+  "Достижение",
+  "Achievement",
+  "Jetiskenlik"
+ ],
+ "Yutuq bekor qilindi": [
+  "Достижение отменено",
+  "Achievement revoked",
+  "Jetiskenlik biykar etildi"
+ ],
+ "Yutuq identifikatori noto‘g‘ri.": [
+  "Неверный идентификатор достижения.",
+  "Invalid achievement identifier.",
+  "Jetiskenlik identifikatorı qáte."
+ ],
+ "Yutuq ma’lumotlarini tekshiring.": [
+  "Проверьте данные достижения.",
+  "Check the achievement details.",
+  "Jetiskenlik maǵlıwmatların tekseriń."
+ ],
+ "Yutuq nomi": [
+  "Название достижения",
+  "Achievement name",
+  "Jetiskenlik atı"
+ ],
+ "Yutuq qoidasi": [
+  "Правило достижения",
+  "Achievement rule",
+  "Jetiskenlik qaǵıydası"
+ ],
+ "Yutuq rasmi (ixtiyoriy)": [
+  "Изображение достижения (необязательно)",
+  "Achievement image (optional)",
+  "Jetiskenlik súwreti (mindetli emes)"
+ ],
+ "Yutuq rasmi formati noto‘g‘ri.": [
+  "Неверный формат изображения достижения.",
+  "Invalid achievement image format.",
+  "Jetiskenlik súwreti formatı qáte."
+ ],
+ "Yutuq rasmi ko‘rinishi": [
+  "Вид изображения достижения",
+  "Achievement image preview",
+  "Jetiskenlik súwreti kórinisi"
+ ],
+ "Yutuq rasmi tayyorlandi.": [
+  "Изображение достижения готово.",
+  "Achievement image ready.",
+  "Jetiskenlik súwreti tayarlandı."
+ ],
+ "Yutuq topilmadi.": [
+  "Достижение не найдено.",
+  "Achievement not found.",
+  "Jetiskenlik tabılmadı."
+ ],
+ "Yutuq va XP berildi": [
+  "Достижение и XP начислены",
+  "Achievement and XP given",
+  "Jetiskenlik hám XP berildi"
+ ],
+ "Yutuq va XP qo‘shish": [
+  "Добавить достижение и XP",
+  "Add achievement and XP",
+  "Jetiskenlik hám XP qosıw"
+ ],
+ "Yutuqlar tarixi": [
+  "История достижений",
+  "Achievement history",
+  "Jetiskenlikler tariyxı"
+ ],
+ "Yutuqlar va XP": [
+  "Достижения и XP",
+  "Achievements and XP",
+  "Jetiskenlikler hám XP"
+ ],
+ "Yutuqni tasdiqlash": [
+  "Подтвердить достижение",
+  "Approve achievement",
+  "Jetiskenlikti tastıyıqlaw"
+ ],
+ "Yo‘nalish / Kategoriya": [
+  "Направление / категория",
+  "Area / category",
+  "Baǵdar / Kategoriya"
+ ],
+ "Yo‘nalish sinf harfiga qarab avtomatik belgilanadi.": [
+  "Направление определяется автоматически по букве класса.",
+  "The track is set automatically from the class letter.",
+  "Baǵdar klass háripine qarap avtomat belgilenedi."
+ ],
+ "Yo‘nalishlar bo‘yicha o‘rtacha daraja": [
+  "Средний уровень по направлениям",
+  "Average level by area",
+  "Baǵdarlar boyınsha ortasha dáreje"
+ ],
+ "Yo‘nalishlar va ko‘nikmalar": [
+  "Направления и навыки",
+  "Areas and skills",
+  "Baǵdarlar hám kónlikpeler"
+ ],
+ "Zakovat": [
+  "Заковат",
+  "Zakovat",
+  "Zakovat"
+ ],
+ "Zakovat — 1-o‘rin": [
+  "Заковат — 1-е место",
+  "Zakovat — 1st place",
+  "Zakovat — 1-orın"
+ ],
+ "Zakovat — 2-o‘rin": [
+  "Заковат — 2-е место",
+  "Zakovat — 2nd place",
+  "Zakovat — 2-orın"
+ ],
+ "Zakovat — 3-o‘rin": [
+  "Заковат — 3-е место",
+  "Zakovat — 3rd place",
+  "Zakovat — 3-orın"
+ ],
+ "Zaxira admin tavsiya etiladi": [
+  "Рекомендуется резервный администратор",
+  "A backup administrator is recommended",
+  "Rezerv admin usınıladı"
+ ],
+ "O‘qituvchi": [
+  "Учитель",
+  "Teacher",
+  "Muǵallim"
+ ],
+ "O‘qituvchi identifikatori noto‘g‘ri.": [
+  "Неверный идентификатор учителя.",
+  "Invalid teacher identifier.",
+  "Muǵallim identifikatorı qáte."
+ ],
+ "O‘qituvchi uchun kamida bitta fan majburiy.": [
+  "Для учителя обязателен хотя бы один предмет.",
+  "A teacher needs at least one subject.",
+  "Muǵallim ushın keminde bir pán mindetli."
+ ],
+ "O‘qituvchi yoki ma’muriyat xodimi": [
+  "Учитель или сотрудник администрации",
+  "Teacher or management staff",
+  "Muǵallim yamasa basqarma xızmetkeri"
+ ],
+ "O‘qituvchilar": [
+  "Учителя",
+  "Teachers",
+  "Muǵallimler"
+ ],
+ "O‘qituvchilar uchun": [
+  "Для учителей",
+  "For teachers",
+  "Muǵallimler ushın"
+ ],
+ "O‘qituvchilarning professional yutuqlari hamda oy va yilning eng yaxshi ustozlari rasmiy tarixi.": [
+  "Официальная история профессиональных достижений учителей и лучших учителей месяца и года.",
+  "The official history of teachers' professional achievements and the best teachers of the month and year.",
+  "Muǵallimlerdiń professional jetiskenlikleri hám ay hám jıldıń eń jaqsı muǵallimleri rásmiy tariyxı."
+ ],
+ "O‘qish": [
+  "Чтение",
+  "Reading",
+  "Oqıw"
+ ],
+ "O‘quv ishlari bo‘yicha direktor o‘rinbosari (zavuch)": [
+  "Заместитель директора по учебной работе (завуч)",
+  "Deputy director for academic affairs",
+  "Oqıw isleri boyınsha direktor orınbasarı (zavuch)"
+ ],
+ "O‘quv yili": [
+  "Учебный год",
+  "Academic year",
+  "Oqıw jılı"
+ ],
+ "O‘quv yili boshlanishi": [
+  "Начало учебного года",
+  "Academic year start",
+  "Oqıw jılı baslanıwı"
+ ],
+ "O‘quv yili yakunlandi. Yangi yil dars jadvalini kiriting.": [
+  "Учебный год завершён. Внесите расписание на новый год.",
+  "The academic year is closed. Enter the timetable for the new year.",
+  "Oqıw jılı juwmaqlandı. Jańa jıl sabaq kestesin kirgiziń."
+ ],
+ "O‘quv yilini faqat bosh admin yakunlaydi.": [
+  "Завершить учебный год может только главный администратор.",
+  "Only the chief administrator can close the academic year.",
+  "Oqıw jılın tek bas admin juwmaqlaydı."
+ ],
+ "O‘quv yilini yakunlash": [
+  "Завершить учебный год",
+  "Close the academic year",
+  "Oqıw jılın juwmaqlaw"
+ ],
+ "O‘quv yillari": [
+  "Учебные годы",
+  "Academic years",
+  "Oqıw jılları"
+ ],
+ "O‘quv yillari bo‘yicha XP": [
+  "XP по учебным годам",
+  "XP by academic year",
+  "Oqıw jılları boyınsha XP"
+ ],
+ "o‘quvchi": [
+  "ученик",
+  "student",
+  "oqıwshı"
+ ],
+ "O‘quvchi": [
+  "Ученик",
+  "Student",
+  "Oqıwshı"
+ ],
+ "O‘quvchi kodi": [
+  "Код ученика",
+  "Student code",
+  "Oqıwshı kodı"
+ ],
+ "O‘quvchi ma’lumotlari saqlandi.": [
+  "Данные ученика сохранены.",
+  "Student details saved.",
+  "Oqıwshı maǵlıwmatları saqlandı."
+ ],
+ "O‘quvchi ma’lumotlari saqlanmadi.": [
+  "Данные ученика не сохранены.",
+  "The student details were not saved.",
+  "Oqıwshı maǵlıwmatları saqlanbadı."
+ ],
+ "O‘quvchi ma’lumotlari va yangi paroli saqlandi.": [
+  "Данные ученика и новый пароль сохранены.",
+  "Student details and new password saved.",
+  "Oqıwshı maǵlıwmatları hám jańa paroli saqlandı."
+ ],
+ "O‘quvchi ma’lumotlarini tahrirlash": [
+  "Редактировать данные ученика",
+  "Edit student details",
+  "Oqıwshı maǵlıwmatların ózgertiw"
+ ],
+ "O‘quvchi mavjudligini va ruxsatingizni tekshiring.": [
+  "Проверьте, существует ли ученик и есть ли у вас доступ.",
+  "Check that the student exists and that you have access.",
+  "Oqıwshı barlıǵın hám ruxsatıńızdı tekseriń."
+ ],
+ "O‘quvchi natijasi uchun ustozga": [
+  "Учителю за результат ученика",
+  "To the teacher for a student's result",
+  "Oqıwshı nátiyjesi ushın muǵallimge"
+ ],
+ "O‘quvchi sertifikatini faqat uning sinf rahbari yoki admin kiritadi.": [
+  "Сертификат ученика вносит только его классный руководитель или администратор.",
+  "A student's certificate is entered only by their class teacher or an administrator.",
+  "Oqıwshı sertifikatın tek onıń klass basshısı yamasa admin kirgizedi."
+ ],
+ "O‘quvchi sertifikatini kiritish": [
+  "Внести сертификат ученика",
+  "Enter a student's certificate",
+  "Oqıwshı sertifikatın kirgiziw"
+ ],
+ "O‘quvchi topilmadi.": [
+  "Ученик не найден.",
+  "Student not found.",
+  "Oqıwshı tabılmadı."
+ ],
+ "O‘quvchi ushbu sana ro‘yxatida yo‘q.": [
+  "Ученика нет в списке на эту дату.",
+  "The student is not on the list for this date.",
+  "Oqıwshı usı sáne diziminde joq."
+ ],
+ "O‘quvchi uchun sinf va o‘quvchi kodi majburiy.": [
+  "Для ученика обязательны класс и код ученика.",
+  "A class and student code are required for a student.",
+  "Oqıwshı ushın klass hám oqıwshı kodı mindetli."
+ ],
+ "O‘quvchi yo‘q": [
+  "Нет ученика",
+  "No student",
+  "Oqıwshı joq"
+ ],
+ "O‘quvchi, o‘qituvchi va maktab ma’muriyati o‘z akkaunti orqali platformadan foydalana oladi.": [
+  "Ученики, учителя и администрация школы работают с платформой через свои учётные записи.",
+  "Students, teachers and school management use the platform through their own accounts.",
+  "Oqıwshı, muǵallim hám mektep basqarması óz akkauntı arqalı platformadan paydalana aladı."
+ ],
+ "O‘quvchi, o‘qituvchi, maktab ma’muriyati va administrator akkauntlarini boshqaring.": [
+  "Управляйте учётными записями учеников, учителей, администрации школы и администраторов.",
+  "Manage student, teacher, school management and administrator accounts.",
+  "Oqıwshı, muǵallim, mektep basqarması hám administrator akkauntların basqarıń."
+ ],
+ "O‘quvchilar": [
+  "Ученики",
+  "Students",
+  "Oqıwshılar"
+ ],
+ "O‘quvchilar jadvalida ko‘rinadi": [
+  "Видно в таблице учеников",
+  "Shown in the students' table",
+  "Oqıwshılar kestesinde kórinedi"
+ ],
+ "O‘quvchilar uchun": [
+  "Для учеников",
+  "For students",
+  "Oqıwshılar ushın"
+ ],
+ "O‘quvchilar yuklanmadi": [
+  "Ученики не загрузились",
+  "Students did not load",
+  "Oqıwshılar júklenbedi"
+ ],
+ "O‘quvchilarim": [
+  "Мои ученики",
+  "My students",
+  "Oqıwshılarım"
+ ],
+ "O‘quvchilarni nominatsiyaga faqat administrator tayinlagan mas’ul shaxslar belgilaydi: sinf uchun tayinlanganlar o‘z sinfining 3 nafarini, butun maktab uchun tayinlanganlar esa maktab TOP-5 ni tanlaydi.": [
+  "Учеников на номинацию отмечают только ответственные лица, назначенные администратором: назначенные на класс выбирают 3 учеников своего класса, а назначенные на всю школу — школьный ТОП-5.",
+  "Only people the administrator appoints mark students for the nomination: class appointees choose 3 students of their class, school-wide appointees choose the school TOP-5.",
+  "Oqıwshılardı nominaciyaǵa tek administrator tayınlaǵan juwapker shaxslar belgileydi: klass ushın tayınlanǵanlar óz klasınıń 3 oqıwshısın, pútkil mektep ushın tayınlanǵanlar bolsa mektep TOP-5 ti tańlaydı."
+ ],
+ "O‘quvchilarni o‘rin tartibida belgilang (ko‘pi bilan {limit} nafar). Qisqa izoh — nima uchun aynan shu o‘quvchi tanlangani — ixtiyoriy, lekin tavsiya etiladi.": [
+  "Отметьте учеников по порядку мест (не более {limit}). Краткий комментарий — почему выбран именно этот ученик — необязателен, но желателен.",
+  "Mark students in order of place (at most {limit}). A short note on why this student was chosen is optional but recommended.",
+  "Oqıwshılardı orın tártibinde belgileń (kóbi menen {limit}). Qısqa túsindirme — ne ushın dál usı oqıwshı tańlanǵanı — mindetli emes, biraq usınıladı."
+ ],
+ "O‘quvchini qidirish": [
+  "Поиск ученика",
+  "Search students",
+  "Oqıwshını izlew"
+ ],
+ "O‘quvchini tanlang": [
+  "Выберите ученика",
+  "Choose a student",
+  "Oqıwshını tańlań"
+ ],
+ "O‘quvchini tanlang va uning profil, sinf, login yoki parol ma’lumotlarini tahrirlang.": [
+  "Выберите ученика и отредактируйте его профиль, класс, логин или пароль.",
+  "Choose a student and edit their profile, class, login or password.",
+  "Oqıwshını tańlań hám onıń profil, klass, login yamasa parol maǵlıwmatların ózgertiń."
+ ],
+ "O‘quvchini tanlang.": [
+  "Выберите ученика.",
+  "Choose a student.",
+  "Oqıwshını tańlań."
+ ],
+ "O‘quvchining sinfi faol emas. Bitiruvchini avtomatik faollashtirib bo‘lmaydi.": [
+  "Класс ученика неактивен. Выпускника нельзя активировать автоматически.",
+  "The student's class is inactive. A graduate cannot be reactivated automatically.",
+  "Oqıwshınıń klası aktiv emes. Pitkeriwshini avtomat aktivlestirip bolmaydı."
+ ],
+ "O‘rinbosar": [
+  "Замена",
+  "Substitute",
+  "Orınbasar"
+ ],
+ "O‘rinbosar ma’lumotlarini tekshiring.": [
+  "Проверьте данные замены.",
+  "Check the substitution details.",
+  "Orınbasar maǵlıwmatların tekseriń."
+ ],
+ "O‘rinbosar ustoz": [
+  "Замещающий учитель",
+  "Substitute teacher",
+  "Orınbasar muǵallim"
+ ],
+ "O‘rinbosar shu fanni o‘tadigan faol ustoz bo‘lsin.": [
+  "Замещающий должен быть активным учителем этого предмета.",
+  "The substitute must be an active teacher of this subject.",
+  "Orınbasar usı pánnen sabaq beretuǵın aktiv muǵallim bolsın."
+ ],
+ "O‘rinbosarni saqlash": [
+  "Сохранить замену",
+  "Save substitute",
+  "Orınbasardı saqlaw"
+ ],
+ "O‘rinlar ketma-ket bo‘lishi kerak: bo‘sh o‘rindan keyin o‘quvchi qoldirmang.": [
+  "Места должны идти подряд: не оставляйте ученика после пустого места.",
+  "Places must be consecutive: don't leave a student after an empty place.",
+  "Orınlar izbe-iz bolıwı kerek: bos orınnan keyin oqıwshı qaldırmań."
+ ],
+ "O‘rtacha {average}": [
+  "В среднем {average}",
+  "Average {average}",
+  "Ortasha {average}"
+ ],
+ "O‘rtacha daraja": [
+  "Средний уровень",
+  "Average level",
+  "Ortasha dáreje"
+ ],
+ "O‘tgan kunga yoki ayni ustozni o‘rinbosar tayinlab bo‘lmaydi.": [
+  "Нельзя назначить замену на прошедший день или того же учителя.",
+  "A substitute cannot be set for a past day or be the same teacher.",
+  "Ótken kúnge yamasa sol muǵallimdi orınbasar tayınlap bolmaydı."
+ ],
+ "O‘tish": [
+  "Перейти",
+  "Go",
+  "Ótiw"
+ ],
+ "O‘z akkauntingizni o‘chira olmaysiz.": [
+  "Вы не можете удалить свою учётную запись.",
+  "You cannot delete your own account.",
+  "Óz akkauntıńızdı óshire almaysız."
+ ],
+ "O‘z arizangizni yoki o‘zingizga XP berishni tasdiqlay olmaysiz.": [
+  "Вы не можете одобрить свою заявку или начисление XP себе.",
+  "You cannot approve your own request or XP for yourself.",
+  "Óz arzańızdı yamasa ózińizge XP beriwdi tastıyıqlay almaysız."
+ ],
+ "O‘zbek adabiy tili": [
+  "Узбекский литературный язык",
+  "Uzbek literary language",
+  "Ózbek ádebiy tili"
+ ],
+ "O‘zbekiston": [
+  "Узбекистан",
+  "Uzbekistan",
+  "Ózbekstan"
+ ],
+ "O‘zgarish yo‘q": [
+  "Без изменений",
+  "No changes",
+  "Ózgeris joq"
+ ],
+ "O‘zgartirmaslik uchun bo‘sh qoldiring": [
+  "Оставьте пустым, чтобы не менять",
+  "Leave empty to keep it",
+  "Ózgertpew ushın bos qaldırıń"
+ ],
+ "O‘zingiz dars beradigan sinfdan oyiga 3 nafargacha, 8–11-sinf o‘quvchisini tanlang.": [
+  "Выберите до 3 учеников 8–11 классов в месяц из класса, в котором вы преподаёте.",
+  "Choose up to 3 students of grades 8–11 per month from a class you teach.",
+  "Ózińiz sabaq beretuǵın klastan ayına 3 oqıwshıǵa shekem, 8–11-klass oqıwshısın tańlań."
+ ],
+ "O‘zingiz kiritgan yoki o‘zingizga tegishli sertifikatni tasdiqlay olmaysiz.": [
+  "Вы не можете подтвердить сертификат, который внесли сами или который принадлежит вам.",
+  "You cannot approve a certificate you entered or that belongs to you.",
+  "Ózińiz kirgizgen yamasa ózińizge tiyisli sertifikattı tastıyıqlay almaysız."
+ ],
+ "O‘sha davrdagi fan ustozi *": [
+  "Учитель предмета в тот период *",
+  "Subject teacher at that time *",
+  "Sol dáwirdegi pán muǵallimi *"
+ ],
+ "O‘chiq": [
+  "Выключено",
+  "Off",
+  "Óshirilgen"
+ ],
+ "O‘chirib turish mumkin": [
+  "Можно выключить",
+  "Can be turned off",
+  "Óshirip turıw múmkin"
+ ],
+ "O‘chirilmoqda…": [
+  "Удаление…",
+  "Deleting…",
+  "Óshirilip atır…"
+ ],
+ "O‘chirish": [
+  "Удалить",
+  "Delete",
+  "Óshiriw"
+ ],
+ "O‘chirish amalga oshmadi.": [
+  "Удаление не выполнено.",
+  "The deletion failed.",
+  "Óshiriw ámelge aspadı."
+ ],
+ "G‘olib o‘qituvchi": [
+  "Учитель-победитель",
+  "Winning teacher",
+  "Jeńimpaz muǵallim"
+ ],
+ "G‘olibi e’lon qilingan oyning fanini almashtirib bo‘lmaydi.": [
+  "Нельзя сменить предмет месяца, победитель которого уже объявлен.",
+  "The subject of a month whose winner is announced cannot be changed.",
+  "Jeńimpazı járiyalanǵan aydıń pánin almastırıp bolmaydı."
+ ],
+ "G‘olibni e’lon qilish": [
+  "Объявить победителя",
+  "Announce the winner",
+  "Jeńimpazdı járiyalaw"
+ ],
+ "G‘olibni e’lon qilish va o‘zgartirish huquqi faqat direktor hamda tizim administratorida mavjud.": [
+  "Право объявлять и менять победителя есть только у директора и системного администратора.",
+  "Only the director and the system administrator can announce and change the winner.",
+  "Jeńimpazdı járiyalaw hám ózgertiw huqıǵı tek direktor hám sistema administratorında bar."
+ ],
+ "Shanba": [
+  "Суббота",
+  "Saturday",
+  "Shembi"
+ ],
+ "Shanba jadvalida dars yoki faol to‘garak mavjud. Avval ularni yangilang.": [
+  "В субботнем расписании есть уроки или активные кружки. Сначала обновите их.",
+  "The Saturday timetable has lessons or active clubs. Update them first.",
+  "Shembi kestesinde sabaq yamasa aktiv úyirme bar. Aldın olardı jańalań."
+ ],
+ "Shanba kuni dars": [
+  "Уроки в субботу",
+  "Saturday lessons",
+  "Shembi kúni sabaq"
+ ],
+ "Shaxsiy kabinet": [
+  "Личный кабинет",
+  "Personal account",
+  "Jeke kabinet"
+ ],
+ "Shaxsiy ma’lumot va manbalarni to‘g‘ri baholaydi.": [
+  "Правильно оценивает личные данные и источники.",
+  "Judges personal data and sources correctly.",
+  "Jeke maǵlıwmat hám dereklerdi durıs bahalaydı."
+ ],
+ "Shaxsiy professional natijalar": [
+  "Личные профессиональные результаты",
+  "Personal professional results",
+  "Jeke professional nátiyjeler"
+ ],
+ "Shaxsiy rivojlanish": [
+  "Личное развитие",
+  "Personal growth",
+  "Jeke rawajlanıw"
+ ],
+ "Shu qurilma": [
+  "Это устройство",
+  "This device",
+  "Usı qurılma"
+ ],
+ "Shu sinfga tanlangan fandan biriktirilgan barcha faol ustozlarga ham bir xil XP avtomatik beriladi.": [
+  "Все активные учителя, закреплённые за выбранным предметом в этом классе, автоматически получают такие же XP.",
+  "Every active teacher assigned to the chosen subject in this class automatically gets the same XP.",
+  "Usı klasqa tańlanǵan pánnen biriktirilgen barlıq aktiv muǵallimlerge de birdey XP avtomat beriledi."
+ ],
+ "Chapdagi ro‘yxatdan darsni tanlang.": [
+  "Выберите урок в списке слева.",
+  "Choose a lesson in the list on the left.",
+  "Shep tárepdegi dizimnen sabaqtı tańlań."
+ ],
+ "Chapdagi ro‘yxatdan o‘quvchini tanlang: ko‘nikma xaritasi, kuzatuvlar tarixi va sertifikatlari ochiladi.": [
+  "Выберите ученика в списке слева: откроются карта навыков, история наблюдений и сертификаты.",
+  "Choose a student in the list on the left to open their skill map, observation history and certificates.",
+  "Shep tárepdegi dizimnen oqıwshını tańlań: kónlikpe kartası, baqlawlar tariyxı hám sertifikatları ashıladı."
+ ],
+ "Character": [
+  "Характер",
+  "Character",
+  "Character"
+ ],
+ "Character TOP 3": [
+  "Character ТОП-3",
+  "Character TOP 3",
+  "Character TOP 3"
+ ],
+ "Chiqish": [
+  "Выйти",
+  "Sign out",
+  "Shıǵıw"
+ ],
+ "Chop etish": [
+  "Печать",
+  "Print",
+  "Basıp shıǵarıw"
+ ],
+ "Chorshanba": [
+  "Среда",
+  "Wednesday",
+  "Sárshembi"
+ ]
+}

@@ -1,0 +1,422 @@
+{
+ "Algebra": [
+  "Алгебра",
+  "Algebra",
+  "Algebra"
+ ],
+ "Adabiyot": [
+  "Литература",
+  "Literature",
+  "Ádebiyat"
+ ],
+ "Astronomiya": [
+  "Астрономия",
+  "Astronomy",
+  "Astronomiya"
+ ],
+ "Biologiya": [
+  "Биология",
+  "Biology",
+  "Biologiya"
+ ],
+ "Boshlang‘ich ta’lim": [
+  "Начальное образование",
+  "Primary education",
+  "Baslanǵısh bilimlendiriw"
+ ],
+ "CHQBT": [
+  "НВП",
+  "Basic military training",
+  "DÁÁÁT"
+ ],
+ "Chizmachilik": [
+  "Черчение",
+  "Drafting",
+  "Sızmashılıq"
+ ],
+ "Davlat va huquq asoslari": [
+  "Основы государства и права",
+  "Fundamentals of state and law",
+  "Mámleket hám huqıq tiykarları"
+ ],
+ "Fizika": [
+  "Физика",
+  "Physics",
+  "Fizika"
+ ],
+ "Fransuz tili": [
+  "Французский язык",
+  "French",
+  "Francuz tili"
+ ],
+ "Futbol": [
+  "Футбол",
+  "Football",
+  "Futbol"
+ ],
+ "Geografiya": [
+  "География",
+  "Geography",
+  "Geografiya"
+ ],
+ "Geometriya": [
+  "Геометрия",
+  "Geometry",
+  "Geometriya"
+ ],
+ "Huquq": [
+  "Право",
+  "Law",
+  "Huqıq"
+ ],
+ "Informatika": [
+  "Информатика",
+  "Computer science",
+  "Informatika"
+ ],
+ "Ingliz tili": [
+  "Английский язык",
+  "English",
+  "Inglis tili"
+ ],
+ "Iqtisodiyot": [
+  "Экономика",
+  "Economics",
+  "Ekonomika"
+ ],
+ "Jahon tarixi": [
+  "Всемирная история",
+  "World history",
+  "Dúnya tariyxı"
+ ],
+ "Jismoniy tarbiya": [
+  "Физическая культура",
+  "Physical education",
+  "Dene tárbiyası"
+ ],
+ "Kelajak soati": [
+  "Час будущего",
+  "Hour of the Future",
+  "Keleshek saatı"
+ ],
+ "Kimyo": [
+  "Химия",
+  "Chemistry",
+  "Ximiya"
+ ],
+ "Koreys tili": [
+  "Корейский язык",
+  "Korean",
+  "Koreys tili"
+ ],
+ "Koreys tili / Rus tili": [
+  "Корейский язык / Русский язык",
+  "Korean / Russian",
+  "Koreys tili / Orıs tili"
+ ],
+ "Matematika": [
+  "Математика",
+  "Mathematics",
+  "Matematika"
+ ],
+ "Musiqa": [
+  "Музыка",
+  "Music",
+  "Muzıka"
+ ],
+ "Nemis tili": [
+  "Немецкий язык",
+  "German",
+  "Nemis tili"
+ ],
+ "O'zbekiston tarixi": [
+  "История Узбекистана",
+  "History of Uzbekistan",
+  "Ózbekstan tariyxı"
+ ],
+ "O‘zbekiston tarixi": [
+  "История Узбекистана",
+  "History of Uzbekistan",
+  "Ózbekstan tariyxı"
+ ],
+ "Ona tili": [
+  "Родной язык",
+  "Native language",
+  "Ana tili"
+ ],
+ "Ona tili va adabiyot": [
+  "Родной язык и литература",
+  "Native language and literature",
+  "Ana tili hám ádebiyat"
+ ],
+ "Ona-tili": [
+  "Родной язык",
+  "Native language",
+  "Ana tili"
+ ],
+ "Robotatexnika": [
+  "Робототехника",
+  "Robotics",
+  "Robototexnika"
+ ],
+ "Robototexnika": [
+  "Робототехника",
+  "Robotics",
+  "Robototexnika"
+ ],
+ "Rus tili": [
+  "Русский язык",
+  "Russian",
+  "Orıs tili"
+ ],
+ "San'at ART": [
+  "Искусство (ART)",
+  "Art",
+  "Kórkem óner (ART)"
+ ],
+ "San‘at ART": [
+  "Искусство (ART)",
+  "Art",
+  "Kórkem óner (ART)"
+ ],
+ "Shaxmat": [
+  "Шахматы",
+  "Chess",
+  "Shaxmat"
+ ],
+ "Stol tennis": [
+  "Настольный теннис",
+  "Table tennis",
+  "Stol tennis"
+ ],
+ "Stol tennisi": [
+  "Настольный теннис",
+  "Table tennis",
+  "Stol tennisi"
+ ],
+ "Tabiiy fan": [
+  "Естествознание",
+  "Natural science",
+  "Tábiyiy pán"
+ ],
+ "Tabiiy fan(Science)": [
+  "Естествознание (Science)",
+  "Natural science",
+  "Tábiyiy pán (Science)"
+ ],
+ "Tarbiya": [
+  "Воспитание",
+  "Upbringing",
+  "Tárbiya"
+ ],
+ "Tarix": [
+  "История",
+  "History",
+  "Tariyx"
+ ],
+ "Tarixdan hikoyalar": [
+  "Рассказы по истории",
+  "Stories from history",
+  "Tariyxtan gúrrińler"
+ ],
+ "Tasviriy san'at": [
+  "Изобразительное искусство",
+  "Visual arts",
+  "Súwretlew óneri"
+ ],
+ "Tasviriy san‘at": [
+  "Изобразительное искусство",
+  "Visual arts",
+  "Súwretlew óneri"
+ ],
+ "Texnologiya": [
+  "Технология",
+  "Technology",
+  "Texnologiya"
+ ],
+ "Voleybol": [
+  "Волейбол",
+  "Volleyball",
+  "Voleybol"
+ ],
+ "AI developer": [
+  "AI-разработчик",
+  "AI Developer",
+  "AI baǵdarlamashısı"
+ ],
+ "Backend developer": [
+  "Бэкенд-разработчик",
+  "Backend Developer",
+  "Bek-end baǵdarlamashısı"
+ ],
+ "Bosh dasturchi": [
+  "Главный разработчик",
+  "Lead Developer",
+  "Bas baǵdarlamashı"
+ ],
+ "Data Collector & Platform Coordinator": [
+  "Сборщик данных и координатор платформы",
+  "Data Collector & Platform Coordinator",
+  "Maǵlıwmat jıynawshı hám platforma koordinatorı"
+ ],
+ "Dasturchi": [
+  "Разработчик",
+  "Developer",
+  "Baǵdarlamashı"
+ ],
+ "Dizayner": [
+  "Дизайнер",
+  "Designer",
+  "Dizayner"
+ ],
+ "Front end developer": [
+  "Фронтенд-разработчик",
+  "Frontend Developer",
+  "Front-end baǵdarlamashısı"
+ ],
+ "Frontend developer": [
+  "Фронтенд-разработчик",
+  "Frontend Developer",
+  "Front-end baǵdarlamashısı"
+ ],
+ "Fullstack developer & Algo Expert": [
+  "Фуллстек-разработчик и эксперт по алгоритмам",
+  "Fullstack Developer & Algorithms Expert",
+  "Fullstack baǵdarlamashı & Algo ekspert"
+ ],
+ "Koordinator": [
+  "Координатор",
+  "Coordinator",
+  "Koordinator"
+ ],
+ "Loyiha Rahbari": [
+  "Руководитель проекта",
+  "Project Lead",
+  "Joybar basshısı"
+ ],
+ "Loyiha rahbari": [
+  "Руководитель проекта",
+  "Project Lead",
+  "Joybar basshısı"
+ ],
+ "Mentor": [
+  "Наставник",
+  "Mentor",
+  "Mentor"
+ ],
+ "Project Manager": [
+  "Менеджер проекта",
+  "Project Manager",
+  "Joybar menedjeri"
+ ],
+ "sayt back developer": [
+  "Бэкенд-разработчик",
+  "Backend Developer",
+  "Sayt bek-end baǵdarlamashısı"
+ ],
+ "Bilim. Izlanish. Imkoniyat.": [
+  "Знания. Исследования. Возможности.",
+  "Knowledge. Exploration. Opportunity.",
+  "Bilim. Izlenis. Múmkinshilik."
+ ],
+ "INTILSCHOOL maktab jamoasini birlashtiradi. Bu yerda maktab hayoti, yangiliklar va ustozlar bilan tanishishingiz mumkin.": [
+  "INTILSCHOOL объединяет школьное сообщество. Здесь вы можете узнать о жизни школы, новостях и учителях.",
+  "INTILSCHOOL unites the school community. Here you can explore school life, news and our teachers.",
+  "INTILSCHOOL mektep jámiyetin birlestiredi. Bul jerde mektep turmısı, jańalıqlar hám ustazlar menen tanısıwıńız múmkin."
+ ],
+ "O‘rganishga qiziqish, mustaqil fikrlash va birgalikda rivojlanish uchun bir makon. Maktabimiz hayoti bilan tanishing.": [
+  "Пространство для познания, самостоятельного мышления и совместного развития. Познакомьтесь с жизнью нашей школы.",
+  "A space for curiosity, independent thinking and growing together. Discover life at our school.",
+  "Úyreniwge qızıǵıwshılıq, erkin pikirlisiw hám birge rawajlanıw ushın bir orın. Mektebimiz turmısı menen tanırasıń."
+ ],
+ "Matn tili:": [
+  "Язык текста:",
+  "Text language:",
+  "Tekst tili:"
+ ],
+ "(O‘zbekcha - asosiy)": [
+  "(Узбекский - основной)",
+  "(Uzbek - primary)",
+  "(Ózbekshe - tiykarǵı)"
+ ],
+ "Bio (English)": [
+  "Био (English)",
+  "Bio (English)",
+  "Bio (English)"
+ ],
+ "Kelajakdagi maqsadlar (English)": [
+  "Цели на будущее (English)",
+  "Future goals (English)",
+  "Keleshektegi maqsetler (English)"
+ ],
+ "Bio (Русский)": [
+  "Био (Русский)",
+  "Bio (Russian)",
+  "Bio (Orıssha)"
+ ],
+ "Kelajakdagi maqsadlar (Русский)": [
+  "Цели на будущее (Русский)",
+  "Future goals (Russian)",
+  "Keleshektegi maqsetler (Orıssha)"
+ ],
+ "Bio (Qaraqalpaqsha)": [
+  "Био (Каракалпакский)",
+  "Bio (Karakalpak)",
+  "Bio (Qaraqalpaqsha)"
+ ],
+ "Kelajakdagi maqsadlar (Qaraqalpaqsha)": [
+  "Цели на будущее (Каракалпакский)",
+  "Future goals (Karakalpak)",
+  "Keleshektegi maqsetler (Qaraqalpaqsha)"
+ ],
+ "Experience, interests and contribution to the team…": [
+  "Опыт, интересы и вклад в развитие команды…",
+  "Experience, interests and contribution to the team…",
+  "Tájiriybe, qızıǵıwshılıqlar hám komandaǵa qosqan úlesi…"
+ ],
+ "Future plans and aspirations…": [
+  "Планы и цели на будущее…",
+  "Future plans and aspirations…",
+  "Keleshektegi rejeleri hám maqsetleri…"
+ ],
+ "Опыт, интересы и вклад в развитие команды…": [
+  "Опыт, интересы и вклад в развитие команды…",
+  "Experience, interests and contribution to the team…",
+  "Tájiriybe, qızıǵıwshılıqlar hám komandaǵa qosqan úlesi…"
+ ],
+ "Планы и цели на будущее…": [
+  "Планы и цели на будущее…",
+  "Future plans and aspirations…",
+  "Keleshektegi rejeleri hám maqsetleri…"
+ ],
+ "Тәжирийбе, қызығыўшылықlar ҳәм командаға қосқан үлеси…": [
+  "Опыт, интересы и вклад в развитие команды…",
+  "Experience, interests and contribution to the team…",
+  "Tájiriybe, qızıǵıwshılıqlar hám komandaǵa qosqan úlesi…"
+ ],
+ "Келешектеги режелери ҳәм мақсетлери…": [
+  "Планы и цели на будущее…",
+  "Future plans and aspirations…",
+  "Keleshektegi rejeleri hám maqsetleri…"
+ ],
+ "O‘zbekcha": [
+  "Узбекский",
+  "Uzbek",
+  "Ózbekshe"
+ ],
+ "English": [
+  "Английский",
+  "English",
+  "Inglishe"
+ ],
+ "Русский": [
+  "Русский",
+  "Russian",
+  "Orıssha"
+ ],
+ "Qaraqalpaqsha": [
+  "Каракалпакский",
+  "Karakalpak",
+  "Qaraqalpaqsha"
+ ]
+}

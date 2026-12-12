@@ -1,0 +1,7 @@
+{
+ "{0}ning {1} fanidagi natijasi uchun ustozga berilgan XP. {2}": ["XP учителю за результат ученика {0} по предмету «{1}». {2}", "Teacher XP for {0}'s result in {1}. {2}", "{0}tıń {1} pánindegi nátiyjesi ushın ustazǵa berilgen XP. {2}"],
+ "Asosiy yutuq bekor qilindi: {0}": ["Основное достижение отменено: {0}", "Main achievement revoked: {0}", "Tiykarǵı jetiskenlik biykar etildi: {0}"],
+ "Sertifikat: {0}{1}": ["Сертификат: {0}{1}", "Certificate: {0}{1}", "Sertifikat: {0}{1}"],
+ "Teacher’s Choice —": ["Teacher’s Choice —", "Teacher’s Choice —", "Teacher’s Choice —"],
+ "O‘quvchi natijasi uchun ustoz XPsi: {0}": ["XP учителю за результат ученика: {0}", "Teacher XP for a student's result: {0}", "Oqıwshı nátiyjesi ushın ustaz XP: {0}"]
+}

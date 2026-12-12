@@ -1,0 +1,13844 @@
+[
+ {
+  "text": "-soatdan keyin katta tanaffus (",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "— {gradesLabel} uchun oshxona va dam olish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "· {className} sinf",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "· {revokedCount} ta qaytarib olingan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "· {students} o‘quvchi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "· Ko‘nikma: {skillName}",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "· qo‘lda",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "· sinf rahbari ({value})",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "· Tasdiqlagan: {approvedByName}",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "· ustoz",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "” ko‘nikmasi darajasi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "“{title}” — {xp} XP.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "“{title}” (+{xp} XP) yozuvi bazadan butunlay o‘chiriladi (audit jurnalida saqlanadi).",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "«{title}» ta’tilini o‘chirishni tasdiqlaysizmi?",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "({minutes} min tanaffus)",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "(ixtiyoriy)",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "(tavsiyadan farq qilsa majburiy)",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "(ustoz)",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "(O‘zbekcha - asosiy)",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "(o‘zgartirilsa majburiy)",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{0} ta sessiya yopildi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "{0} ta sinf rahbari tayinlandi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "{0} ta tasdiqlangan sertifikat XP si yangi jadval bo‘yicha qayta hisoblandi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "{0}-sinfda {1}-soatga qo‘yilgan dars tanlangan smena tartibiga mos emas.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "{0}-sinflar 1-smenada o‘qiydi — darsni 1-smena ({1}-soatgacha) vaqtiga qo‘ying.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "{0}-sinflar 2-smenada o‘qiydi — darsni {1}-soatdan keyingi vaqtga qo‘ying.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "{0}-soat jadvalda ishlatilgan. Avval shu darslarni ko‘chiring yoki darslar sonini kamaytirmang.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "{academicYear} o‘quv yili",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{academicYear}–{value} o‘quv yili",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{afterPeriod}-soatdan keyin",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{assessed} / {total} o‘quvchi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{achievementCount} ta yozuv",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{className} sinf",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{closed} ta boshqa qurilmadan chiqildi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{count} dars",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{count} kun",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{count} nafar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{count} nafar ustoz",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{count} nafar o‘quvchi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{count} ta akkaunt uchun yangi parol yaratildi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{count} ta to‘garak",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{count} ta yutuq",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{count} tasi bo‘sh",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{date} · {length} ta dars{value}",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{date} · {value} · Kiritgan: {awardedByName}{value2}",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{date} dan {date2} gacha · {value}",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{date} dan {date2} gacha · Darslar vaqtincha to‘xtatilgan.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{date} dan {date2} gacha · Darslar vaqtinchalik to‘xtatilgan.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{expiredCertificates} tasi muddati tugagan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{from}–{to} → {xp} XP",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{full_name}: davomat holati",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{full_name}: izoh",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{fullName} — baho emas: kuzatilgan xatti-harakat va dalilga asoslangan daraja.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{fullName} · {studentCode} · {totalXp} XP",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{fullName} akkauntini o‘chirishni tasdiqlaysizmi?",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{fullName} barcha qurilmalardan chiqarilsinmi?",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{fullName} huquqini olib tashlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{fullName} uchun amallar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{fullName} uchun davomat va o‘qilgan kitoblar soni.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{fullName}, xavfsizlik uchun shaxsiy yangi parol o‘rnating.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{fullName}: yo‘nalishlar bo‘yicha o‘rtacha daraja",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{fullName}{value} huquqini olib tashlaysizmi?",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{fullName}ga {value} kuniga to‘garak qo‘shish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{fullName}ni jamoa ro‘yxatidan o‘chirasizmi?",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{fullName}ni tahrirlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{fullName}ni o‘chirish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{grade}-sinf",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{grades}-sinflar · {count} soatgacha",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{gradesLabel} (Tushlik vaqti)",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{holderName} · {title}. {value}Sertifikat profildan olinadi; yozuv sababi bilan tarixda qoladi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{holderName} · {title}. {value}Sertifikat yozuvi bazadan butunlay o‘chiriladi (audit jurnalida saqlanadi).",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{holderName} · {title}. XP yangi sananing oyiga o‘tadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{holderName} sertifikati ma’lumotlarini yangilang; bog‘liq XP va sana shu zahoti yangilanadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{holderName}{value} · {title}{value2}. Kiritgan: {submittedByName}.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{label} — ixtiyoriy",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{label} · {xp} XP",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{label} · +{xp} XP",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{length} nafar ustoz · {deptClubCount} ta to‘garak",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{length} ta",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{length} ta muammo topildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{length} ta to‘garak",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{level}-daraja: {value}",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{minutes} daqiqa",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{name} sinf rahbari",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{name} sinfi — login va parollar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{name} sinfi · {periodLabel}",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{name} sinfi uchun login va parollar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{name} sinfi o‘quvchilari",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{name} xonasi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{name}ni tahrirlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{name}ni o‘chirish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{period}-soat",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{periodLabel}: {filledClasses} / {length} sinf ro‘yxatini e’lon qildi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{pupils} nafar o‘quvchi · {xp} XP jami",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{rank}-o‘rin",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{start}–{end}",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{step} ga karrali bo‘lsin.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{subjectName} darsini tahrirlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{subjectName} darsini o‘chirish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{subjectName} fani faoli",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{title} nusxasi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{title} rasmi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{total} nafardan {start}–{end} ko‘rsatilmoqda",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{total} ta foydalanuvchi · {page}-sahifa",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{totalXp} XP · {studentCount} {classStudents} · {activeCount} {classActive}",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{value} · avtomatik",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{value} · muddat tugasa ham XP saqlanadi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{value} {length} ta amaldagi yozuv{value2}",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{value} daqiqa",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{value} fan · {value2} dars",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{value} fani e’lon qilinadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{value} jami · {value2} nofaol",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{value} kuniga to‘garak qo‘shish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{value} sinfning jadvali bo‘sh",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{value} ta dars",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{value} ta muvaffaqiyatsiz kirish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{value} ta vaqtinchalik parol",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{value} ta yutuq",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{value} uchun eng faol o‘quvchini tanlang va {value2} fanini e’lon qiling.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{value} uchun XP miqdori va berilish sababini kiriting.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{value} uchun yutuq ma’lumotlarini yangilang.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{value} XP",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{value} yangilik · {value2} podcast",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{value} o‘qituvchiga fan biriktirilmagan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{value} o‘quv yili",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{value} o‘quv yili XP",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{value} o‘quv yilida",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{value}-sinflar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{value}-soat",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{value}-soatdan keyin",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{value}-o‘rin",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{value}-o‘rin uchun o‘quvchi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{value}-o‘rinni bo‘shatish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{value}. Yangi oy fani",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{value}Yozuv o‘chirilmaydi: kim, qachon va nima uchun qaytarib olgani bilan tarixda qoladi va jami XP’dan ayriladi.{value2}",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{xp} XP · {length} ta",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{xp} XP qaytarib olingan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{shift}-smena",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{shift}-smena · {start}–{end}",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "{changed} ta o‘zgarish saqlanmagan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "@{requestedBy} tomonidan yaratildi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "+{value} XP berish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "+{value} XP saqlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "+{xp} XP",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "🏖️ Ta’til davri · Darslar to‘xtatilgan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "1 nafar o‘quvchi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "1 ta yutuq",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "1-smena 2-smena boshlanishidan oldin va barcha darslar bir kun ichida tugashi kerak.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "1-o‘rin",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "1. Oldingi oyning eng faol o‘quvchisi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "1. Sinfni tanlang",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "1. Shaxsiy Ma’lumotlar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "14 raqamli JShShIR",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "16 tagacha",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "2-smena",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "2-smena · {period}-soat",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "2-smena · {value}-soat",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "2-smena boshlanish soati",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "2-smena boshlanish soati jami darslar sonidan oshmasligi kerak.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "2-smena boshlanish vaqti",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "2-smena uchun boshlanish soati va vaqtini birga kiriting.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "2-smenada o‘qiydigan sinflar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "2-o‘qituvchi (ixtiyoriy)",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "2-o‘rin",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "2. Aloqa Ma’lumotlari",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "2. O‘quvchini tanlang",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "20 ta arizangiz ko‘rib chiqilishini kuting.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "24 soat xatolar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "3-o‘rin",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "3. Hudud va Manzil",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "4. Lavozim va Rol",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "47-sonli umumiy o‘rta ta’lim maktabining ochiq portali — 8–11-sinflar dars jadvali, ikki smenali qo‘ng‘iroq tartibi, ustozlar jamoasi va maktab rahbariyati bilan tanishing.",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "5 daqiqa",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "5–8-sinflar",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "60 kun ichida tugaydi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "9 soat va to‘qnashuv nazorati",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "9–11-sinflar",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "A’zo qo‘shish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Adabiyot",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Admin API ruxsat, sessiya va CSRF himoyasi bilan yopilgan.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Admin e’tiborini talab qiladigan holatlar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "admin logini bosh administrator uchun band.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Admin ma’lumotlari o‘zgardi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Admin mukofoti",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Admin nusxani tekshirib tasdiqlagach, sertifikat profilingizda ko‘rinadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Admin panel",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Admin panel ochiq qoladi. Boshqa barcha rollarning mavjud sessiyalari ham texnik ishlar sahifasiga o‘tadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Admin panel yuklanmadi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Admin ruxsatidagi barcha asosiy bo‘limlar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Admin tasdiqlagach sertifikat profilingizda ko‘rinadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Admin tomonidan kiritildi va tasdiqlandi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Administrator",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Administrator kirishi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Administrator yaratildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Administratorlar va super adminlar ro‘yxatga kirmaydi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Adminlar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Adminlar:",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Agar o‘z rasmingizni yuklamasangiz, YouTube videosining muqova rasmi avtomatik ishlatiladi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "AI developer",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Akademik tuzilma",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Akkaunt arxivlandi. Ma’lumotlari saqlandi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Akkaunt faol",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Akkaunt qayta faollashtirildi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Akkaunt xavfsizligi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Akkaunt, rol, profil va parollar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Akkauntingizga kirilgan qurilmalar.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Akkauntlar va biriktirilgan ma’lumotlarni ko‘ring. Shaxsiy ma’lumot, login va parolni faqat administrator o‘zgartiradi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Algebra",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Algoritm tuzadi va ishlaydigan dastur yozadi.",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Almashtirilayotgan ustoz",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Almashtirish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Aloqa ma’lumotlari",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Aloqa o‘rnatilmadi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Amal",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Amal bajarilmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Amal qiladi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Amal qilish muddati",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Amal qilish muddati berilgan sanadan oldin bo‘lishi mumkin emas.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Amal qilish muddati berilgan sanadan oldin bo‘lmasin.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Amal qilish muddati yangi berilgan sanadan oldin bo‘lib qoladi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Amaldagi admin paroli",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Amaldagi admin paroli noto‘g‘ri.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Amaldagi parol",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Amaldagi parol noto‘g‘ri.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Amaldagi parolingiz noto‘g‘ri.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Amaldagi vaqtinchalik parol",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Amallar tarixi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Amalni tasdiqlang.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Andijon viloyati",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Aniq",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Aniq fanlar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Aniq fanlar va IT",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Aniq fanlar yo‘nalishi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "API manzili topilmadi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Aprel",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ariza avval ko‘rib chiqilgan.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Ariza ko‘rib chiqildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ariza ma’lumotlari yoki sanasini tekshiring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Ariza topilmadi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Ariza yuborildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ariza yuborildi. Tasdiqlanmaguncha XP berilmaydi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Arxiv",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Arxiv bo‘sh.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Arxivlangan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Arxivlangan akkauntlar ma’lumotlari saqlanadi va qayta faollashtirilishi mumkin.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Asosiy",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Asosiy ko‘rsatkichlar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Asosiy ma’lumotlar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Asosiy maktabga qaytish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Asosiy mazmunga o‘tish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Asosiy menyu",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Asosiy xavfsizlik va ma’lumot sifati tekshiruvlari muvaffaqiyatli.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Asosiy yutuq bekor qilindi: {0}",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Astronomiya",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Audit amallari hali mavjud emas.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Audit tarixining xavfsiz, maxfiy ma’lumotsiz ko‘rinishi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Auditoriya oldida ishonch bilan so‘zlaydi.",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Avgust",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Avtomatik himoya",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Avval backup oling va tiklanishini tekshiring.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Avval bu ustozning darslarini boshqa ustozga o‘tkazing va faol to‘garaklarini yangilang.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Avval fanni tanlang",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Avval foydalanuvchini tanlang",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Avval oxirgi 24 soatda recovery backup oling va alohida nusxada tiklanishini tekshiring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Avval sinfni tanlang",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Avval vaqtinchalik parolni almashtiring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Axborot xavfsizligi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Backend developer",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Backup boshqaruvi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Backup eskirgan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Backup fayli buzilgan yoki boshqa versiyadan. Boshqa nusxani sinab ko‘ring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Backup fayli paroli (eski shifrlanmagan fayl uchun bo‘sh)",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Backup hajmi noto‘g‘ri.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Backup hajmi ruxsat etilganidan katta.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Backup holati yuklanmadi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Backup paroli kamida 12 belgidan iborat bo‘lsin.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Backup paroli noto‘g‘ri yoki fayl buzilgan.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Backup qismi hajmi noto‘g‘ri.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Backup qismi noto‘g‘ri.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Backup qismi topilmadi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Backup rasmlari bilan tiklandi. Texnik tanaffus holati saqlandi. admin login bilan qayta kiring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Backup so‘raldi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Backup tanlandi. Tarkibi tiklashdan oldin serverda tekshiriladi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Backup tanlanmagan.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Backup tanlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Backup tayyorlanmadi. Rasmlar mavjudligini va uzatish hajmini tekshiring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Backup tekshirilgani, parol va tasdiq talab qilinadi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Backup tiklandi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Backup tiklanishini tekshirish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Backup tiklanmadi: fayl, bog‘lanishlar, jadval yoki admin ma’lumotlari noto‘g‘ri. Mavjud baza saqlandi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Backup tiklanmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Backup uzatishi topilmadi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Backup uchun alohida parol (kamida 12 belgi)",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Backup uchun rasm topilmadi:",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Backup va eksport",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Backup va tiklash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Backup yaratildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Backup yaratilmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Backupda bosh administrator yoki maktab yozuvi yo‘q. Fayl to‘liq emas.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Backupdagi to‘garak jadvalida to‘qnashuv bor: bitta ustoz yoki sinf bir vaqtda ikki joyda. To‘garak vaqtlarini to‘g‘rilab, yangi backup oling.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Backupni tekshirish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Backupni tiklash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Baho emas: dalilga asoslangan ko‘nikma kuzatuvi, qobiliyatlar xaritasi va tasdiqlangan sertifikatlar.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ball (XP)",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ball ≥",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ball to‘plagan o‘quvchilar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ball, sabab va yutuqlar tarixi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ballni {0}–{1} oralig‘ida{2} kiriting.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Ballni {min}–{max} oralig‘ida kiriting.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Barcha akkauntlar uchun login va yangi vaqtinchalik parollarni bitta faylda yuklab oling.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Barcha asosiy tizimlar barqaror",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Barcha fanlar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Barcha ma’lumotlarni saqlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Barcha maktablar uchun global texnik rejim boshqaruvi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Barcha maktablarni ishga tushirish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Barcha maktablarni to‘xtatish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Barcha profil ma’lumotlari muvaffaqiyatli saqlandi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Barcha profil ma’lumotlarini tahrirlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Barcha qurilmalardan chiqarildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Barcha qurilmalardan chiqarish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Barcha rollar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Barcha sinf rahbarlarini o‘z sinfiga tayinlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Barcha sinflar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Barcha sinflar bir vaqtda boshlaydi. Oddiy tanaffus doim 5 daqiqa; katta tanaffus sinf guruhiga qarab belgilanadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Barcha sinflar uchun",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Barcha sinflar uchun ochiq",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Barcha ustozlar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Barcha uchun",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Barcha yangiliklar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Barcha yillar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Barcha yillar tarixi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Barcha yillarda",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Barcha yutuqlar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Barcha o‘quv yillari bo‘yicha: nima uchun, qancha XP, kim kiritgan va kim tasdiqlagan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Barchasi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Barchasi ({length})",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Batafsil izoh",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Batafsil o‘qish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Baza tuzilmasi backupdan eski. Avval yangilanishlarni qo‘llang (npm run db:migrate), keyin tiklang.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bekor qilgan: {value}{value2} — {revokeReason}",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Bekor qilingan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Bekor qilingan sertifikatni tahrirlab bo‘lmaydi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bekor qilinmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Bekor qilish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Bekor qilish sababi",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bekor qilish sababini kamida {0} belgida yozing.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Belgilagan: {author}",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Belgilanmagan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Belgilansa, kunlik davomat saqlanganda bu oy qayta hisoblanmaydi. Belgilanmasa, oy kunlik davomatdan avtomatik hisoblanadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Belgilash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Bergan tashkilot",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Beriladigan XP",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Berilgan {xpAwarded} XP ham olib tashlanadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Berilgan {xpAwarded} XP ham qaytarib olinadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Berilgan sana",
+  "kinds": [
+   "server",
+   "ui"
+  ]
+ },
+ {
+  "text": "Berilgan sana kelajakda bo‘lishi mumkin emas.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Berilgan sana o‘zgartirildi; XP shu oyga o‘tkazildi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "berilgan sana: {0}",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Berilgan sanani faqat super admin o‘zgartiradi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Berilgan sanani to‘g‘ri kiriting.",
+  "kinds": [
+   "server",
+   "ui"
+  ]
+ },
+ {
+  "text": "Berilgan sanani o‘zgartirish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Berilgan: {date}",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Beruvchi tashkilot",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "beruvchi: {0}",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bilim, intizom va yuksak maqsadlar sari.",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Bilim. Izlanish. Imkoniyat.",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Bio",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Bio (English)",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Bio (Qaraqalpaqsha)",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Bio (Русский)",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Biologiya",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Bir vaqtda ko‘pi bilan 3 ta backup uzatish mumkin. Oldingisini yakunlang.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bir o‘quvchi takrorlangan.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Biriktirilgan fanlar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Biriktirilgan fanlar (ixtiyoriy)",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Biriktirilmagan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Birinchi administrator yaratildi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Birinchi administrator yaratildi. Endi login va parolingiz bilan kiring.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Birinchi dars",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Birinchi jamoa a’zosini qo‘shing. Barcha qo‘shimcha maydonlar ixtiyoriy.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Birinchi ta’tilni qo‘shish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Birinchi to‘garakni qo‘shing. Ustozlar va kunlar bo‘yicha to‘qnashuvlar avtomatik tekshiriladi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Birinchi yangilik yoki e’lonni yarating.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Bitiruvchi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Bitta o‘quvchi ro‘yxatda ikki marta bo‘lishi mumkin emas.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Bizning jamoa",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Bosqich va o‘rin",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Bog‘lanish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Bog‘liq sertifikat ham bekor qilinadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Bosh Administrator",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Bosh administrator logini admin bo‘lishi kerak.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bosh adminning admin logini, roli va faol holati o‘zgartirilmaydi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bosh dasturchi",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Bosh hisobchi",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Bosh sahifa",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Bosh sahifa tanishtiruvi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Boshlangan: {date}",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Boshlanish sanasi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Boshlanish va tugash sanalarini to‘liq tanlang.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Boshlanish vaqti",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Boshlanish vaqti *",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Boshlang‘ich",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Boshlang‘ich sozlash kaliti noto‘g‘ri.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Boshlang‘ich ta’lim",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Boshqa",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Boshqa aniq faoliyat",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Boshqa barcha qurilmalardan chiqish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Boshqa lavozim",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Boshqa lavozim nomi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Boshqa qurilmalardan chiqildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Boshqa rasm tanlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Boshqa sertifikat",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Boshqa so‘rov identifikatoridan foydalaning.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Boshqa so‘z bilan qidirib ko‘ring.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Boshqaruv modullari",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Brauzer rasmni qayta ishlay olmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Breadcrumb",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Bu admin akkaunti uchun amal ruxsat etilmagan. Administratorlarni faqat bosh admin boshqaradi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bu amal identifikatori boshqa ro‘yxat uchun ishlatilgan. Oynani qayta oching.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bu amal joriy ma’lumotlarni tanlangan backup holatiga qaytaradi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Bu amal ruxsat etilmagan.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bu amal uchun ruxsatingiz yo‘q.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bu backup boshqa maktabniki. O‘z maktabingiz backupini tanlang.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bu bo‘lim uchun migratsiya hali qo‘llanmagan. Avval backup va alohida sinov talab qilinadi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bu bo‘limdagi ma’lumotlar login qilmagan mehmonlarga ham ko‘rinadi. Yangiliklarni Yangiliklar bo‘limida alohida ochiq e’lon qiling.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Bu daraja uchun XP berilmaydi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Bu dars uchun o‘quvchilar ro‘yxati bo‘sh.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Bu darsning davomati yoki o‘rinbosarlik tarixi bor. Darsni tahrirlang; tarixni o‘chirish mumkin emas.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bu davr uchun hali natija yo‘q.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Bu davr uchun maktab TOP-{CONDUCT_SCHOOL_LIMIT} hali e’lon qilinmagan.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Bu davr uchun natijalar mavjud emas.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Bu davr uchun ro‘yxatni butunlay tozalaysizmi?",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Bu fan nofaol. Avval fanlar bo‘limida uni faollashtiring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bu fan tanlangan o‘qituvchiga biriktirilmagan.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bu faylda login hashlar mavjud. Xavfsizlik uchun amaldagi admin parolini qayta tasdiqlang.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Bu foydalanuvchi jadvalda ishlatilgan; avval bog‘lanishlarni yangilang.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bu foydalanuvchilar ilk kirishda parolini almashtirishi kerak.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Bu kunda dars yo‘q.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Bu kunga darslar kiritilmagan.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Bu login band. Boshqa login tanlang.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bu login band. Maktab uchun boshqa login tanlang.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bu login va parol bir nechta maktabda ishlatilgan. Maktabni tanlang yoki administratorga murojaat qiling.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bu login yoki o‘quvchi kodi allaqachon mavjud.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bu manzil uchun so‘rov usuli ruxsat etilmagan.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bu ro‘yxat ustoz va ma’muriyat uchun.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bu sana uchun davomat hali belgilanmagan.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Bu sertifikat (ID raqami bilan) allaqachon kiritilgan.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bu sertifikat turi uchun XP jadvali mavjud emas.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bu sinf ushbu o‘quv yilida allaqachon mavjud.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bu sinf uchun dars jadvali hali kiritilmagan.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Bu sinf uchun nominatsiya belgilash huquqi sizga berilmagan.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bu sinf uchun oylik 3 ta Teacher’s Choice limiti to‘lgan.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bu sinf uchun shu oyda: {count} / 3 ta tanlov.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Bu sinfda faol o‘quvchi topilmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Bu sinfda faol o‘quvchi yo‘q.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bu sinfga hali faol o‘quvchi biriktirilmagan.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Bu sinflar guruhga biriktirilmagan: {0}",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bu tur ustozlar uchun.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bu tur va fan bo‘yicha sertifikat allaqachon kiritilgan. Avval mavjud yozuvni tekshiring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bu tur va fan bo‘yicha sertifikat allaqachon mavjud.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bu tur o‘quvchilar uchun.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bu ustoz XP’si o‘quvchi natijasiga bog‘langan. Uni o‘quvchining asosiy yutug‘ini bekor qilish orqali boshqaring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bu ustozga biriktirilgan 8–11-sinflarda faol o‘quvchilar topilmadi. Dars jadvalini tekshiring.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Bu vaqtda sinf yoki o‘qituvchining boshqa darsi bor.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bu vaqtda sinf yoki o‘qituvchining to‘garak mashg‘uloti bor.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bu vaqtda tanlangan sinf yoki ustozning boshqa darsi/to‘garagi bor.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bu voqea uchun boshqa yozuv mavjud.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bu voqea uchun XP avval berilgan. Mavjud yozuvni tekshiring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bu XP allaqachon bekor qilingan.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bu yil XP kiritilmagan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Bu yuborish identifikatori boshqa yutuq uchun ishlatilgan. Oynani qayta oching.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bu yutuq sertifikatga bog‘langan. Uni o‘chirish uchun avval sertifikatni «Sertifikatlar» bo‘limidan o‘chiring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bu o‘qituvchi dars yoki to‘garak jadvalida ishlatilgan. Avval mashg‘ulotlarni boshqa o‘qituvchiga o‘tkazing.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bu o‘quv yili avval yakunlangan.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bu o‘quvchi uchun ariza yubora olmaysiz.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bu o‘quvchi shu davrda boshqa sinf ro‘yxatida turibdi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bu o‘quvchi shu oyda allaqachon tanlangan.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bu o‘quvchiga shu sertifikat uchun qo‘lda XP berilgan: “{0}”. Avval o‘sha yozuvni bekor qiling.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Bugun",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Bugungi darslar, davomat, o‘rinbosarlik va murojaatlar bitta joyda.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Butun bazani almashtirishni faqat bosh admin bajaradi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Butun bazani tiklashni faqat admin loginli bosh admin bajaradi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Butun maktab",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Bo‘lim",
+  "kinds": [
+   "server",
+   "ui"
+  ]
+ },
+ {
+  "text": "Bo‘lim hozircha ishlamayapti",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Bo‘limlar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Bo‘sh qoldirilsa: {suggestedExpiry}",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Bo‘sh qoldirilsa: muddatsiz",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "CEFR (ingliz tili, multilevel)",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "CEFR B1",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "CEFR B2",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "CEFR C1",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Close",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Command Palette",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "CSV eksport",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ctrl K",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Dalil",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Dalil / Hujjat havolasi (ixtiyoriy)",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Dalil manbai",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Dalil rasmi (ixtiyoriy)",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Dalil rasmi tayyor",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Dalil topilmadi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Dalil:",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Dalil: {value}",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Dalilni baholaydi, xatoni topadi.",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Dalilni kamida 10 belgida yozing: nimani kuzatdingiz?",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Dalilni ko‘rish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Daqiqa (masalan: 25)",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Daraja",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Daraja (1–11)",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "darajaga qarab",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Darajani ro‘yxatdan tanlang.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Darajani tanlang.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Darajani tanlang…",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Dars almashtirildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Dars biriktirishingiz o‘zgargan. Sahifani yangilang.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Dars bo‘yicha qaydlar; bir o‘quvchi bir kunda bir necha darsda hisoblanadi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Dars davomiyligi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Dars davomiyligi {duration} daqiqa · Katta tanaffus {after}-soatdan keyin ({breakMinutes} daqiqa)",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Dars davomiyligi {duration} daqiqa · Tanaffus 5 daqiqa (katta tanaffus yo‘q)",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Dars jadvaldan o‘chirildi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Dars jadvali",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Dars jadvali va “Oy fani” tanlovi uchun fanlar katalogi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Dars jadvalida darsi yo‘q",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Dars jadvalida sizga biriktirilgan sinf yo‘q. Jadval kiritilgach o‘quvchilar shu yerda chiqadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Dars ma’lumotlarini tekshiring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Dars qo‘shildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Dars qo‘shish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Dars topilmadi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Dars va davomat ma’lumotlarini tekshiring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Dars va qo‘ng‘iroqlar tartibi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Dars vaqti yoki ustoz to‘qnashuvi",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Dars yangilandi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Dars yangilandi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Dars o‘tadigan sinflar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Dars o‘zgardi. Sahifani yangilang.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Dars o‘chirildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Darsdagi faollik va mehnat uchun",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Darslar soni",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Darsni tanlang — o‘quvchilar ro‘yxati shu yerda ochiladi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Darsni yopish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Dasturlash",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Dasturlash, raqamli vositalar va xavfsiz internet.",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Dasturchi",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Data Collector & Platform Coordinator",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Database o‘zgarishini boshlashdan oldin shu rejimni yoqing. Ish tugagach “Saytni ishga tushirish” tugmasini bosing.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Davlat",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Davlat nomi {place} belgidan oshmasin.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Davlat va huquq asoslari",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Davom etishdan oldin vaqtinchalik parolni almashtiring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Davomat",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Davomat hisoboti",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Davomat kunlari tanlangan oydagi kunlar sonidan oshmasligi kerak.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "davomat qaydi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Davomat qo‘lda kiritilgan; kunlik davomat bu oyni qayta hisoblamaydi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Davomat saqlandi. {0} ta o‘quvchining oylik ko‘rsatkichi qo‘lda tuzatilgani uchun o‘zgartirilmadi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Davomat va oylik ko‘rsatkichlar saqlandi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Davomat o‘zgartirildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Davomati yozilgan dars ustozini o‘zgartirib bo‘lmaydi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Davomatni saqlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Davomiyligi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Davr formati noto‘g‘ri.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Davr scope=month yoki scope=year bo‘lishi kerak.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Davr turi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Davr YYYY-MM yoki YYYY ko‘rinishida bo‘lishi kerak.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "deb yozing",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Dekabr",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Direktor",
+  "kinds": [
+   "data",
+   "ui"
+  ]
+ },
+ {
+  "text": "Direktor F.I.Sh.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Direktor o‘rinbosari",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Direktor:",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Dizayner",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Dushanba",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Dushanba – Juma",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Dushanba – Shanba",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Dushanba – Shanba · 08:00 – 17:20",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "E’lon",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "E’lon qilingan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "E’lon qilingan podcast uchun havola majburiy.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "E’lon qilingan podcastlar mavjud emas",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "E’lon qilinganlar ({publishedCount})",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "E’lon qilish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "E’lon vaqti",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "E’lonlar va rasmli postlar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "E’tibor talab qilinadi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Egasi turi noto‘g‘ri.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Eksport faqat administrator uchun.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Eksport formati csv yoki json bo‘lishi kerak.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Eksport yuklanmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Eksport, nusxa va tiklash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Eksportni yuklash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Email",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Email (ixtiyoriy)",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Email manzil noto‘g‘ri kiritilgan.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Email pochta",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Email:",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Eng faol o‘quvchi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Eng faol o‘quvchi va yangi fanni e’lon qilish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Eng faol o‘quvchilar va sinflar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Eng kuchli sinflar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Eng ko‘p sertifikatlar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Eng odobli o‘quvchilar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Eng yuqori natija",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "English",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Epizod haqida to‘liq tafsilotlar kiritilmagan.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Epizod ma’lumotlarini to‘ldiring, o‘z kompyuteringizdan rasm yuklang va pastdagi jonli preview orqali tekshiring.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Epizod tafsilotlari tez orada qo‘shiladi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Erishilgan natijani yozing…",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Erkin XP",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Erkin XP miqdori",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Erkin XP mukofoti",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Eski jadval tarixda saqlanadi; yangi yil uchun jadval qaytadan kiritiladi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "example@gmail.com",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Excel faylini yuklab olish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Experience, interests and contribution to the team…",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "F.I.Sh.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "F.I.Sh. yoki guruh",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Familiya {name} belgidan oshmasin.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Familiyasi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Fan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Fan (ixtiyoriy)",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Fan / Sinf",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Fan bilimlarini qo‘llash, masala yechish va tadqiqot.",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Fan biriktirilmagan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Fan bo‘yicha filtr",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Fan holati o‘zgargan.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Fan ma’lumotlarini tekshiring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Fan nomi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Fan nomi va o‘qituvchini tekshiring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Fan nomi, qisqa kodi va interfeys rangini kiriting.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Fan oyligi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Fan saqlandi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Fan saqlanmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Fan sertifikatlari",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Fan tanlanmagan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Fan tezkor yaratildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Fan topilmadi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Fan va tadqiqot",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Fan XP",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Fan yangilandi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Fan yangilandi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Fan yaratildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Fan o‘qituvchiga biriktirildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Fan g‘olibi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Fan g‘olibligi hali yo‘q",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Fan g‘olibliklari",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Fanlar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Fanlar va o‘qituvchi biriktiruvi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Fanlar yuklanmadi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Fanni tahrirlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Fanni tanlang…",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Faol",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Faol adminlar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Faol akkaunt",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Faol fan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Faol fan topilmadi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Faol foydalanuvchi topilmadi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Faol foydalanuvchi va XP mezonini tekshiring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Faol holatda",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Faol oyna",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Faol sessiya yo‘q.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Faol sessiyalar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Faol sinf",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Faol sinf biriktirilmagan",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Faol sinf topilmadi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Faol sinflar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Faol sinflar uchun dars jadvalini to‘ldiring.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Faol to‘garaklar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Faol ustozni tanlang.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Faol o‘quvchi topilmadi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Faol o‘quvchi yoki ko‘nikma topilmadi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Faol o‘quvchi yo‘q",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Faol o‘quvchilar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Faol o‘quvchilari bor sinfni nofaol qilib bo‘lmaydi. Avval o‘quvchilarni boshqa sinfga o‘tkazing.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Faollashtirish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Faqat administrator uchun.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Faqat e’lon qilingan va barcha uchun yangiliklar ochiq sahifaga chiqadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Faqat faol yutuqni tahrirlash mumkin.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Faqat faol o‘qituvchi yoki ma’muriyat xodimi tayinlanadi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Faqat http yoki https havola kiriting.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Faqat JPG, PNG yoki WebP rasm yuklang.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Faqat ma’muriyatga ko‘rinadi, o‘quvchilarga chiqmaydi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Faqat mening sinflarim",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Faqat siz o‘tadigan darslar — barcha sinflaringiz bo‘yicha.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Faqat tanlangan sana uchun o‘rinbosar tayinlandi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Faqat tasdiqlangan sertifikatlar; muddati tugagan sertifikat va uning XP’si saqlanib qoladi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Faqat tasdiqlangan sertifikatni bekor qilish mumkin.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Faqat tekshiruvdagi yoki tasdiqlangan sertifikat sanasini o‘zgartirish mumkin.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Faqat to‘garagi bor ustozlar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Faqat vaqtinchalik parolda",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Faqat o‘z faningiz va sinfingiz o‘quvchisi uchun yuboring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Faqat o‘z portfolioingizni ko‘rishingiz mumkin.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Faqat o‘z sinfingiz jadvalini ko‘rishingiz mumkin.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Faqat o‘z sinfingiz to‘garaklarini ko‘rishingiz mumkin.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Faqat o‘z yutuqlaringizni ko‘rishingiz mumkin.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Faqat o‘z yutuqlaringizni yuklab olishingiz mumkin.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Faqat o‘zingiz biriktirilgan maktab ma’lumotlarini ko‘rishingiz mumkin.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Faqat o‘zingiz dars beradigan sinf o‘quvchilarini ko‘rishingiz mumkin.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Faqat o‘zingiz dars beradigan sinf o‘quvchisining ko‘nikmasini tasdiqlay olasiz.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Faqat o‘zingiz dars beradigan sinfdan tanlashingiz mumkin.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Faqat o‘zingizga biriktirilgan dars davomatini ko‘rasiz.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Fayl tiklash transactionida tekshiriladi va barcha o‘zgarishlar bekor qilinadi. Joriy ma’lumotlar saqlanadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Fayl to‘liq tiklash tekshiruvidan o‘tdi. Joriy ma’lumotlar o‘zgarmadi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Fayl to‘liq yuklanmadi. Qaytadan urinib ko‘ring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Fayl:",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Faylni hozir yuklab oling yoki chop eting: oyna yopilgach parollarni qayta ko‘rib bo‘lmaydi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Faylni tekshirish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Fevral",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Fikrlash",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Filtrni o‘zgartirib ko‘ring.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Fizika",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Foydalanuvchi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Foydalanuvchi holati o‘zgargan.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Foydalanuvchi ma’lumotlarini tekshiring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Foydalanuvchi noto‘g‘ri.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Foydalanuvchi paroli yangilandi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Foydalanuvchi profili o‘zgartirildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Foydalanuvchi saqlanmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Foydalanuvchi topilmadi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Foydalanuvchi topilmadi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Foydalanuvchi turi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Foydalanuvchi yangilandi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Foydalanuvchi yangilandi.",
+  "kinds": [
+   "server",
+   "ui"
+  ]
+ },
+ {
+  "text": "Foydalanuvchi yaratildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Foydalanuvchi yoki yil noto‘g‘ri.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Foydalanuvchi o‘chirildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Foydalanuvchi o‘chirildi. Tarixiy jadval va natijalar yaxlitligi saqlandi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Foydalanuvchi o‘chirilmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Foydalanuvchilar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Foydalanuvchilar yuklanmadi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Foydalanuvchilarga ko‘rinadigan izoh",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Foydalanuvchini qidirish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Foydalanuvchini tahrirlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Foydalanuvchini tanlang",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Foydalanuvchini o‘chirish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Fransuz tili",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Front end developer",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Frontend developer",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Fullstack developer & Algo Expert",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Futbol",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Future plans and aspirations…",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Geografiya",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Geografiya / Iqtisodiy bilim asoslari",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Geometriya",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Goethe / DELF (nemis, fransuz)",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Guruhga kiradigan sinflar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ha, backupni tiklash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ha, vaqtincha to‘xtatish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ha, o‘chirilsin",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ha, o‘chirish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Hafta kuni",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Hafta kuni *",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Hafta kuni noto‘g‘ri.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Haftalik darslar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Haftalik darslar:",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Haftalik yagona jadval ko‘rinishi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Haftalik:",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "haftasiga {count} soat",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Hajm:",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Hali birorta o‘quv yili yakunlanmagan.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Hali boshlanmagan davr uchun nominatsiya e’lon qilib bo‘lmaydi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Hali hech kim tayinlanmagan. Hozircha nominatsiyani faqat administrator belgilay oladi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Hali kirmagan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Hali kuzatuv qayd etilmagan.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Hali ma’lumot kiritilmagan.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Hali maqsad kiritilmagan.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Hali qo‘lda backup yaratilmagan.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Hali tanlanmagan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Hali yozuvlar yo‘q.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Hali yutuq kiritilmagan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Hamshira",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Haqiqatan ham",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Har bir dars davomiyligi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Har bir dars uchun davomiylik kiriting.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Har bir maktab alohida ma’lumotlar bazasi sxemasida ishlaydi. Bu yerdan yangi maktab qo‘shishingiz va maktablar o‘rtasida o‘tishingiz mumkin.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Har bir sertifikat turi va darajasi uchun beriladigan standart XP miqdorlarini sozlang. O‘zgarishlar faqat yangi tasdiqlanadigan sertifikatlarga ta’sir qiladi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Har bir sinfdan eng odobli 3 nafar va maktab bo‘yicha eng odobli 5 nafar o‘quvchi. Tanlovni administrator tayinlagan mas’ul shaxslar o‘tkazadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Har bir sinfdan ko‘pi bilan {CONDUCT_CLASS_LIMIT} ta o‘quvchi tanlanadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Har bir ustun shu oyda tasdiqlangan XP va yutuqlar yig‘indisi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Har bir XP nima uchun, qayerdan, kim kiritgani va kim tasdiqlagani bilan — barcha yillar bo‘yicha.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Har bir yil yakunida jadval, a’zolik va davomat o‘zgarmas nusxada saqlanadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Har bir o‘quvchi birinchi kirishda parolini almashtiradi. Ro‘yxatni tarqatib bo‘lgach yo‘q qiling.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Har bir o‘quvchi birinchi kirishda o‘z parolini almashtiradi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Har bir shaxsiy va manzil ma’lumotingizni alohida tahrirlang va saqlang.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Har kim birinchi kirishda parolini almashtiradi. Ro‘yxatni tarqatib bo‘lgach yo‘q qiling.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Har kim birinchi kirishda o‘z parolini almashtiradi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Har oy yoki butun o‘quv yili uchun alohida ro‘yxat saqlanadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Harf",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Havolani to‘liq ochish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Hisob davri",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Hisobot yilini to‘liq kiriting",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Hisobchi",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Holat",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Holat bo‘yicha filtr",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Holat filtri noto‘g‘ri.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Holatni o‘zgartirib bo‘lmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Hozir davom etmoqda",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Hozir maktabda ta’til davom etmoqda:",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Hozir maktabda ta’til:",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Hozir zaxira nusxa olish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Hozirgi faol maktab",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Hozircha faol to‘garak yo‘q.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Hozircha murojaatlar yo‘q.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Hozircha ta’tillar belgilanmagan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Hozircha yangilik e’lon qilinmagan.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "HSK (xitoy tili)",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Hudud ko‘rsatilmagan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Hujjat, jadval, taqdimot va onlayn vositalar.",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Hujjatdagi berilgan sanani kiriting.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Hujjatni ochish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Huquq",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "ℹ️ {value}",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Identifikator noto‘g‘ri.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "IELTS 6.0–6.5",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "IELTS 7.0–7.5",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "IELTS 8.0+",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Ijodkorlik",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Ijtimoiy fanlar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ijtimoiy faollik",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Ijtimoiy pedagog",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Ikkala sinf guruhi ham kiritilishi kerak.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Ikki bosqichli himoya yoqildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ikki smenali tizimli ta’lim va faol maktab hayoti.",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Ikkinchi smena tartibi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ikkinchi ustoz (ixtiyoriy)",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ikkinchi o‘qituvchi birinchi o‘qituvchidan boshqa bo‘lishi kerak.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Ikkinchi o‘qituvchiga ham shu fan biriktirilgan bo‘lishi kerak.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Ilmiy yozish",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Ilg‘or",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Informatika",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Ingliz tili",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "INTILSCHOOL boshqaruvi, tizim xavfsizligi va ma’lumotlar sifati uchun yagona operatsion markaz.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "INTILSCHOOL maktab jamoasini birlashtiradi. Bu yerda maktab hayoti, yangiliklar va ustozlar bilan tanishishingiz mumkin.",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "INTILSCHOOL media markazi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Iqtisodiy bilim asoslari / Geografiya",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Iqtisodiyot",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Ism 1–{name} belgidan iborat bo‘lsin.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ism yoki fan bo‘yicha qidirish…",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ism yoki sinf bo‘yicha qidirish…",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ism, login yoki o‘quvchi kodi…",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ism, sinf yoki lavozim…",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ismdan boshqa barcha ma’lumotlarni keyin ham to‘ldirish mumkin.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ismi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ismi bir xil akkauntlar bor — qo‘lda tekshiring",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Ismni kiriting.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "IT sertifikati (Cisco, Microsoft, Google…)",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Ixtiyoriy",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Iyul",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Iyun",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Izoh",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Izoh (ixtiyoriy)",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Izoh / Yutuq sababi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Izoh yoki e’lon (ixtiyoriy)",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Izoh{value}",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Izchil va asosli mulohaza yuritadi.",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Ishga tushirilmoqda...",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ishlamoqda",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ishni boshlaydi va boshqalarni ergashtiradi.",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Ichki sabab",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Jadval ko‘rinishi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Jadval, biriktirish va o‘rinbosarlik tekshiruvi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Jadvalda faqat o‘qituvchi faniga mos dars tanlanishi uchun fanlarni biriktiring.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Jadvalda ishlatilayotgan fanlarni ustozdan olib tashlab bo‘lmaydi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Jadvalda ishlatilayotgan fanlarni o‘qituvchidan olib tashlab bo‘lmaydi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Jadvalni saqlab bo‘lmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Jadvalni chop etish yoki PDF sifatida saqlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Jahon tarixi",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Jami berilgan XP",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Jami maktablar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Jami XP",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Jami o‘qituvchilar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Jami o‘quvchilar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Jamoa a’zolari",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Jamoa a’zolari hali kiritilmagan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Jamoa a’zosi ma’lumotlarini tekshiring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Jamoa a’zosi qo‘shildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Jamoa a’zosi qo‘shildi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Jamoa a’zosi topilmadi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Jamoa a’zosi yangilandi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Jamoa a’zosi yangilandi.",
+  "kinds": [
+   "server",
+   "ui"
+  ]
+ },
+ {
+  "text": "Jamoa a’zosi o‘chirildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Jamoa a’zosi o‘chirildi.",
+  "kinds": [
+   "server",
+   "ui"
+  ]
+ },
+ {
+  "text": "Jamoa a’zosini qo‘shish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Jamoa a’zosini tahrirlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Jamoa tarkibi tez orada joylanadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Jamoa yuklanmadi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Jamoa, bio va maqsadlar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Jamoada ishlash",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Jamoat ishlarida muntazam qatnashadi.",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Jarayonda",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Jismoniy tarbiya",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "JLPT (yapon tili)",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Jonli Preview (Haqiqiy ko‘rinish)",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Joriy yil uchun faol sinflar yo‘q.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Joriy o‘quv yili XP",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "JPG, PNG yoki WebP · 10 MB gacha.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "JPG, PNG yoki WebP · 10 MB gacha. Rasm avtomatik siqiladi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "JPG, PNG yoki WebP · maksimal 10 MB. Rasm avtomatik siqiladi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "JPG, PNG yoki WebP rasm tanlang",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "JPG, PNG yoki WebP. Rasm avtomatik siqiladi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "JSON",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Juda ko‘p noto‘g‘ri urinish. 15 daqiqadan keyin qayta urinib ko‘ring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Juma",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "JShShIR 14 ta raqamdan iborat bo‘lsin yoki bo‘sh qoldiring.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kadrlar bo‘yicha inspektor",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Kamida 12 belgi, katta-kichik harf, raqam va maxsus belgi; ko‘pi bilan 72 UTF-8 bayt.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kamida 5 belgi. Murojaat egasiga ko‘rinadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kartada ko‘rinadigan 2–3 jumla",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kategoriya",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Katta tanaffus",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Katta tanaffus · {minutes} daqiqa",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Katta tanaffus (daqiqa)",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Katta tanaffus bor",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Katta tanaffus oxirgi darsdan oldin bo‘lishi kerak.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Katta tanaffus va tushlik vaqti",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Katta tanaffus yo‘q",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Katta tanaffus yo‘q — darslar orasida 5 daqiqalik oddiy tanaffus qo‘llanadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Katta tanaffus o‘chirilgan — barcha darslar orasida 5 daqiqalik oddiy tanaffus bo‘ladi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kelajak davomatini belgilab bo‘lmaydi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Kelajak maqsadim",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kelajak maqsadlari",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kelajak oyiga tanlov berib bo‘lmaydi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Kelajak sana uchun davomat belgilanmaydi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kelajak sanasiga XP berib bo‘lmaydi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Kelajak soati",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Kelajakdagi maqsadi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kelajakdagi maqsadingiz…",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kelajakdagi maqsadlar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kelajakdagi maqsadlar (English)",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kelajakdagi maqsadlar (Qaraqalpaqsha)",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kelajakdagi maqsadlar (Русский)",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kelajakdagi rejalari va maqsadlari…",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kelajakdagi o‘rinbosarlik bilan to‘qnashuv. Avval o‘rinbosarni yangilang.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Kelajakdagi o‘rinbosarlik yaroqsiz — ustoz bo‘sh emas yoki fanga biriktirilmagan",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Keyingi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Keyingi bosqichdagi public leaderboard uchun tayyor sozlama",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Keyingi vaqtlar avtomatik siljiydi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Keyingi yil sinflari mavjud. Avval qo‘lda tekshirish kerak.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Kechikdi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kim",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kim nominatsiya belgilashini tanlang. Sinf uchun tayinlangan shaxs faqat o‘sha sinfning 3 nafarini, butun maktab uchun tayinlangan shaxs esa barcha sinflarni va maktab TOP-5 ni belgilaydi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kim, qachon va nimani o‘zgartirgani.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kimlar ko‘radi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kimlar uchun",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kimlar uchun ekanini tanlang va parolingizni kiriting.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Kimning sertifikatlari",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kimyo",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Kiritgan",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Kiritgan:",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "kiritgan: {0}",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Kiritilgan sertifikat darhol tasdiqlanadi va belgilangan XP qo‘shiladi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kiritilgan sertifikat darhol tasdiqlanadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kirish ma’lumotlari",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kirish ma’lumotlaringiz o‘zgardi. Qaytadan kiring va tiklashni boshidan bajaring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Kirish urinishi rad etildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kitob",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kod",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kompyuterdan rasm tanlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Koordinator",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Koordinator lavozimi (ixtiyoriy)",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Koordinator tomonidan kiritildi va tasdiqlandi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Koordinatorlar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Koreys tili",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Koreys tili / Rus tili",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Kotib / ish yurituvchi",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Kun tartibi va sog‘lom odatlarga amal qiladi.",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Kunlar bo‘yicha",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kunlar bo‘yicha to‘garaklar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kunlar kesimidagi kartochkalar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kunlar yig‘indisi {monthLength} dan oshmasligi kerak.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kunlik",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kunlik darslar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kunlik ishlar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kurs nomi va soati",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Kurs yoki imtihon darajasi",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Kutilayotganlar yuqorida turadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kutilmagan xatolik yuz berdi. Qayta urinib ko‘ring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Kutilmoqda",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kutubxonachi",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Kuzatgan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kuzatilgan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kuzatilgan ko‘nikmalar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "kuzatilmagan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kuzatilmagan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kuzatuv",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kuzatuv qamrovi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kuzatuv qo‘shish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kuzatuv sanasi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kuzatuv sanasi so‘nggi bir yil ichida va bugundan kech bo‘lmasligi kerak.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Kuzatuv saqlandi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Kuzatuv saqlanmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kuzatuvlar tarixi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kuzatuvni saqlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kuzgi, qishki, bahorgi yoki yozgi kanikullarni qo‘shib, darslarni to‘xtatishingiz mumkin.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kuch ko‘rsatkichi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Kuchli parol taklif qilish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ko‘nikma",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ko‘nikma kuzatuvi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ko‘nikma kuzatuvi saqlandi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ko‘nikma profili",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ko‘nikma profiliga qo‘shmaslik",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ko‘nikma, daraja va kamida 10 belgili dalilni kiriting.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Ko‘nikmalar va sertifikatlar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ko‘nikmalar va sertifikatlar bo‘limi uchun 0024 migratsiyasini qo‘llash kerak.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Ko‘nikmalar xaritasi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ko‘nikmalarni kuzatish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ko‘nikmani tanlang.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ko‘nikmani ustoz yoki ma’muriyat tasdiqlaydi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Ko‘nikmani ustoz yordami bilan, tanish vaziyatda qo‘llaydi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ko‘p maktab boshqaruvi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ko‘rib chiqish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "ko‘rib chiqishni kutmoqda",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ko‘rinish tartibi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ko‘rish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ko‘rsatish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ko‘rsatkichlarni tekshiring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Ko‘cha, uy, xonadon yoki o‘quv binosi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Lavozim",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Lavozim {position} belgidan oshmasin.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Lavozim yoki jamoadagi vazifasi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Lavozimni tanlang",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Liderlik va jamoa",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Liga reytingi eksport qilindi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Liga reytingi yuklab olindi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Liga yakuni yangilandi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Linux serverda uni /etc/intilschool/env fayliga yozib, xizmatni qayta ishga tushiring (Netlify’da — Environment Variables ichiga kiritib, qayta deploy qiling).",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Login",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Login / kod",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Login orqali kiradi; ochiq registratsiya mavjud emas.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Login prefiksi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Login sahifasi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Login va parollar ({count} ta)",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Login va parollar tayyorlanmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Login va parollarni tayyorlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Login yoki parol noto‘g‘ri.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Login yoki parol o‘zgargan. Qayta kiring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Login:",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Login/parol",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Loyiha",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Loyiha rahbari",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Loyiha Rahbari",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Loyiha yoki ish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Loyiha yuritish",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Ma’lumot saqlanmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ma’lumot yuklanmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ma’lumot yo‘qolishidan himoyalanish uchun ilk backupni yuklab oling.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ma’lumotlar bazasi avtomatik snapshotlari va operatsion JSON nusxalari.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ma’lumotlar eksport qilindi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ma’lumotlar saqlandi.",
+  "kinds": [
+   "server",
+   "ui"
+  ]
+ },
+ {
+  "text": "Ma’lumotlar saqlanmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ma’lumotlar sifati",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ma’lumotlar va rasmlarni saqlaydigan parol bilan shifrlangan backup (.intil). Ochilgan hajmi 128 MB gacha; faylni xavfsiz joyda saqlang.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ma’lumotlar yuklanmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ma’lumotlar yuklanmoqda…",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ma’lumotlar o‘zgardi. Oldindan ko‘rishni yangilang.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Ma’lumotlaringiz xavfsiz. Texnik ishlar tugagach mavjud login va parolingiz bilan davom etasiz.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ma’lumotlarni saqlab bo‘lmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ma’lumotlarni saqlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ma’lumotlarni tahrirlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ma’lumotlarni tekshiring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Ma’muriyat",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ma’muriyat ko‘rib chiqqach, natija shu ro‘yxatda ko‘rinadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ma’muriyat tasdiqlagach XP qo‘shiladi va sertifikat o‘quvchi profilida ko‘rinadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ma’muriyat uchun",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ma’muriyat xodimi uchun lavozim majburiy.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Ma’muriyat yutuqlarni qo‘shgach ular shu yerda ko‘rinadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ma’muriyatdagi aniq lavozimi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ma’naviy-ma’rifiy ishlar bo‘yicha direktor o‘rinbosari",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Maktab",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Maktab administratori hisobi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Maktab administratori logini",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Maktab administratori logini:",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Maktab administratori paroli",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Maktab bosqichi — 1-o‘rin",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Maktab bosqichi — 2-o‘rin",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Maktab bosqichi — 3-o‘rin",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Maktab bosh sahifasiga qaytish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Maktab bo‘yicha ko‘pi bilan {CONDUCT_SCHOOL_LIMIT} ta o‘quvchi tanlanadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Maktab bo‘yicha nominatsiyani faqat administrator tayinlagan mas’ul shaxslar belgilaydi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Maktab bo‘yicha TOP-{CONDUCT_SCHOOL_LIMIT}",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Maktab bo‘yicha TOP-{CONDUCT_SCHOOL_LIMIT} · {periodLabel}",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Maktab CSV",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Maktab direktori",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Maktab haqida",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Maktab hayoti, o‘quvchilar yutuqlari, ustozlar tajribasi va oy qahramonlari haqidagi video va audio epizodlar.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Maktab hayotidagi voqealar va e’lonlar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Maktab ko‘rsatkichlari",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Maktab ma’lumotlari",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Maktab ma’lumotlari saqlandi.",
+  "kinds": [
+   "server",
+   "ui"
+  ]
+ },
+ {
+  "text": "Maktab ma’lumotlari topilmadi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Maktab ma’lumotlari yangilandi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Maktab ma’lumotlari yuklanmadi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Maktab ma’lumotlarini tekshiring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Maktab ma’muriyati",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Maktab ma’muriyati tomonidan ta’til faollashtirilgan. Shu kunlarda darslar to‘xtatiladi va davomat olinmaydi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Maktab Maslaxatchisi (tarbiya fani)",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Maktab nomi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Maktab pedagoglari",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Maktab qo‘ng‘iroqlar va katta tanaffus jadvali",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Maktab qo‘shish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Maktab rasmi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Maktab rasmini tanlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Maktab sozlamalarida shanba kuni dars o‘chirilgan.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Maktab sozlamalarida shanba kuni mashg‘ulot o‘chirilgan.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Maktab taraqqiyoti uchun bir maqsad yo‘lida ishlayotgan jamoamiz bilan tanishing.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Maktab topilmadi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Maktab to‘garaklari, olimpiada to‘garaklari va sport mashg‘ulotlarining ustozlar hamda kunlar bo‘yicha yagona jadvali.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Maktab yangiliklari, muhim e’lonlar, tadbirlar va o‘quvchilar yutuqlari bir joyda.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Maktab yaratildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Maktab yaratilmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Maktab, foydalanuvchilar, sinf, fan va dars jadvali ma’lumotlari arxivi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Maktabda 8, 9 va 11-sinflar 1-smenada (08:00–13:05), 10-sinflar esa abetdan keyingi 2-smenada (13:15–17:20) tahsil oladi. Ochiq portal orqali dars jadvallari, o‘qitiladigan fanlar, ustozlar jamoasi va reytingni kuzatishingiz mumkin.",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Maktabga yordam",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Maktablar ({count})",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Maktablar boshqaruvi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Maktablar va super adminlar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Maktabni almashtirish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Maktabni tahrirlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Maktabni tanlang",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Maktabning eng odobli o‘quvchilari",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Maktabning to‘liq nomi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Malaka oshirish kursi",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Malaka toifasi (attestatsiya)",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Manba",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Mantiqiy fikrlash",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Manual snapshot uchun NETLIFY_API_TOKEN sozlanmagan. Operatsion JSON eksportdan foydalaning yoki provider backup rejasini alohida yoqing.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Manzil",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Manzil {address} belgidan oshmasin.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Manzil:",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Maqsadga mos, aniq matn yozadi.",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Marhamat tumani ixtisoslashtirilgan maktabida chuqurlashtirilgan fan darslari, to‘garaklar, fan oyliklari va o‘quvchilarning akademik hamda ijodiy yutuqlarini rag‘batlantiruvchi reyting tizimi yo‘lga qo‘yilgan.",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Marhamat tumani ixtisoslashtirilgan maktabining rasmiy ochiq portali — dars jadvali, fan to‘garaklari, ustozlar jamoasi, yangiliklar va o‘quvchilar reytingini kuzatib boring.",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Markaz — kuzatilmagan, tashqi chiziq — 5-daraja (namunaviy).",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Mart",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Mas’ul ustozni tanlang.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Mas’ul shaxs tayinlandi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Mas’ul shaxs va sinfni tanlang.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Mas’ul shaxslar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Mas’uliyat",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Masala yechish",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Masalan: 1-son. Maktab hayoti va yutuqlar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Masalan: ABDUQAHHAROV",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Masalan: Andijon viloyati",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Masalan: Aziza Karimova",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Masalan: B2, 7.5, 1-o‘rin",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Masalan: British Council",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Masalan: Buloqboshi tumani IM",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Masalan: C1 daraja — tavsiyadan yuqori natija",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Masalan: ELMUROD O'G'LI",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Masalan: fan olimpiadasi viloyat bosqichi — tavsiyadan yuqori",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Masalan: hujjat haqiqiy emasligi aniqlandi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Masalan: kattalarga hurmatli, sinfdoshlariga doim yordam beradi…",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Masalan: Kuzgi ta’til, Qishki ta’til, Navro‘z ta’tili",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Masalan: Loyiha rahbari",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Masalan: loyiha-2026-10-13-01",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Masalan: Maktab tadbiridagi faolligi uchun",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Masalan: MUHAMMADSIDDIQ",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Masalan: natija bekor qilingani haqida tuman bo‘limi xati",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Masalan: Olimpiada 1-o‘rin g‘olibi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Masalan: Olimpiada, IT, Sport",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Masalan: Robototexnika va dasturlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Masalan: sinf loyihasida jamoani boshqardi, vazifalarni taqsimladi va taqdimotni muddatida topshirdi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Masalan: Tug‘ilgan sana noto‘g‘ri",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Masalan: Viloyat olimpiadasi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Masalan: Yangi o‘quv yili boshlandi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Matematika",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Matematika Fan oyligi g‘olibi",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Matematika fani faoli",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Matn tili:",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Mavjud nusxa saqlanadi (almashtirish uchun tanlang)",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Mavjud rasmni olib tashlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Maxfiylik va axborot xavfsizligi kafolati",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "May",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Mashg‘ulot va ustozlar jadvali",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Media kontent boshqaruvi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Mehmon",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Mehmon:",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Mehmon: {guestName}",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Mehmonlar sahifasi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Mehmonlarga ko‘rinadigan ustozlar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Mehmonlarga ko‘rsatish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Men haqimda",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Mening darslarim",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Mening ko‘nikmalarim",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Mening sertifikatlarim",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Mentor",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Menyuni ochish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Menyuni yopish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Metodik qo‘llanma yoki ilmiy maqola",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "MFA holati o‘zgardi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Milliy sertifikat — A/A+",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Milliy sertifikat — B",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Milliy sertifikat — C",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Milliy sertifikat (fan)",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Milliy sertifikat (til)",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Milliy sertifikat qaysi fandan ekanini tanlang.",
+  "kinds": [
+   "server",
+   "ui"
+  ]
+ },
+ {
+  "text": "Milliy va xalqaro sertifikatlar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "MMIBDO' (tarbiya fani)",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Mos to‘garak yoki ustoz topilmadi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Mos o‘quvchi topilmadi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Moslashtirilgan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Muddati tugagan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Muddati tugayapti",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Muddati tugayotgan sertifikatlar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Muddati yaqin",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Muddati: {date}",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Muddatsiz",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Muhim",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Muhim ogohlantirish yo‘q",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Muhim yangilik",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Mukofot sababi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Mukofot sababini tanlang, tadbir yoki ishning yagona raqamini va batafsil izohini kiriting. Sertifikat uchun Sertifikatlar bo‘limidan foydalaning.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Mukofot turi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Mukofot XP berish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Muloqot",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Munozara",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Muqova preview",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Muqova rasmi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Muqova rasmi (Kompyuteringizdan yuklang)",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Muqova rasmi formati noto‘g‘ri.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Murakkab, notanish vazifalarda qo‘llaydi va boshqalarga tushuntira oladi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Murojaat dalili",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Murojaat turi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Murojaatlar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Musiqa",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Musobaqa yoki tanlov",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Musobaqadagi faollik",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Musobaqalarda qatnashadi va natija ko‘rsatadi.",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Muvaffaqiyatli",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Natija sanasi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Natija topilmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Natija yoki daraja",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Natija yoki darajani ro‘yxatdan tanlang.",
+  "kinds": [
+   "server",
+   "ui"
+  ]
+ },
+ {
+  "text": "Natija:",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Natijani aniq va asosli bayon qiladi.",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Nazorat va arxiv",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Nashr yoki jurnal nomi",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Nemis tili",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Netlify Database avtomatik snapshotlari yoqilgan.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Nechanchi soatdan keyin",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Nima uchun?",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Nofaol",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Nofaol akkaunt",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Nofaol ustoz",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Noma’lum qurilma",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "noma’lum tizim",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Nomi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Nominatsiya",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Nominatsiya davri",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Nominatsiya huquqi berildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Nominatsiya huquqi olib qo‘yildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Nominatsiya ma’lumotlarini tekshiring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Nominatsiya nomi, fan va berilgan oy bilan doimiy tarix",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Nominatsiya saqlandi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Nominatsiya saqlanmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Nominatsiya yuklanmadi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Nominatsiyani belgilash huquqi berilgan xodimlar. Tayinlashni administrator boshqaradi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Nostandart masalaga yechim yo‘lini topadi.",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Noyabr",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Nusxa",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Nusxa yuklanmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Nusxa yuklanmoqda…",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Nusxalandi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Nusxalash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Nusxasi (rasm)",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Nutq va taqdimot",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Nutq, taqdimot, munozara va yozma muloqot.",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Oddiy tanaffus",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Oddiy vazifalarda mustaqil, murakkabida yo‘l-yo‘riq kerak.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Odob nominatsiyalari saqlandi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Oktyabr",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Oldingi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Oldingi oy fani topilmadi; unga g‘olib biriktirib bo‘lmaydi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Oldingi oy uchun faol o‘quvchi tanlang.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Oldingi oy g‘olibi va yangi oy fani e’lon qilindi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Oldingi sana uchun aynan o‘sha paytda shu fandan dars bergan ustozni tasdiqlang. Hozirgi jadval tarixdagi ustozni aniqlamaydi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Oldingi tizimdan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Oldingi o‘chirishda login o‘zgartirilgan. Avval administrator bilan identifikatsiyani tiklash kerak.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Olib tashlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Olimpiada",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Olimpiada diplomi",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Olimpiada diplomlari",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Oliy, birinchi, ikkinchi toifa",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Ommaviy profil",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ona tili",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Ona tili fani faoli",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Ona tili va adabiyot",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Ona tili va chet tillarida erkin muloqot.",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Ona tili XP",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ona-tili",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Operatsion eksport yuklandi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Operatsion JSON eksport",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Oraliq qo‘shish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Otasining ismi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Otasining ismi {name} belgidan oshmasin.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Oxirgi 24 soatdagi login urinishlarini kuzatib boring.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Oxirgi 24 soatdagi tekshiruvni tanlang",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Oxirgi 30 kun kuzatuvlari",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Oxirgi admin amallari",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Oxirgi faol administratorni o‘chirib yoki rolini pasaytirib bo‘lmaydi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Oxirgi kirish: {date}",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Oxirgi kuzatuv",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Oxirgi kuzatuv: {date}",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Oy",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Oy fani va oldingi oy g‘olibi ma’lumotlarini tekshiring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Oy fani yangilandi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Oy fani g‘olibi tanlanganda nominatsiya shu yerda saqlanadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Oy fanini e’lon qilish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Oy formati YYYY-MM bo‘lishi kerak.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Oy tanlang:",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Oy tanlanmagan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Oy g‘olibi:",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Oylik",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Oylik ko‘rsatkichlar qo‘lda kiritilgan deb saqlandi; kunlik davomat uni o‘zgartirmaydi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Oylik peshqadam",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Oylik reyting",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Oylik XP dinamikasi ({value})",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Oyning eng odobli o‘quvchisi (maktab) — 1-o‘rin",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Oyning eng odobli o‘quvchisi (maktab) — 2-o‘rin",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Oyning eng odobli o‘quvchisi (maktab) — 3-o‘rin",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Oyning eng odobli o‘quvchisi (maktab) — 4-o‘rin",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Oyning eng odobli o‘quvchisi (maktab) — 5-o‘rin",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Oyning eng odobli o‘quvchisi (sinf) — 1-o‘rin",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Oyning eng odobli o‘quvchisi (sinf) — 2-o‘rin",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Oyning eng odobli o‘quvchisi (sinf) — 3-o‘rin",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Og‘zaki va yozma muloqot.",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Ochiq sahifani saqlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ochiq sessiya yo‘q edi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Ochiq sessiyalar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Parol",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Parol almashtirildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Parol faqat hozir ko‘rsatiladi. Uni foydalanuvchiga xavfsiz yuboring.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Parol hashlar, sessiyalar va xavfsizlik tokenlari eksportga kiritilmagan.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Parol kamida 12 belgidan iborat bo‘lib, katta-kichik harf, raqam va maxsus belgi saqlashi kerak.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Parol tiklanmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Parol yangilandi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Parol yangilandi. Yangi parol bilan qayta kiring.",
+  "kinds": [
+   "server",
+   "ui"
+  ]
+ },
+ {
+  "text": "Parol yangilanmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Parol yaratish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Parol yoki sessiya o‘zgargan.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Parol yoki sessiya o‘zgargan. Qayta kiring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Parol yoki sessiya o‘zgargan. Qayta tizimga kiring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Parol:",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Parollar bir xil emas.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Parolni almashtirish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Parolni ko‘rsatish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Parolni saqlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Parolni takrorlang",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Parolni yashirish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Payshanba",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Pedagogik tanlov yoki mukofot",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Peshqadam o‘quvchilar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "PINFL (14 raqam)",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "PINFL / JShShIR (ixtiyoriy)",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Platforma barcha faol foydalanuvchilar uchun qayta ishga tushirildi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Platforma foydalanuvchilar uchun ochiq",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Platforma qayta ishga tushirildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Platforma texnik ishlar rejimiga o‘tkazildi. Administrator kirishi ochiq qoldi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Platforma vaqtincha to‘xtatilgan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Platformada rejalashtirilgan texnik ishlar olib borilmoqda.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Platformada rejalashtirilgan texnik ishlar olib borilmoqda. Iltimos, birozdan keyin qayta urinib ko‘ring.",
+  "kinds": [
+   "server",
+   "ui"
+  ]
+ },
+ {
+  "text": "Platformada texnik ishlar olib borilmoqda.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Platformada texnik ishlar olib borilmoqda. Iltimos, birozdan keyin qayta urinib ko‘ring.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Platformani vaqtincha to‘xtatish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Podcast haqida qisqacha ma’lumot...",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Podcast havolasi (YouTube / video)",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Podcast ma’lumotlarini tekshiring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Podcast muvaffaqiyatli saqlandi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Podcast muvaffaqiyatli o‘chirildi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Podcast qo‘shish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Podcast saqlanmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Podcast sarlavhasi…",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Podcast topilmadi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Podcast yangilandi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Podcast yangilandi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Podcast yaratildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Podcast o‘chirildi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Podcast o‘chirilmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "podcastini o‘chirmoqchimisiz? Ushbu amalni ortga qaytarib bo‘lmaydi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Podcastlar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Podcastlar topilmadi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Podcastlar yuklanmadi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Podcastni bazaga yozishda xatolik yuz berdi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Podcastni tahrirlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Podcastni yangilashda xatolik yuz berdi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Podcastni o‘chirish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Podkast o‘chirildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Portfolio eksport qilindi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Portfolio ko‘rish uchun yuqoridagi ro‘yxatdan o‘quvchini tanlang.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Portfolio ma’lumotlarini saqlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Portfolio ma’lumotlarini tekshiring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Portfolio ochilmadi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Portfolio yangilandi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Portfolio yangilandi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Portfolio yuklab olindi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Portfolio yutuqlari statistikasi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Portfolioni ochish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Pozitsiyani dalil bilan himoya qiladi.",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Preview",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Profil ma’lumotlari muvaffaqiyatli saqlandi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Profil ma’lumotlarini faqat administrator o‘zgartira oladi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Profil ma’lumotlarini to‘g‘ri kiriting.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Profil tuzatish so‘rovini faqat admin yopadi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Profil va loginni tahrirlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Profil va yangi parol saqlandi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Profil yangilandi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Profil yuklanmadi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Profil, login, sinf va aloqa ma’lumotlarini shu yerdan boshqaring.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Profilni tahrirlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Profilni tuzatish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Project Manager",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Provider snapshoti sozlanmagan; operatsion eksportdan foydalaning.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Psixolog",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Qabul va ta’lim bo‘yicha savollaringiz bilan maktab ma’muriyatiga murojaat qiling.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Qabul vaqti",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Qamrovi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Qaraqalpaqsha",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Qaror",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Qaror izohi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Qaror saqlandi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Qaror saqlanmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Qaror va izohni tekshiring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Qaror va XP miqdorini belgilang; rad etishda sababini kamida 5 belgida yozing.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Qaror:",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Qatnashdi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Qatnashgan kun",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Qaysi sinf uchun",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Qayta tekshirish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Qayta urinib ko‘ring.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Qayta urinish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Qayta urinsangiz, yangi parol yaratilmaydi: allaqachon yaratilgan ro‘yxat qaytariladi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Qaytarib bo‘lmaydigan amal: 11-sinflar bitiradi, qolganlar keyingi sinfga o‘tadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Qaytarib olgan: {value}{value2} — {value3}",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Qaytarib olinganlarni ko‘rsatish ({count})",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Qidirish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Qidiruv bo‘yicha natija topilmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Qidiruv so‘zini o‘zgartiring yoki filtrlarni tozalang.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Qidiruv yoki filtrni o‘zgartiring.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Qidiruvni o‘zgartiring yoki yangi akkaunt yarating.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Qisqa kod",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Qisqa mazmun",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Qisqa nomi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Qisqa tanishtiruv",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Qisqa tavsif",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Qisqa shior",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Qiziqishlaringiz va kuchli tomonlaringiz…",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Qoralama",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Qoralamani saqlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Qorong‘i rejim",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Qorong‘i rejimni yoqish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Qo‘lda backup so‘ralmagan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Qo‘lda kiritilgan deb belgilansin.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Qo‘ng‘iroqlar jadvali saqlandi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Qo‘ng‘iroqlar jadvali yangilandi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Qo‘ng‘iroqlar jadvalini tekshiring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Qo‘ng‘iroqlar sozlamasini yuklab bo‘lmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Qo‘ng‘iroqlar tartibi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Qo‘ng‘iroqlar va tanaffuslar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Qo‘shilmagan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Qo‘shimcha mezonlar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Qo‘shish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Rad etgan:",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Rad etildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Rad etilgan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Rad etish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Rad etish sababini kamida 5 belgida yozing.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Rang",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "raqami: {0}",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Raqamli savodxonlik",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Raqamli va IT",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Raqamli vositalar",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Rasm",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Rasm buzilgan yoki JPEG, PNG, WebP formatida emas.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Rasm formati noto‘g‘ri.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Rasm hajmi 10 MB dan oshmasligi kerak.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Rasm JPEG, PNG yoki WebP bo‘lsin; hajmi 1.3 MB dan oshmasin.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Rasm JPEG, PNG yoki WebP bo‘lsin.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Rasm ko‘rinishi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Rasm natijasini o‘qib bo‘lmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Rasm ochilmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Rasm qo‘shildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Rasm siqilgandan keyin ham katta. Kichikroq rasm tanlang.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Rasm tanlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Rasm tanlash (Local fayl)",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Rasm tayyorlandi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Rasm tayyorlanmoqda…",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Rasm topilmadi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Rasm yuklandi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Rasm yuklanmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Rasm yuklash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Rasmiy rekvizitlar va aloqa kontaktlari.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Rasmni olib tashlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Rasmni siqib bo‘lmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Razryad, unvon yoki o‘rin",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Reja & Yozuvdagi qoralamalar ({draftsCount})",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Reja tuzadi, muddatga yetkazadi.",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Rejada",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Respublika bosqichi — 1-o‘rin",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Respublika bosqichi — 2-o‘rin",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Respublika bosqichi — 3-o‘rin",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Reyting",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Robotatexnika",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Robototexnika",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Rol",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Rol bo‘yicha",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Rollar kesimi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Rolni bajaradi, boshqalar bilan kelishadi.",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Rostdan ham",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Rus tili",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Ruxsat yo‘q.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Ro‘yxat tayyorlanmadi. Qayta urinib ko‘ring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Ro‘yxat tozalandi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Ro‘yxat to‘liq emas. Kerakli odamni topish uchun qidiruvni aniqlashtiring.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ro‘yxat yuklanmadi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ro‘yxatni qayta olish muddati tugagan. Parollar qayta almashtirilmadi. Yangi ro‘yxat kerak bo‘lsa, yangi amalni alohida boshlang.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Ro‘yxatni tarqatib bo‘lgach, qog‘ozni saqlab qo‘ymang.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ro‘yxatni tozalash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ro‘yxatni chop eting yoki PDF sifatida saqlang: chop etish oynasida «PDF sifatida saqlash»ni tanlang.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sabab",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "sabab ko‘rsatilmagan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sabab: {reviewNote}",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sababini kamida 5 belgida yozing.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sababli yo‘q",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sababsiz",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sababsiz yo‘q",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sahifa vaqtincha ochilmadi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sahifa yo‘li",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sahifalar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sahifani yangilab qayta urinib ko‘ring.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "San'at ART",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "San‘at ART",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "San’at va sport",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sana",
+  "kinds": [
+   "server",
+   "ui"
+  ]
+ },
+ {
+  "text": "Sana / Oy",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Sana bo‘yicha darslar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sana saqlanmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sana yoki darsdagi ustoz mos emas.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Sanani o‘zgartirish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Saqlandi.",
+  "kinds": [
+   "server",
+   "ui"
+  ]
+ },
+ {
+  "text": "Saqlandi. Bu oy endi kunlik davomatdan avtomatik hisoblanadi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Saqlangan parollarni hech kim o‘qiy olmaydi, shuning uchun ro‘yxat yangi vaqtinchalik parollar bilan tayyorlanadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Saqlanmoqda…",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Saqlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Saqlash va barcha darslarga qo‘llash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Saqlash va e’lon qilish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Saqlashda xatolik yuz berdi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sarlavha",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sarlavha, mazmun, auditoriya va e’lon holatini boshqaring.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Savodli yozish va ravon nutq.",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Savol qo‘yadi, manba to‘playdi, xulosa chiqaradi.",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "sayt back developer",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Saytda ko‘rsatish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Saytni ishga tushirish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "scripts/backup.mjs topilmadi. Server ilova papkasidan ishga tushirilganini tekshiring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Search for a command to run...",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "security_attempts jadvali yo‘q (0022 migratsiyasi qo‘llanmagan): qo‘shimcha urinish hisoblagichi o‘tkazib yuborildi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Sentyabr",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sertifikat",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "SERTIFIKAT",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Sertifikat avval ko‘rib chiqilgan.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Sertifikat avval yuborilgan.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Sertifikat bekor qilindi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sertifikat berilgan sanasi o‘zgartirildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sertifikat egasi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sertifikat egasi faol o‘quvchi yoki ustoz bo‘lishi kerak.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Sertifikat hali yo‘q",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sertifikat kiritilmagan.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sertifikat kiritish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sertifikat ko‘rib chiqildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sertifikat ma’lumotlari va berilgan sanasini to‘g‘ri kiriting.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Sertifikat ma’lumotlari yangilandi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Sertifikat nomini yozing.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sertifikat nusxasi topilmadi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Sertifikat nusxasini rasm sifatida biriktiring.",
+  "kinds": [
+   "server",
+   "ui"
+  ]
+ },
+ {
+  "text": "Sertifikat rad etildi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Sertifikat raqami",
+  "kinds": [
+   "server",
+   "ui"
+  ]
+ },
+ {
+  "text": "Sertifikat saqlanmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sertifikat tahrirlandi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sertifikat tasdiqlandi (XP berilmadi).",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Sertifikat tasdiqlandi va {0} XP qo‘shildi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Sertifikat tekshiruvga yuborildi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Sertifikat tekshiruvga yuborildi. XP tasdiqlangandan keyin qo‘shiladi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Sertifikat topilmadi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sertifikat topilmadi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Sertifikat turi topilmadi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Sertifikat turi, nomi va berilgan sanasini to‘g‘ri kiriting.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Sertifikat turini tanlang.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sertifikat uchun XP faqat Sertifikatlar bo‘limida beriladi. Bu yerda aniq tadbir yoki bajarilgan ishni ko‘rsating.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sertifikat va bog‘liq yozuvlar o‘chirildi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Sertifikat va unga berilgan XP bekor qilindi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Sertifikat XP mezonlari o‘zgartirildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sertifikat XP yozuvi holati o‘zgargan. Sahifani yangilang.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Sertifikat XP’si faqat Sertifikatlar bo‘limida tasdiqlash orqali beriladi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Sertifikat yuborildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sertifikat yuklash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sertifikat yutug‘i qo‘shilganda u shu arxivda saqlanadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sertifikat o‘chirildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sertifikat o‘chirilmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sertifikat: {0}{1}",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Sertifikatga bog‘langan yutuqni «Sertifikatlar» bo‘limidan tahrirlang.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Sertifikatimni yuklash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sertifikatlar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sertifikatlar bu yerda emas: ularni sinf rahbari “Ko‘nikmalar va sertifikatlar” bo‘limida kiritadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sertifikatlar bo‘yicha XP mezonlari",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sertifikatlar eksport qilindi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sertifikatlar ro‘yxati yuklab olindi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sertifikatlar uchun 0024–0025 migratsiyalarini qo‘llash kerak.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Sertifikatlar yuklanmadi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "sertifikatlar-{0}.csv",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "sertifikatlar-{0}.json",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Sertifikatlarim",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sertifikatli",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sertifikatni bekor qilish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sertifikatni faqat sinf rahbari, koordinator yoki admin kiritadi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Sertifikatni ko‘rib chiqish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sertifikatni tahrirlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sertifikatni o‘chirish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Server bilan bog‘lanib bo‘lmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Server har kuni avtomatik zaxira nusxa oladi. So‘nggisi: {when}.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Server himoyasi faol. Panel maxfiy login ma’lumoti, parol hash yoki foydalanuvchi IP manzilini ko‘rsatmaydi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Server javob bermadi. Qayta urinib ko‘ring.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Server qayta ishga tushgan yoki internet uzilgan bo‘lishi mumkin. Sahifani yangilang yoki xavfsiz login oynasiga qayting.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Serverda hali zaxira nusxa yo‘q. Kunlik taymerni yoqing yoki hozir nusxa oling.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Serverga ulanib bo‘lmadi. Internetni tekshiring va qayta urinib ko‘ring.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sessiya topilmadi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Sessiya yoki vakolatingiz o‘zgargan. Qayta tizimga kiring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Sessiya yopildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sessiya yopilmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sessiyalar yopilmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sessiyalar yuklanmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "SETUP_KEY sozlanmagan.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Seshanba",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sinf",
+  "kinds": [
+   "server",
+   "ui"
+  ]
+ },
+ {
+  "text": "Sinf / lavozim",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sinf biriktirilmagan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sinf bo‘yicha tayinlov yo‘q.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sinf dars jadvalini ochish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sinf identifikatori noto‘g‘ri.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Sinf ma’lumotlarini tekshiring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Sinf nomini qidirish...",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sinf rahbari",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sinf rahbari biriktirildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sinf rahbari biriktirildi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Sinf rahbari biriktirilgan har bir sinf uchun bir bosishda.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sinf rahbari biriktirilgan sinflar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sinf rahbari biriktirilmagan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sinf rahbari faol ustoz bo‘lishi kerak.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Sinf rahbari olib tashlandi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Sinf rahbari saqlanmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sinf rahbari: {classes}",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sinf rahbari: {homeroomName}",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sinf rahbaringiz kiritgan sertifikat ma’muriyat tasdiqlagach shu yerda ko‘rinadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sinf rahbarini tanlang.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Sinf rahbarlari",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sinf rahbarligi yoki foydalanuvchi holati o‘zgargan. Sahifani yangilang.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Sinf saqlandi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sinf saqlanmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sinf tarkibi va xonalar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sinf topilmadi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sinf topilmadi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Sinf uchun login va parollar berildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sinf yangilandi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sinf yangilandi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Sinf yaratildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sinf yoki dars biriktirishingiz o‘zgargan.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Sinf yoki ustoz ma’lumotlari o‘zgardi. Jadvalni yangilang.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Sinf, fan yoki ustoz ma’lumotlari o‘zgardi. Jadvalni yangilang.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Sinf, o‘quvchi va yutuq mezonini tanlang.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sinfdagi {count} o‘quvchining eski paroli shu zahoti ishlamay qoladi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sinfga biriktirilgan o‘quvchilar va akkaunt holatini ko‘ring.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sinflar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sinflar baholash tizimi:",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sinflar bitta o‘quvchiga to‘g‘ri keladigan o‘rtacha XP bo‘yicha tartiblanadi. Bu sinflar soni va o‘quvchilar sonidan qat’i nazar eng adolatli musobaqani ta’minlaydi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sinflar bo‘yicha",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sinflar bo‘yicha — har sinfdan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sinflar bo‘yicha haftalik darslar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sinflar bo‘yicha natija topilmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sinflar ikki guruhda takrorlangan: {0}",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Sinflar kesimida",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sinflar ligasi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sinflar va o‘quvchilar yuklanmadi. Internet yoki baza ulanishini tekshiring.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sinflar yuklanmadi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sinflar:",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sinflar: {value}",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sinflarda 1-o‘rin olganlar — bosib qo‘shing:",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sinflarni qo‘shish, tahrirlash va ularning yo‘nalishini (aniq/tabiiy fanlar) belgilash.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sinfni tahrirlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sinfni tanlang",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sinfni tanlang.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Siz sinf rahbari etib biriktirilmagansiz: dars beradigan o‘quvchilaringizning faqat tasdiqlangan sertifikatlari ko‘rinadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Siz yuborgan va sizga tegishli murojaatlar.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Snapshot yaratildi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Snapshot yoki operatsion eksport yaratishingiz mumkin.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sozlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sozlash kerak",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Sog‘lom turmush",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Sport natijalari",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Sport natijalari va sog‘lom turmush tarzi.",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Sport va salomatlik",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Sport yoki san’at guvohnomasi",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Sport, San’at va Ijod",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Standart",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Standart INTILSCHOOL rasmi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Standartga qaytarish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Stol tennis",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Stol tennisi",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Student Growth League",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Student Growth League — Maktab reytingi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Super admin",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Super admin yaratildi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Super admin yaratilmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Super admin yaratish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Super adminlar barcha maktablarni boshqara oladi va yangi maktab qo‘shishi mumkin.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "So‘nggi backup",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "So‘nggi qo‘lda backup olinganiga 7 kundan oshgan.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "So‘nggi yangiliklar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "So‘nggi zaxira nusxa eskirgan ({when}). Serverdagi kunlik taymerni tekshiring.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "So‘ragan admin",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "So‘rov bajarilmadi. Qayta urinib ko‘ring.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "So‘rov hajmi ruxsat etilganidan katta.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "So‘rov ma’lumotlarini tekshiring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "So‘rov manbasi tasdiqlanmadi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "So‘rovni o‘qib bo‘lmadi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Ta’lim muassasasi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "TA’LIM MUASSASASI",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ta’lim muassasasi rekvizitlari va aloqa ma’lumotlari.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ta’til davrida darslar o‘tilmaydi va davomat olinmaydi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Ta’til e’lon qilingan:",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ta’til faol:",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ta’til holati yangilandi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ta’til kuniga o‘rinbosar ustoz tayinlab bo‘lmaydi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Ta’til ma’lumotlari yangilandi.",
+  "kinds": [
+   "server",
+   "ui"
+  ]
+ },
+ {
+  "text": "Ta’til ma’lumotlarini tekshiring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Ta’til muvaffaqiyatli qo‘shildi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Ta’til nomi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ta’til nomini kiriting.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ta’til tafsilotlari yoki maktab ma’muriyati ko‘rsatmalari…",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ta’til topilmadi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Ta’til vaqtida tizim dars jadvalini to‘xtatadi va davomat olishni talab qilmaydi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ta’til yangilandi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ta’til yaratildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ta’til yoqilgan davrda barcha darslar to‘xtatiladi va davomat olinmaydi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ta’til o‘chirildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ta’til o‘chirildi.",
+  "kinds": [
+   "server",
+   "ui"
+  ]
+ },
+ {
+  "text": "Ta’tillar va kanikullar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ta’tilni faollashtirish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ta’tilni tahrirlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tabiiy",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tabiiy fan",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Tabiiy fan(Science)",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Tabiiy fanlar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tabiiy fanlar yo‘nalishi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tadbir",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tadbir yoki ishning yagona raqami (majburiy)",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tadbirkorlik asoslari",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Tadqiqot olib borish",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Tafsilot",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tahlil yuklanmadi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tahrirlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tajriba, qiziqishlar va jamoaga qo‘shgan hissasi…",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tanimagan qurilmani ko‘rsangiz, sessiyani yoping va parolni almashtiring. 1 soat ishlatilmagan sessiya avtomatik yopiladi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tanlang",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tanlang…",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tanlangan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tanlangan darsdan keyin katta tanaffus qo‘yiladi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tanlangan fanlardan biri faol emas yoki mavjud emas.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Tanlangan fayl yaroqli rasm emas.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tanlangan filtr bo‘yicha sertifikat yo‘q.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tanlangan filtr bo‘yicha sertifikat yo‘q. Sertifikatlarni sinf rahbarlari, koordinator va admin kiritadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tanlangan foydalanuvchi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tanlangan guruhda faol akkaunt yo‘q.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Tanlangan guruhdagi hammaning eski paroli shu zahoti ishlamay qoladi va ular tizimdan chiqariladi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tanlangan ma’lumotlardan biri topilmadi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Tanlangan rasm",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tanlangan sertifikat nusxasi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tanlangan sinf faol emas yoki mavjud emas.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Tanlangan sinf mavjud emas yoki nofaol.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Tanlangan sinf yoki fan topilmadi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Tanlangan sinf, fan, o‘qituvchi yoki vaqt mavjud emas.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Tanlangan sinflar abetdan keyingi smenada, qolgan sinflar 1-smenada o‘qiydi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tanlangan to‘garak rahbari mavjud emas yoki faol emas.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Tanlangan o‘qituvchi topilmadi yoki faol emas.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Tanlangan o‘quvchi bu sinfda o‘qimaydi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Tanlanmagan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tanlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tanlov ma’lumotlarini tekshiring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Tanqidiy fikrlash",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Tanqidiy, mantiqiy va ijodiy fikrlash.",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Tarbiya",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Tarix",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Tarix saqlanishi uchun band sinfning yil yoki nomini o‘zgartirib bo‘lmaydi. Yangi o‘quv yili uchun yangi sinf yarating.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Tarixdan hikoyalar",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Tasdiqlagan",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Tasdiqlagan:",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "tasdiqlagan: {0}",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Tasdiqlagan: {chosenByName}",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tasdiqlangan",
+  "kinds": [
+   "server",
+   "ui"
+  ]
+ },
+ {
+  "text": "Tasdiqlangan ariza",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tasdiqlangan sertifikat",
+  "kinds": [
+   "data",
+   "ui"
+  ]
+ },
+ {
+  "text": "Tasdiqlangan sertifikat hali yo‘q.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tasdiqlangan sertifikat: {0}{1}",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Tasdiqlangan sertifikatlar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tasdiqlangan umumiy ballar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tasdiqlangan XP",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tasdiqlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tasdiqlash (+{value} XP)",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tasdiqlash huquqi yo‘q.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Tasdiqlash kodi noto‘g‘ri yoki ishlatilgan.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Tasdiqlash uchun",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tasdiqlash uchun parolingizni kiriting.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Tasdiqlash uchun o‘z parolingiz",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tasdiqlash va {xpValue} XP berish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tasdiqlash va yuklash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tasdiqlash: YILNI YAKUNLASH",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "tasini «Qatnashdi»",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tasviriy san'at",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Tasviriy san‘at",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Tavsif kiritilmagan…",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "tavsiya etilgan {0} XP o‘rniga {1} XP — {2}",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Tavsiya etilgan {0} XP o‘zgartirilsa, sababini kamida {1} belgida yozing.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Tavsiya etilgan {suggested} XP o‘zgartirildi — sababini yozing.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tavsiya etilgan {suggestedXp} XP o‘zgartirildi — sababini yozing.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tavsiya etilgan XP:",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tavsiya XP",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Tavsiya: {suggested}",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tayinlanmagan — maktab TOP-5 ni administrator belgilaydi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tayinlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tayinlov topilmadi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Tayyor",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tayyor yutuq qoidasi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tayyorlangan sana: {date}",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tayyorlanmoqda…",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tashabbus va yetakchilik",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Tashabbus, jamoada ishlash va loyiha yuritish.",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Tashqi e’tirofi bor (musobaqa, sertifikat, loyiha) va boshqalarga namuna.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tashqi havolani ochish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tashqi platforma havolasi biriktirilgan.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Teacher’s Choice",
+  "kinds": [
+   "data",
+   "ui"
+  ]
+ },
+ {
+  "text": "Teacher’s Choice —",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Teacher’s Choice tanlandi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Teacher’s Choice XP qoidasi faol emas. Admin sozlamalarni tekshirsin.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Tekshirilgan backup",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tekshirilgan mezonlarda muammo topilmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tekshirilmoqda...",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tekshiruv natijalari",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tekshiruvda",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tekshiruvga yuborish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Telefon",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Telefon raqam",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Telefon raqam {phone} belgidan oshmasin.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Telefon:",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Texnik ishlar izohi 10–300 belgi bo‘lishi kerak.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Texnik ishlar rejimi yoqildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Texnik rejim",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Texnik rejim sabab kirish bloklandi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Texnik rejimni o‘zgartirib bo‘lmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Texnik xizmat rejimi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Texnologiya",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Tezkor xizmatlar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tiklanmoqda…",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tiklash backupi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tiklash backupi hali yaratilmagan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tiklash backupi yuklandi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tiklash backupi yuklandi. Uni xavfsiz joyda saqlang.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tiklash backupi yuklanmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tiklash backupini yuklash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tiklash fayli va login hashlariga faqat administrator kira oladi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tiklashni tasdiqlang.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Til sertifikatlari",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tillar",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Tillar va adabiyot",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tizim ishlamoqda, tavsiyalar bor",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tizim salomatligi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tizimda faqat bitta faol admin bor. Favqulodda holat uchun yana bir admin yarating.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tizimdagi oxirgi faol administratorni o‘chirib bo‘lmaydi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Tizimdan chiqildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tizimdan chiqish tasdiqlanmadi. Internetni tekshirib, qayta urinib ko‘ring; sessiyangiz hali ochiq bo‘lishi mumkin.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tizimga kirildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tizimga kirish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tizimga qayta kiring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "TOEFL iBT",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Tomosha qilish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Top 5",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "TOP-5 ni belgilash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "TOPIK (koreys tili)",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "TORFL (rus tili)",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Tozalash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Toshkent shahri",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tugash sanasi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tugash sanasi boshlanish sanasidan oldin bo‘lishi mumkin emas.",
+  "kinds": [
+   "server",
+   "ui"
+  ]
+ },
+ {
+  "text": "Tugash vaqti",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tugash vaqti *",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tugash vaqti boshlanish vaqtidan keyin bo‘lishi kerak.",
+  "kinds": [
+   "server",
+   "ui"
+  ]
+ },
+ {
+  "text": "Tuman",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tuman → xalqaro, 1–3-o‘rin",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Tuman bosqichi — 1-o‘rin",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Tuman bosqichi — 2-o‘rin",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Tuman bosqichi — 3-o‘rin",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Tuman nomi {place} belgidan oshmasin.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Turi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Turli vaziyatlarda o‘zi to‘g‘ri va barqaror qo‘llaydi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tuzatish so‘rovi faqat o‘z profilingiz uchun.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Tug‘ilgan sana",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tug‘ilgan sana noto‘g‘ri yoki kelajakdagi sana kiritilgan.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Tushlik",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "to‘garagini jadvaldan o‘chirmoqchimisiz?",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "To‘garak belgilanmagan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "To‘garak haqida qo‘shimcha ma’lumot",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "To‘garak jadvaldan o‘chirildi.",
+  "kinds": [
+   "server",
+   "ui"
+  ]
+ },
+ {
+  "text": "To‘garak jadvalga qo‘shildi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "To‘garak jadvali",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "To‘garak jadvali hali kiritilmagan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "To‘garak jadvali ma’lumotlarini tekshiring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "To‘garak jadvali yangilandi.",
+  "kinds": [
+   "server",
+   "ui"
+  ]
+ },
+ {
+  "text": "To‘garak jadvali yuklanmadi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "To‘garak nomi *",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "To‘garak nomi, rahbari, haftaning kuni va vaqt oralig‘ini belgilang.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "To‘garak qo‘shildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "To‘garak qo‘shish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "To‘garak rahbari (Ustoz) *",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "To‘garak saqlanmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "To‘garak topilmadi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "To‘garak yangilandi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "To‘garak o‘chirildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "To‘garak o‘chirilmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "To‘garak, ustoz yoki sinf bo‘yicha qidirish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "To‘garaklar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "To‘garaklar e’lon qilingach shu yerda ko‘rinadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "To‘garaklar jadvali",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "To‘garaklar va mashg‘ulot vaqtlari",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "To‘garaklar:",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "To‘garakni tahrirlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "To‘garakni o‘chirish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "To‘garakning maqsadi, talablari yoki rejasi haqida qisqacha…",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "To‘liq hafta",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "To‘liq ism",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "To‘liq maktab reytingi va sinflar jadvalini ko‘rish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "To‘liq manzil",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "To‘liq matn",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "To‘liq reyting",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "To‘liq yutuqlar arxivi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "To‘xtatilmoqda...",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Umumiy ball ({min}–{max})",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Umumiy tahlil",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Umumiy to‘garaklar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Umumiy XP",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Urinishlar limiti tugadi. 15 daqiqadan keyin qayta urinib ko‘ring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "useAccessibility AccessibilityProvider ichida ishlatilishi kerak.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "useAuth must be used inside AuthProvider",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "useTheme ThemeProvider ichida ishlatilishi kerak.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ustoz",
+  "kinds": [
+   "server",
+   "ui"
+  ]
+ },
+ {
+  "text": "Ustoz e’tirofi yangilandi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ustoz F.I.Sh. / Fan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ustoz profilini saqlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ustoz sertifikatini faqat admin yoki koordinator tasdiqlaydi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Ustoz sertifikatini ustozning o‘zi yoki admin kiritadi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Ustoz taqdirlandi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ustoz topilmadi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ustoz va fan mos emas.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Ustoz yoki fan bo‘yicha qidirish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ustoz shu vaqtda boshqa mashg‘ulotda band.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Ustoz, fan yoki to‘garak qidirish…",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ustozlar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ustozlar haqidagi ma’lumotlar tez orada joylanadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ustozlar yuklanmadi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ustozlar yuklanmadi. Sahifani yangilang.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ustozlar, ular o‘tadigan fanlar va sinflar hamda har bir sinfning sinf rahbari.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ustozni tanlang",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ustozni tanlang va u dars beradigan 8–11-sinfdan oyiga 3 nafargacha o‘quvchini belgilang.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ustozni tanlang.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ustozning ismi, fanlari, tanishtiruvi va tanlangan rasmi chiqadi. Telefon, login va shaxsiy ma’lumotlar ochilmaydi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ushbu podcast epizodi tafsilotlari.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Ushbu sahifa rasmiy ochiq portal hisoblanadi. O‘quvchilarning shaxsiy xavfsizligini ta’minlash maqsadida familiyasi faqat bosh harfi bilan beriladi, shaxsiy login kodi, telefon raqami, paroli va davomat hisoboti ochiq tarmoqqa chiqarilmaydi. To‘liq shaxsiy profil faqat o‘quvchi va ota-onalarning shaxsiy kabinetida ko‘rinadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "uchun yangi parolni admin belgilaydi. Saqlangach foydalanuvchining eski sessiyalari yopiladi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Va’dasini bajaradi, qoidaga amal qiladi.",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Vaqt",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Vaqtinchalik parol",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Vaqtinchalik parol (bo‘sh qoldirilsa avtomatik yaratiladi)",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Vaqtinchalik parol filtrini olib tashlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Vaqtinchalik parol:",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Vaqtinchalik parolni almashtiring",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Vaqtinchalik to‘xtatish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Video",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Video preview",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Viloyat",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Viloyat / hudud",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Viloyat / Shahar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Viloyat bosqichi — 1-o‘rin",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Viloyat bosqichi — 2-o‘rin",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Viloyat bosqichi — 3-o‘rin",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Viloyat nomi {place} belgidan oshmasin.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Voleybol",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Volontyorlik",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Volontyorlik, mas’uliyat va jamiyatga foyda.",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Xato",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Xatolik",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Xatolik yuz berdi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Xavfsiz internet madaniyati",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Xavfsiz snapshot yaratildi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Xavfsizlik tokeni olinmadi. Sahifani yangilang.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Xavfsizlik uchun barcha faol sessiyalar yopiladi. Tiklangach backup yaratilgan vaqtdagi admin login bilan qayta kirasiz.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Xodim",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Xona",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Xona / Joy",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Xona belgilanmagan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "XP 0 dan {MAX_CERTIFICATE_XP} gacha bo‘lsin.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "XP bekor qilindi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "XP bekor qilinmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "XP berildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "XP berilgach oylik va yillik natijalar avtomatik hisoblanadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "XP berish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "XP boshqarish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "XP faqat o‘quvchilar uchun.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "XP foydalanuvchiga qo‘shildi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "XP izohi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "XP jadvali saqlandi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "XP jadvali:",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "XP kimga beriladi?",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "XP ma’lumotlari yuklanmadi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "XP mezoni",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "XP mezoni o‘zgargan. Sahifani yangilang.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "XP mezonlari",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "XP mezonlari yuklanmadi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "XP miqdori",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "XP miqdorini tasdiqlovchi belgilaydi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "XP qaytarib olindi. Yozuv sababi bilan tarixda saqlanadi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "XP qoidasi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "XP qoidasini tanlang",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "XP saqlanmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "XP tarixi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "XP:",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "XP: tavsiya {xpSuggested} → berilgan {xpAwarded}{value}",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "XP’ni qaytarib olish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "XP’ni qaytarib olish sababini kamida {0} belgida yozing.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Xo‘jalik ishlari bo‘yicha direktor o‘rinbosari",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Yagona maktab sozlamalari",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yakunlangan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yakunlangan o‘quv yillari",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yangi administratorni faqat super admin tayinlay oladi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Yangi administratorni faqat super admin yarata oladi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Yangi akkaunt yaratildi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yangi e’lon qilingan epizodlar tez orada chiqadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yangi fan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yangi foydalanuvchi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yangi maktab muvaffaqiyatli qo‘shildi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yangi maktab qo‘shish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yangi maktab tayyor: {name}",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yangi maktab uchun alohida baza sxemasi va boshlang‘ich administrator hisobi yaratiladi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yangi murojaat",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yangi oy fani e’lon qilindi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Yangi oy fanini e’lon qilishdan oldin oldingi oy g‘olibini tanlang.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Yangi oy uchun faol fan tanlang.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Yangi parol",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yangi parol avvalgisidan farq qilishi kerak.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Yangi parol berilsa, o‘quvchi keyingi kirishda uni almashtiradi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yangi parol o‘rnatildi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Yangi parollar yaratilsinmi?",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yangi parollar yaratish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yangi parolni saqlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yangi parolni takrorlang",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yangi podcast qo‘shib, unga havola va o‘z rasmingizni yuklang.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yangi podcast qo‘shish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yangi rasm bilan almashtirish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yangi sinf",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yangi ta’til qo‘shildi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yangi ta’til qo‘shish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yangi tayinlanadigan sinf rahbari topilmadi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Yangi to‘garak qo‘shish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yangi ustoz",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yangi vaqtinchalik parol",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yangi vaqtinchalik parol (o‘zgartirmaslik uchun bo‘sh qoldiring)",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yangi vaqtlar sinf yoki o‘qituvchi jadvalida to‘qnashuv hosil qildi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Yangi vaqtlar to‘garak jadvali bilan to‘qnashdi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Yangi xabarlar shu yerda paydo bo‘ladi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yangi yangilik yaratish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "yangi yozuvlar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yangi g‘oya va yechim taklif qiladi.",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Yangi shaxsiy parol",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yangilangan: {date}",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yangilash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "yangiligini o‘chirmoqchimisiz? Ushbu amalni ortga qaytarib bo‘lmaydi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yangilik",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yangilik ma’lumotlarini tekshiring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Yangilik muqovasi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yangilik topilmadi.",
+  "kinds": [
+   "server",
+   "ui"
+  ]
+ },
+ {
+  "text": "Yangilik yangilandi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yangilik yangilandi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Yangilik yaratildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yangilik yaratish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yangilik yoki e’lonning to‘liq matni…",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yangilik o‘chirildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yangilik o‘chirildi.",
+  "kinds": [
+   "server",
+   "ui"
+  ]
+ },
+ {
+  "text": "Yangilik o‘chirilmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yangiliklar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yangiliklar hali yo‘q",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yangiliklar va e’lonlar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yangiliklar yuklanmadi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yangiliklarga qaytish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yangiliklarni qidirish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yangilikni tahrirlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yangilikni o‘chirish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yanvar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yaqin 60 kunda muddati tugaydigan sertifikat yo‘q.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yaqinlashmoqda",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yaratilmoqda…",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yashirilgan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yashirish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yetakchi sinf",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yil 4 ta raqamdan iborat bo‘lishi kerak, masalan 2026.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yilning eng odobli o‘quvchisi (maktab) — 1-o‘rin",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Yilning eng odobli o‘quvchisi (maktab) — 2-o‘rin",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Yilning eng odobli o‘quvchisi (maktab) — 3-o‘rin",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Yilning eng odobli o‘quvchisi (maktab) — 4-o‘rin",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Yilning eng odobli o‘quvchisi (maktab) — 5-o‘rin",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Yilning eng odobli o‘quvchisi (sinf) — 1-o‘rin",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Yilning eng odobli o‘quvchisi (sinf) — 2-o‘rin",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Yilning eng odobli o‘quvchisi (sinf) — 3-o‘rin",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Yopish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yoqilgan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yoqilgan bo‘lsa shu kunlarda darslar bo‘lmaydi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yoqilsa dars jadvaliga shanba kuni ham dars qo‘shish mumkin.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yoqilsa ushbu maktabning adminlardan boshqa foydalanuvchilari vaqtincha kira olmaydi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yorug‘ rejim",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yorug‘ rejimni yoqish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yozib olingan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yozib olingan sana kelajakda bo‘lishi mumkin emas.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Yozib olingan vaqt",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yozilgan:",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yozma muloqot",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Yoshlar yetakchisi",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Yuborish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yuklamalarim holati (faqat sizga ko‘rinadi)",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yuklandi: {uploadProgress}% · tekshirish va tiklash tugashini kuting.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yuklanmoqda",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yuklanmoqda…",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yunusobod tumani",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yuqoridagi katta blokda birinchi ko‘rsatiladi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yutuq",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yutuq bekor qilindi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yutuq identifikatori noto‘g‘ri.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Yutuq ma’lumotlari yangilandi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Yutuq ma’lumotlarini tekshiring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Yutuq nomi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yutuq qoidasi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yutuq rasmi (ixtiyoriy)",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yutuq rasmi formati noto‘g‘ri.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Yutuq rasmi ko‘rinishi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yutuq rasmi tayyorlandi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yutuq saqlanmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yutuq tahrirlandi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yutuq topilmadi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Yutuq va sertifikat koordinatori",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Yutuq va XP berildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yutuq va XP qo‘shish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yutuq yozuvi o‘chirildi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Yutuq yozuvini o‘chirish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yutuq o‘chirildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yutuq o‘chirilmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yutuqlar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yutuqlar eksport qilindi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yutuqlar koordinatori",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yutuqlar ro‘yxati yuklab olindi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yutuqlar va XP",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yutuqni tahrirlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yutuqni tasdiqlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yutuqni o‘chirish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yo‘nalish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yo‘nalish / Kategoriya",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yo‘nalishlar bo‘yicha o‘rtacha daraja",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Yo‘nalishlar va ko‘nikmalar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Zakovat",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Zakovat — 1-o‘rin",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Zakovat — 2-o‘rin",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Zakovat — 3-o‘rin",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Zaxira admin tavsiya etiladi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Zaxira nusxa olinmadi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Zaxira nusxa olinmadi. Server jurnalini tekshiring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Zaxira nusxa serverga saqlandi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "O‘qilgan kitoblar",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "O‘qitiladigan fanlar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘qituvchi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘qituvchi mukofotini alohida tahrirlab bo‘lmaydi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "O‘qituvchi mukofotini alohida o‘chirib bo‘lmaydi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "O‘qituvchi uchun kamida bitta fan majburiy.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "O‘qituvchi va ma’muriyat — login va parollar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘qituvchi va ma’muriyat loginlari",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘qituvchi va ma’muriyatga yangi parollar berildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘qituvchi yoki ma’muriyat xodimi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘qituvchilar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘qituvchilar uchun",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘qish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘quv ishlari bo‘yicha direktor o‘rinbosari (zavuch)",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "O‘quv smenasi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘quv yili",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘quv yili (Umumiy)",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘quv yili boshlanishi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘quv yili noto‘g‘ri.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "O‘quv yili rekordi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘quv yili yakunlandi. Yangi yil dars jadvalini kiriting.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "O‘quv yili yopildi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘quv yilini faqat bosh admin yakunlaydi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "O‘quv yilini yakunlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘quv yillari",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘quv yillari bo‘yicha XP",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "o‘quvchi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘quvchi",
+  "kinds": [
+   "server",
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘quvchi ismi yoki sinf (masalan: 11-B)...",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘quvchi ismi yoki sinf nomini to‘g‘ri kiritganingizni tekshiring.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘quvchi kodi",
+  "kinds": [
+   "server",
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘quvchi ma’lumotlari saqlandi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘quvchi ma’lumotlari saqlanmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘quvchi ma’lumotlari va yangi paroli saqlandi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘quvchi ma’lumotlarini tahrirlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘quvchi mavjudligini va ruxsatingizni tekshiring.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘quvchi natijasi uchun ustozga",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘quvchi sertifikatini faqat uning sinf rahbari yoki admin kiritadi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "O‘quvchi sertifikatini kiritish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘quvchi topilmadi.",
+  "kinds": [
+   "server",
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘quvchi ushbu sana ro‘yxatida yo‘q.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "O‘quvchi uchun sinf va o‘quvchi kodi majburiy.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "O‘quvchi yo‘q",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘quvchi, o‘qituvchi va maktab ma’muriyati o‘z akkaunti orqali platformadan foydalana oladi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘quvchi, o‘qituvchi, koordinator va maktab ma’muriyati akkauntlarini boshqaring.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘quvchi, o‘qituvchi, maktab ma’muriyati, koordinator va administrator akkauntlarini boshqaring.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘quvchilar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘quvchilar faolligi va yutuqlari kiritilgach reyting jadvali shu yerda shakllanadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘quvchilar jadvalida ko‘rinadi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘quvchilar reytingi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘quvchilar uchun",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘quvchilar va sinflarning darsdagi faolligi, fan olimpiadalari va sertifikatlari bo‘yicha rasmiy reytingi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘quvchilar yuklanmadi",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘quvchilarim",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘quvchilarni nominatsiyaga faqat administrator tayinlagan mas’ul shaxslar belgilaydi: sinf uchun tayinlanganlar o‘z sinfining 3 nafarini, butun maktab uchun tayinlanganlar esa maktab TOP-5 ni tanlaydi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘quvchilarni o‘rin tartibida belgilang (ko‘pi bilan {limit} nafar). Qisqa izoh — nima uchun aynan shu o‘quvchi tanlangani — ixtiyoriy, lekin tavsiya etiladi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘quvchini qidirish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘quvchini tanlang",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘quvchini tanlang va uning profil, sinf, login yoki parol ma’lumotlarini tahrirlang.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘quvchini tanlang.",
+  "kinds": [
+   "server",
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘quvchining sinfi faol emas. Bitiruvchini avtomatik faollashtirib bo‘lmaydi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "O‘rganishga qiziqish, mustaqil fikrlash va birgalikda rivojlanish uchun bir makon. Maktabimiz hayoti bilan tanishing.",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "O‘rin",
+  "kinds": [
+   "server",
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘rinbosar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘rinbosar ma’lumotlarini tekshiring.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "O‘rinbosar ustoz",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘rinbosar shu fanni o‘tadigan faol ustoz bo‘lsin.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "O‘rinbosarni saqlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘rinlar ketma-ket bo‘lishi kerak: bo‘sh o‘rindan keyin o‘quvchi qoldirmang.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘rtacha {average}",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘rtacha ball bo‘yicha 1-o‘rin",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘rtacha daraja",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘rtacha XP",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘rtacha XP bo‘yicha",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘tgan kunga yoki ayni ustozni o‘rinbosar tayinlab bo‘lmaydi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "O‘tish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘z akkauntingizni o‘chira olmaysiz.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "O‘z arizangizni yoki o‘zingizga XP berishni tasdiqlay olmaysiz.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "O‘zbek adabiy tili",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "O‘zbekiston",
+  "kinds": [
+   "server",
+   "ui"
+  ]
+ },
+ {
+  "text": "O'zbekiston tarixi",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "O‘zbekiston tarixi",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "O‘zbekcha",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘zgarish yo‘q",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘zgarishlarni saqlash",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘zgartirmaslik uchun bo‘sh qoldiring",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘zingiz dars beradigan sinfdan oyiga 3 nafargacha, 8–11-sinf o‘quvchisini tanlang.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘zingiz kiritgan yoki o‘zingizga tegishli sertifikatni tasdiqlay olmaysiz.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "O‘sha davrdagi fan ustozi *",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘chirib turish mumkin",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘chirilgan",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘chirilgan (Darslar bo‘ladi)",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘chirilmoqda…",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘chirish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘chirish amalga oshmadi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "O‘chirishda xatolik yuz berdi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "G‘olib keyingi oyda e’lon qilinadi",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "G‘olibi e’lon qilingan oyning fanini almashtirib bo‘lmaydi.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Shanba",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Shanba jadvalida dars yoki faol to‘garak mavjud. Avval ularni yangilang.",
+  "kinds": [
+   "server"
+  ]
+ },
+ {
+  "text": "Shanba kuni dars",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Shaxmat",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Shaxsiy kabinet",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Shaxsiy ma’lumot va manbalarni to‘g‘ri baholaydi.",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Shu daraja uchun: +{xp} XP",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Shu maktabga kirish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Shu oyda tanlangan o‘quvchilar",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Shu qurilma",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Chapdagi ro‘yxatdan darsni tanlang.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Chapdagi ro‘yxatdan o‘quvchini tanlang: ko‘nikma xaritasi, kuzatuvlar tarixi va sertifikatlari ochiladi.",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Character",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Character TOP 3",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Chiqish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Chizmachilik",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Chop etish",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Chop etish / PDF",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Chorshanba",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "CHQBT",
+  "kinds": [
+   "data"
+  ]
+ },
+ {
+  "text": "Келешектеги режелери ҳәм мақсетлери…",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Опыт, интересы и вклад в развитие команды…",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Планы и цели на будущее…",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Русский",
+  "kinds": [
+   "ui"
+  ]
+ },
+ {
+  "text": "Тәжирийбе, қызығыўшылықlar ҳәм командаға қосқан үлеси…",
+  "kinds": [
+   "ui"
+  ]
+ }
+]

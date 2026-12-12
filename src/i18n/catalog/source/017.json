@@ -1,0 +1,12 @@
+{
+ "{assessed} / {total} o‘quvchi": ["{assessed} / {total} учеников", "{assessed} / {total} students", "{assessed} / {total} oqıwshı"],
+ "{count} ta to‘garak": ["Кружков: {count}", "{count} clubs", "{count} dógerek"],
+ "{name} xonasi": ["Кабинет: {name}", "{name} room", "{name} bólmesi"],
+ "{title} nusxasi": ["Копия: {title}", "Copy of {title}", "{title} nusqası"],
+ "berilgan sana: {0}": ["дата выдачи: {0}", "issued on: {0}", "berilgen sánesi: {0}"],
+ "Davlat nomi {place} belgidan oshmasin.": ["Название страны не должно превышать {place} символов.", "Country name must not exceed {place} characters.", "Mámleket atı {place} belgiden aspawı kerek."],
+ "kuzatilmagan": ["не наблюдалось", "not observed", "baqlanbaǵan"],
+ "Lavozim {position} belgidan oshmasin.": ["Должность не должна превышать {position} символов.", "Position must not exceed {position} characters.", "Lawazım {position} belgiden aspawı kerek."],
+ "Tuman nomi {place} belgidan oshmasin.": ["Название района не должно превышать {place} символов.", "District name must not exceed {place} characters.", "Rayon atı {place} belgiden aspawı kerek."],
+ "Viloyat nomi {place} belgidan oshmasin.": ["Название области не должно превышать {place} символов.", "Region name must not exceed {place} characters.", "Wálayat atı {place} belgiden aspawı kerek."]
+}

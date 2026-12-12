@@ -1,0 +1,902 @@
+{
+ "-soatdan keyin katta tanaffus (": [
+  "-го урока — большая перемена (",
+  "after period — long break (",
+  "-sabaqtan keyin úlken tánepis ("
+ ],
+ "— {gradesLabel} uchun oshxona va dam olish": [
+  "— столовая и отдых для {gradesLabel}",
+  "— canteen and rest for {gradesLabel}",
+  "— {gradesLabel} ushın asxana hám dem alıw"
+ ],
+ "· {className} sinf": [
+  "· класс {className}",
+  "· class {className}",
+  "· {className} klass"
+ ],
+ "· {revokedCount} ta qaytarib olingan": [
+  "· отозвано: {revokedCount}",
+  "· {revokedCount} revoked",
+  "· {revokedCount} qaytarıp alınǵan"
+ ],
+ "· {students} o‘quvchi": [
+  "· учеников: {students}",
+  "· {students} students",
+  "· {students} oqıwshı"
+ ],
+ "· Ko‘nikma: {skillName}": [
+  "· Навык: {skillName}",
+  "· Skill: {skillName}",
+  "· Kónlikpe: {skillName}"
+ ],
+ "· qo‘lda": [
+  "· вручную",
+  "· manual",
+  "· qolda"
+ ],
+ "· sinf rahbari ({value})": [
+  "· классный руководитель ({value})",
+  "· class teacher ({value})",
+  "· klass basshısı ({value})"
+ ],
+ "· Tasdiqlagan: {approvedByName}": [
+  "· Утвердил: {approvedByName}",
+  "· Approved by: {approvedByName}",
+  "· Tastıyıqlaǵan: {approvedByName}"
+ ],
+ "· ustoz": [
+  "· учитель",
+  "· teacher",
+  "· muǵallim"
+ ],
+ "” ko‘nikmasi darajasi": [
+  "»: уровень навыка",
+  "” skill level",
+  "” kónlikpesi dárejesi"
+ ],
+ "“{title}” — {xp} XP.": [
+  "«{title}» — {xp} XP.",
+  "“{title}” — {xp} XP.",
+  "“{title}” — {xp} XP."
+ ],
+ "(45 min tanaffus)": [
+  "(перемена 45 мин)",
+  "(45 min break)",
+  "(45 min tánepis)"
+ ],
+ "(ixtiyoriy)": [
+  "(необязательно)",
+  "(optional)",
+  "(mindetli emes)"
+ ],
+ "(tavsiyadan farq qilsa majburiy)": [
+  "(обязательно, если отличается от рекомендации)",
+  "(required if it differs from the suggestion)",
+  "(usınıstan parıq qılsa mindetli)"
+ ],
+ "(ustoz)": [
+  "(учитель)",
+  "(teacher)",
+  "(muǵallim)"
+ ],
+ "(o‘zgartirilsa majburiy)": [
+  "(обязательно при изменении)",
+  "(required if changed)",
+  "(ózgertilse mindetli)"
+ ],
+ "{0} fani uchun bu o‘quvchining sinfiga dars jadvalida faol ustoz biriktirilmagan. Avval dars jadvalini to‘g‘rilang.": [
+  "По предмету «{0}» в расписании класса этого ученика нет активного учителя. Сначала исправьте расписание.",
+  "No active teacher is assigned to {0} in this student's class timetable. Fix the timetable first.",
+  "{0} páni ushın bul oqıwshınıń klass kestesinde aktiv muǵallim biriktirilmegen. Aldın sabaq kestesin dúzetiń."
+ ],
+ "{0} ta sessiya yopildi.": [
+  "Закрыто сеансов: {0}.",
+  "{0} sessions closed.",
+  "{0} seans jabıldı."
+ ],
+ "{0} ta sinf rahbari tayinlandi.": [
+  "Назначено классных руководителей: {0}.",
+  "{0} class teachers appointed.",
+  "{0} klass basshısı tayınlandı."
+ ],
+ "{academicYear} o‘quv yili": [
+  "{academicYear} учебный год",
+  "{academicYear} academic year",
+  "{academicYear} oqıw jılı"
+ ],
+ "{academicYear}–{value} o‘quv yili": [
+  "{academicYear}–{value} учебный год",
+  "{academicYear}–{value} academic year",
+  "{academicYear}–{value} oqıw jılı"
+ ],
+ "{afterPeriod}-soatdan keyin": [
+  "после {afterPeriod}-го урока",
+  "after period {afterPeriod}",
+  "{afterPeriod}-sabaqtan keyin"
+ ],
+ "{achievementCount} ta yozuv": [
+  "записей: {achievementCount}",
+  "{achievementCount} entries",
+  "{achievementCount} jazıw"
+ ],
+ "{closed} ta boshqa qurilmadan chiqildi.": [
+  "Выполнен выход на других устройствах: {closed}.",
+  "Signed out of {closed} other devices.",
+  "{closed} basqa qurılmadan shıǵıldı."
+ ],
+ "{currentYear} yilda tasdiqlangan so‘nggi natijalar": [
+  "Последние подтверждённые результаты за {currentYear} год",
+  "Latest approved results in {currentYear}",
+  "{currentYear} jılı tastıyıqlanǵan sońǵı nátiyjeler"
+ ],
+ "{currentYear}-yilning eng yaxshi ustozi": [
+  "Лучший учитель {currentYear} года",
+  "Teacher of the year {currentYear}",
+  "{currentYear}-jıldıń eń jaqsı muǵallimi"
+ ],
+ "{date} · {length} ta dars{value}": [
+  "{date} · уроков: {length}{value}",
+  "{date} · {length} lessons{value}",
+  "{date} · {length} sabaq{value}"
+ ],
+ "{date} · {value} · Kiritgan: {awardedByName}{value2}": [
+  "{date} · {value} · Внёс: {awardedByName}{value2}",
+  "{date} · {value} · Entered by: {awardedByName}{value2}",
+  "{date} · {value} · Kirgizgen: {awardedByName}{value2}"
+ ],
+ "{expiredCertificates} tasi muddati tugagan": [
+  "с истёкшим сроком: {expiredCertificates}",
+  "{expiredCertificates} expired",
+  "{expiredCertificates} múddeti ótken"
+ ],
+ "{full_name}: davomat holati": [
+  "{full_name}: посещаемость",
+  "{full_name}: attendance",
+  "{full_name}: qatnasıw jaǵdayı"
+ ],
+ "{full_name}: izoh": [
+  "{full_name}: комментарий",
+  "{full_name}: comment",
+  "{full_name}: túsindirme"
+ ],
+ "{fullName} — baho emas: kuzatilgan xatti-harakat va dalilga asoslangan daraja.": [
+  "{fullName} — не оценка: уровень на основе наблюдаемого поведения и доказательств.",
+  "{fullName} — not a grade: a level based on observed behaviour and evidence.",
+  "{fullName} — baha emes: baqlanǵan háreket hám dálilge tiykarlanǵan dáreje."
+ ],
+ "{fullName} · {studentCode} · {totalXp} XP": [
+  "{fullName} · {studentCode} · {totalXp} XP",
+  "{fullName} · {studentCode} · {totalXp} XP",
+  "{fullName} · {studentCode} · {totalXp} XP"
+ ],
+ "{fullName} akkauntini o‘chirishni tasdiqlaysizmi?": [
+  "Удалить учётную запись {fullName}?",
+  "Delete the account of {fullName}?",
+  "{fullName} akkauntın óshiriwdi tastıyıqlaysız ba?"
+ ],
+ "{fullName} barcha qurilmalardan chiqarilsinmi?": [
+  "Выполнить выход {fullName} на всех устройствах?",
+  "Sign {fullName} out on every device?",
+  "{fullName} barlıq qurılmalardan shıǵarılsın ba?"
+ ],
+ "{fullName} huquqini olib tashlash": [
+  "Отозвать права: {fullName}",
+  "Remove the permission of {fullName}",
+  "{fullName} huqıǵın alıp taslaw"
+ ],
+ "{fullName} uchun amallar": [
+  "Действия для {fullName}",
+  "Actions for {fullName}",
+  "{fullName} ushın ámeller"
+ ],
+ "{fullName} uchun davomat va o‘qilgan kitoblar soni.": [
+  "Посещаемость и число прочитанных книг: {fullName}.",
+  "Attendance and books read by {fullName}.",
+  "{fullName} ushın qatnasıw hám oqılǵan kitaplar sanı."
+ ],
+ "{fullName}, xavfsizlik uchun shaxsiy yangi parol o‘rnating.": [
+  "{fullName}, в целях безопасности задайте свой новый пароль.",
+  "{fullName}, set a new personal password for security.",
+  "{fullName}, qáwipsizlik ushın jeke jańa parol ornatıń."
+ ],
+ "{fullName}: yo‘nalishlar bo‘yicha o‘rtacha daraja": [
+  "{fullName}: средний уровень по направлениям",
+  "{fullName}: average level by area",
+  "{fullName}: baǵdarlar boyınsha ortasha dáreje"
+ ],
+ "{fullName}{value} huquqini olib tashlaysizmi?": [
+  "Отозвать права: {fullName}{value}?",
+  "Remove the permission of {fullName}{value}?",
+  "{fullName}{value} huqıǵın alıp taslaysız ba?"
+ ],
+ "{fullName}ga {value} kuniga to‘garak qo‘shish": [
+  "Добавить кружок: {fullName}, {value}",
+  "Add a club for {fullName} on {value}",
+  "{fullName} ushın {value} kúnine úyirme qosıw"
+ ],
+ "{fullName}ni jamoa ro‘yxatidan o‘chirasizmi?": [
+  "Удалить {fullName} из списка команды?",
+  "Remove {fullName} from the team list?",
+  "{fullName} komanda diziminen óshirilsin be?"
+ ],
+ "{fullName}ni tahrirlash": [
+  "Редактировать: {fullName}",
+  "Edit {fullName}",
+  "{fullName} ózgertiw"
+ ],
+ "{fullName}ni o‘chirish": [
+  "Удалить: {fullName}",
+  "Delete {fullName}",
+  "{fullName} óshiriw"
+ ],
+ "{gradesLabel} (Tushlik vaqti)": [
+  "{gradesLabel} (обеденное время)",
+  "{gradesLabel} (lunch time)",
+  "{gradesLabel} (túski awqat waqtı)"
+ ],
+ "{holderName} · {title}. {value}Sertifikat profildan olinadi; yozuv sababi bilan tarixda qoladi.": [
+  "{holderName} · {title}. {value}Сертификат будет убран из профиля; запись с причиной останется в истории.",
+  "{holderName} · {title}. {value}The certificate leaves the profile; the record stays in the history with its reason.",
+  "{holderName} · {title}. {value}Sertifikat profilden alınadı; jazıw sebebi menen tariyxta qaladı."
+ ],
+ "{holderName}{value} · {title}{value2}. Kiritgan: {submittedByName}.": [
+  "{holderName}{value} · {title}{value2}. Внёс: {submittedByName}.",
+  "{holderName}{value} · {title}{value2}. Entered by: {submittedByName}.",
+  "{holderName}{value} · {title}{value2}. Kirgizgen: {submittedByName}."
+ ],
+ "{label} — ixtiyoriy": [
+  "{label} — необязательно",
+  "{label} — optional",
+  "{label} — mindetli emes"
+ ],
+ "{label} · {xp} XP": [
+  "{label} · {xp} XP",
+  "{label} · {xp} XP",
+  "{label} · {xp} XP"
+ ],
+ "{label} · +{xp} XP": [
+  "{label} · +{xp} XP",
+  "{label} · +{xp} XP",
+  "{label} · +{xp} XP"
+ ],
+ "{length} nafar ustoz · {deptClubCount} ta to‘garak": [
+  "учителей: {length} · кружков: {deptClubCount}",
+  "{length} teachers · {deptClubCount} clubs",
+  "{length} muǵallim · {deptClubCount} úyirme"
+ ],
+ "{length} ta muammo topildi": [
+  "Найдено проблем: {length}",
+  "{length} problems found",
+  "{length} mashqala tabıldı"
+ ],
+ "{length} ta to‘garak": [
+  "кружков: {length}",
+  "{length} clubs",
+  "{length} úyirme"
+ ],
+ "{level}-daraja: {value}": [
+  "Уровень {level}: {value}",
+  "Level {level}: {value}",
+  "{level}-dáreje: {value}"
+ ],
+ "{name} sinfi · {periodLabel}": [
+  "Класс {name} · {periodLabel}",
+  "Class {name} · {periodLabel}",
+  "{name} klası · {periodLabel}"
+ ],
+ "{name} sinfi o‘quvchilari": [
+  "Ученики класса {name}",
+  "Students of class {name}",
+  "{name} klası oqıwshıları"
+ ],
+ "{name}ni tahrirlash": [
+  "Редактировать: {name}",
+  "Edit {name}",
+  "{name} ózgertiw"
+ ],
+ "{name}ni o‘chirish": [
+  "Удалить: {name}",
+  "Delete {name}",
+  "{name} óshiriw"
+ ],
+ "{periodLabel}: {filledClasses} / {length} sinf ro‘yxatini e’lon qildi.": [
+  "{periodLabel}: списки опубликовали {filledClasses} из {length} классов.",
+  "{periodLabel}: {filledClasses} of {length} classes published their list.",
+  "{periodLabel}: {filledClasses} / {length} klass dizimin járiyaladı."
+ ],
+ "{rank}-o‘rin": [
+  "{rank}-е место",
+  "{rank} place",
+  "{rank}-orın"
+ ],
+ "{subjectName} darsini tahrirlash": [
+  "Редактировать урок: {subjectName}",
+  "Edit the {subjectName} lesson",
+  "{subjectName} sabaǵın ózgertiw"
+ ],
+ "{subjectName} darsini o‘chirish": [
+  "Удалить урок: {subjectName}",
+  "Delete the {subjectName} lesson",
+  "{subjectName} sabaǵın óshiriw"
+ ],
+ "{subjectName} fani faoli": [
+  "Активист предмета «{subjectName}»",
+  "Most active in {subjectName}",
+  "{subjectName} páni aktivi"
+ ],
+ "{total} ta foydalanuvchi · {page}-sahifa": [
+  "Пользователей: {total} · страница {page}",
+  "{total} users · page {page}",
+  "{total} paydalanıwshı · {page}-bet"
+ ],
+ "{totalXp} XP · {studentCount} {classStudents} · {activeCount} {classActive}": [
+  "{totalXp} XP · {studentCount} {classStudents} · {activeCount} {classActive}",
+  "{totalXp} XP · {studentCount} {classStudents} · {activeCount} {classActive}",
+  "{totalXp} XP · {studentCount} {classStudents} · {activeCount} {classActive}"
+ ],
+ "{value} · muddat tugasa ham XP saqlanadi": [
+  "{value} · после истечения срока XP сохраняется",
+  "{value} · XP is kept after expiry",
+  "{value} · múddet tawsılsa da XP saqlanadı"
+ ],
+ "{value} {length} ta amaldagi yozuv{value2}": [
+  "{value} действующих записей: {length}{value2}",
+  "{value} {length} active entries{value2}",
+  "{value} {length} ámeldegi jazıw{value2}"
+ ],
+ "{value} fan · {value2} dars": [
+  "предметов: {value} · уроков: {value2}",
+  "{value} subjects · {value2} lessons",
+  "{value} pán · {value2} sabaq"
+ ],
+ "{value} fani e’lon qilinadi.": [
+  "Будет объявлен предмет «{value}».",
+  "{value} will be announced.",
+  "{value} páni járiyalanadı."
+ ],
+ "{value} jami · {value2} nofaol": [
+  "всего {value} · неактивных {value2}",
+  "{value} total · {value2} inactive",
+  "{value} jámi · {value2} aktiv emes"
+ ],
+ "{value} kuniga to‘garak qo‘shish": [
+  "Добавить кружок на {value}",
+  "Add a club on {value}",
+  "{value} kúnine úyirme qosıw"
+ ],
+ "{value} oy ustozi": [
+  "Учитель месяца: {value}",
+  "{value} teacher of the month",
+  "{value} ayınıń muǵallimi"
+ ],
+ "{value} oyining eng yaxshi ustozi": [
+  "Лучший учитель месяца: {value}",
+  "Best teacher of {value}",
+  "{value} ayınıń eń jaqsı muǵallimi"
+ ],
+ "{value} sinfning jadvali bo‘sh": [
+  "Расписание класса {value} пусто",
+  "The timetable of class {value} is empty",
+  "{value} klastıń kestesi bos"
+ ],
+ "{value} ta dars": [
+  "уроков: {value}",
+  "{value} lessons",
+  "{value} sabaq"
+ ],
+ "{value} ta muvaffaqiyatsiz kirish": [
+  "Неудачных входов: {value}",
+  "{value} failed sign-ins",
+  "{value} sátsiz kiriw"
+ ],
+ "{value} ta vaqtinchalik parol": [
+  "Временных паролей: {value}",
+  "{value} temporary passwords",
+  "{value} waqıtsha parol"
+ ],
+ "{value} ta yutuq": [
+  "достижений: {value}",
+  "{value} achievements",
+  "{value} jetiskenlik"
+ ],
+ "{value} uchun eng faol o‘quvchini tanlang va {value2} fanini e’lon qiling.": [
+  "Выберите самого активного ученика за {value} и объявите предмет «{value2}».",
+  "Choose the most active student of {value} and announce {value2}.",
+  "{value} ushın eń aktiv oqıwshını tańlań hám {value2} pánin járiyalań."
+ ],
+ "{value} uchun XP miqdori va berilish sababini kiriting.": [
+  "{value}: укажите количество XP и причину начисления.",
+  "{value}: enter the XP amount and the reason it is given.",
+  "{value} ushın XP muǵdarın hám beriliw sebebin kirgiziń."
+ ],
+ "{value} yangilik · {value2} podcast": [
+  "новостей: {value} · подкастов: {value2}",
+  "{value} news · {value2} podcasts",
+  "{value} jańalıq · {value2} podcast"
+ ],
+ "{value} o‘qituvchiga fan biriktirilmagan": [
+  "Учителей без предмета: {value}",
+  "{value} teachers have no subject assigned",
+  "{value} muǵallimge pán biriktirilmegen"
+ ],
+ "{value} o‘quv yili": [
+  "{value} учебный год",
+  "{value} academic year",
+  "{value} oqıw jılı"
+ ],
+ "{value} o‘quv yili XP": [
+  "XP за {value} учебный год",
+  "XP in the {value} academic year",
+  "{value} oqıw jılı XP"
+ ],
+ "{value} o‘quv yilida": [
+  "в {value} учебном году",
+  "in the {value} academic year",
+  "{value} oqıw jılında"
+ ],
+ "{value}-yilning eng yaxshi ustozi": [
+  "Лучший учитель {value} года",
+  "Teacher of the year {value}",
+  "{value}-jıldıń eń jaqsı muǵallimi"
+ ],
+ "{value}-o‘rin": [
+  "{value}-е место",
+  "{value} place",
+  "{value}-orın"
+ ],
+ "{value}-o‘rin uchun o‘quvchi": [
+  "Ученик на {value}-е место",
+  "Student for place {value}",
+  "{value}-orın ushın oqıwshı"
+ ],
+ "{value}-o‘rinni bo‘shatish": [
+  "Освободить {value}-е место",
+  "Clear place {value}",
+  "{value}-orındı bosatıw"
+ ],
+ "{value}. Yangi oy fani": [
+  "{value}. Новый предмет месяца",
+  "{value}. New subject of the month",
+  "{value}. Jańa ay páni"
+ ],
+ "{value}Yozuv o‘chirilmaydi: kim, qachon va nima uchun qaytarib olgani bilan tarixda qoladi va jami XP’dan ayriladi.{value2}": [
+  "{value}Запись не удаляется: в истории остаётся, кто, когда и почему отозвал, а XP вычитается из общего количества.{value2}",
+  "{value}The record is not deleted: the history keeps who revoked it, when and why, and the XP is subtracted from the total.{value2}",
+  "{value}Jazıw óshirilmeydi: kim, qashan hám ne ushın qaytarıp alǵanı menen tariyxta qaladı hám jámi XP-dan alınadı.{value2}"
+ ],
+ "{xp} XP · {length} ta": [
+  "{xp} XP · {length} шт.",
+  "{xp} XP · {length} items",
+  "{xp} XP · {length} dana"
+ ],
+ "{xp} XP qaytarib olingan": [
+  "{xp} XP отозвано",
+  "{xp} XP revoked",
+  "{xp} XP qaytarıp alınǵan"
+ ],
+ "{changed} ta o‘zgarish saqlanmagan": [
+  "Несохранённых изменений: {changed}",
+  "{changed} unsaved changes",
+  "{changed} ózgeris saqlanbaǵan"
+ ],
+ "@{requestedBy} tomonidan yaratildi.": [
+  "Создано пользователем @{requestedBy}.",
+  "Created by @{requestedBy}.",
+  "@{requestedBy} tárepinen jaratıldı."
+ ],
+ "© {value} INTILSCHOOL · {agencyTitle} {agencySubtitle}": [
+  "© {value} INTILSCHOOL · {agencyTitle} {agencySubtitle}",
+  "© {value} INTILSCHOOL · {agencyTitle} {agencySubtitle}",
+  "© {value} INTILSCHOOL · {agencyTitle} {agencySubtitle}"
+ ],
+ "© {value} INTILSCHOOL · {agencyTitle} {agencySubtitle}. {rights}": [
+  "© {value} INTILSCHOOL · {agencyTitle} {agencySubtitle}. {rights}",
+  "© {value} INTILSCHOOL · {agencyTitle} {agencySubtitle}. {rights}",
+  "© {value} INTILSCHOOL · {agencyTitle} {agencySubtitle}. {rights}"
+ ],
+ "+{value} XP berish": [
+  "Начислить +{value} XP",
+  "Give +{value} XP",
+  "+{value} XP beriw"
+ ],
+ "+{value} XP saqlash": [
+  "Сохранить +{value} XP",
+  "Save +{value} XP",
+  "+{value} XP saqlaw"
+ ],
+ "+{xp} XP": [
+  "+{xp} XP",
+  "+{xp} XP",
+  "+{xp} XP"
+ ],
+ "1-o‘rin": [
+  "1-е место",
+  "1st place",
+  "1-orın"
+ ],
+ "1. Oldingi oyning eng faol o‘quvchisi": [
+  "1. Самый активный ученик прошлого месяца",
+  "1. Most active student of last month",
+  "1. Aldınǵı aydıń eń aktiv oqıwshısı"
+ ],
+ "1. Sinfni tanlang": [
+  "1. Выберите класс",
+  "1. Choose a class",
+  "1. Klastı tańlań"
+ ],
+ "1. Shaxsiy Ma’lumotlar": [
+  "1. Личные данные",
+  "1. Personal details",
+  "1. Jeke maǵlıwmatlar"
+ ],
+ "14 raqamli JShShIR": [
+  "ПИНФЛ из 14 цифр",
+  "14-digit PINFL",
+  "14 sanlı JShShIR"
+ ],
+ "16 tagacha": [
+  "до 16",
+  "up to 16",
+  "16-ǵa shekem"
+ ],
+ "2-o‘qituvchi (ixtiyoriy)": [
+  "2-й учитель (необязательно)",
+  "2nd teacher (optional)",
+  "2-muǵallim (mindetli emes)"
+ ],
+ "2-o‘rin": [
+  "2-е место",
+  "2nd place",
+  "2-orın"
+ ],
+ "2. Aloqa Ma’lumotlari": [
+  "2. Контактные данные",
+  "2. Contact details",
+  "2. Baylanıs maǵlıwmatları"
+ ],
+ "2. O‘quvchini tanlang": [
+  "2. Выберите ученика",
+  "2. Choose a student",
+  "2. Oqıwshını tańlań"
+ ],
+ "20 ta arizangiz ko‘rib chiqilishini kuting.": [
+  "Дождитесь рассмотрения ваших 20 заявок.",
+  "Wait until your 20 requests are reviewed.",
+  "20 arzańız kórip shıǵılıwın kútiń."
+ ],
+ "24 soat xatolar": [
+  "Ошибки за 24 часа",
+  "Errors in 24 hours",
+  "24 saat qáteleri"
+ ],
+ "3-soatdan keyin": [
+  "после 3-го урока",
+  "after period 3",
+  "3-sabaqtan keyin"
+ ],
+ "3-soatdan keyin 45 daqiqalik katta tanaffus (11:05 – 11:50)": [
+  "После 3-го урока — большая перемена 45 минут (11:05 – 11:50)",
+  "After period 3 — a 45-minute long break (11:05 – 11:50)",
+  "3-sabaqtan keyin 45 minutlıq úlken tánepis (11:05 – 11:50)"
+ ],
+ "3-o‘rin": [
+  "3-е место",
+  "3rd place",
+  "3-orın"
+ ],
+ "3. Hudud va Manzil": [
+  "3. Регион и адрес",
+  "3. Region and address",
+  "3. Aymaq hám mánzil"
+ ],
+ "4-soatdan keyin": [
+  "после 4-го урока",
+  "after period 4",
+  "4-sabaqtan keyin"
+ ],
+ "4-soatdan keyin 45 daqiqalik katta tanaffus (12:00 – 12:45)": [
+  "После 4-го урока — большая перемена 45 минут (12:00 – 12:45)",
+  "After period 4 — a 45-minute long break (12:00 – 12:45)",
+  "4-sabaqtan keyin 45 minutlıq úlken tánepis (12:00 – 12:45)"
+ ],
+ "4. Lavozim va Rol": [
+  "4. Должность и роль",
+  "4. Position and role",
+  "4. Lawazım hám rol"
+ ],
+ "45 daqiqa": [
+  "45 минут",
+  "45 minutes",
+  "45 minut"
+ ],
+ "5, 6, 7, 8 - sinflar": [
+  "5, 6, 7, 8 классы",
+  "Grades 5, 6, 7, 8",
+  "5, 6, 7, 8 - klaslar"
+ ],
+ "5, 6, 7, 8-sinflar": [
+  "5, 6, 7, 8 классы",
+  "Grades 5, 6, 7, 8",
+  "5, 6, 7, 8-klaslar"
+ ],
+ "6 xonali kod": [
+  "6-значный код",
+  "6-digit code",
+  "6 xanalı kod"
+ ],
+ "60 kun ichida tugaydi": [
+  "истекает в течение 60 дней",
+  "expires within 60 days",
+  "60 kún ishinde tawsıladı"
+ ],
+ "9 soat va to‘qnashuv nazorati": [
+  "9 уроков и контроль пересечений",
+  "9 periods and clash control",
+  "9 saat hám soqlıǵısıw qadaǵalawı"
+ ],
+ "9, 10, 11 - sinflar": [
+  "9, 10, 11 классы",
+  "Grades 9, 10, 11",
+  "9, 10, 11 - klaslar"
+ ],
+ "9, 10, 11-sinflar": [
+  "9, 10, 11 классы",
+  "Grades 9, 10, 11",
+  "9, 10, 11-klaslar"
+ ],
+ "A va B — Aniq fanlar; V va G — Tabiiy fanlar yo‘nalishi sifatida ajratiladi.": [
+  "А и Б — точные науки; В и Г — естественные науки.",
+  "A and B are the exact sciences track; V and G the natural sciences track.",
+  "A hám B — Anıq pánler; V hám G — Tábiyiy pánler baǵdarı retinde ajıratıladı."
+ ],
+ "A’zo qo‘shish": [
+  "Добавить участника",
+  "Add member",
+  "Aǵza qosıw"
+ ],
+ "Aa7!{value}": [
+  "Aa7!{value}",
+  "Aa7!{value}",
+  "Aa7!{value}"
+ ],
+ "abcdefghijkmnopqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ23456789!@#$%_-": [
+  "abcdefghijkmnopqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ23456789!@#$%_-",
+  "abcdefghijkmnopqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ23456789!@#$%_-",
+  "abcdefghijkmnopqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ23456789!@#$%_-"
+ ],
+ "Admin API ruxsat, sessiya va CSRF himoyasi bilan yopilgan.": [
+  "Admin API закрыт разрешениями, сеансом и защитой CSRF.",
+  "The admin API is protected by permissions, sessions and CSRF protection.",
+  "Admin API ruxsat, seans hám CSRF qorǵawı menen jabılǵan."
+ ],
+ "Admin boshqaruvi": [
+  "Управление администратора",
+  "Administration",
+  "Admin basqarıwı"
+ ],
+ "Admin e’tiborini talab qiladigan holatlar": [
+  "Ситуации, требующие внимания администратора",
+  "Issues that need the administrator's attention",
+  "Admin itibarın talap etetuǵın jaǵdaylar"
+ ],
+ "Admin kiritgan sertifikat darhol tasdiqlanadi va belgilangan XP qo‘shiladi.": [
+  "Сертификат, внесённый администратором, сразу подтверждается, и начисляется указанный XP.",
+  "A certificate entered by an administrator is approved at once and the set XP is added.",
+  "Admin kirgizgen sertifikat birden tastıyıqlanadı hám belgilengen XP qosıladı."
+ ],
+ "admin logini bosh administrator uchun band.": [
+  "Логин admin зарезервирован за главным администратором.",
+  "The login \"admin\" is reserved for the chief administrator.",
+  "admin logini bas administrator ushın bánt."
+ ],
+ "Admin ma’lumotlari o‘zgardi.": [
+  "Данные администратора изменились.",
+  "The administrator's details have changed.",
+  "Admin maǵlıwmatları ózgerdi."
+ ],
+ "Admin mukofoti": [
+  "Награда администратора",
+  "Admin reward",
+  "Admin sıylıǵı"
+ ],
+ "Admin nusxani tekshirib tasdiqlagach, XP qo‘shiladi va sertifikat profilingizda ko‘rinadi.": [
+  "После проверки и подтверждения копии администратором начисляется XP, и сертификат появляется в вашем профиле.",
+  "Once the administrator checks and approves the copy, XP is added and the certificate appears in your profile.",
+  "Admin nusqanı tekserip tastıyıqlaǵannan keyin XP qosıladı hám sertifikat profilińizde kórinedi."
+ ],
+ "Admin panel": [
+  "Панель администратора",
+  "Admin panel",
+  "Admin panel"
+ ],
+ "Admin panel ochiq qoladi. Boshqa barcha rollarning mavjud sessiyalari ham texnik ishlar sahifasiga o‘tadi.": [
+  "Панель администратора остаётся открытой. Все существующие сеансы других ролей тоже перейдут на страницу технических работ.",
+  "The admin panel stays open. All existing sessions of other roles also move to the maintenance page.",
+  "Admin panel ashıq qaladı. Basqa barlıq rollerdiń bar seansları da texnikalıq jumıslar betine ótedi."
+ ],
+ "Admin panel yuklanmadi": [
+  "Панель администратора не загрузилась",
+  "The admin panel did not load",
+  "Admin panel júklenbedi"
+ ],
+ "Admin ruxsatidagi barcha asosiy bo‘limlar": [
+  "Все основные разделы с доступом администратора",
+  "All main sections available to the administrator",
+  "Admin ruxsatındaǵı barlıq tiykarǵı bólimler"
+ ],
+ "Admin tasdiqlagach XP qo‘shiladi va sertifikat profilingizda ko‘rinadi.": [
+  "После подтверждения администратором начисляется XP, и сертификат появляется в вашем профиле.",
+  "Once the administrator approves it, XP is added and the certificate appears in your profile.",
+  "Admin tastıyıqlaǵannan keyin XP qosıladı hám sertifikat profilińizde kórinedi."
+ ],
+ "Admin tomonidan kiritildi va tasdiqlandi.": [
+  "Внесён и подтверждён администратором.",
+  "Entered and approved by the administrator.",
+  "Admin tárepinen kirgizildi hám tastıyıqlandı."
+ ],
+ "Admin yoki maktab ma’muriyati yutuq va XP qo‘sha oladi.": [
+  "Достижения и XP может добавлять администратор или администрация школы.",
+  "The administrator or school management can add achievements and XP.",
+  "Admin yamasa mektep basqarması jetiskenlik hám XP qosa aladı."
+ ],
+ "Administrator": [
+  "Администратор",
+  "Administrator",
+  "Administrator"
+ ],
+ "Administrator akkaunti uchun ikki bosqichli himoya majburiy. Uni yoqmaguningizcha boshqa bo‘limlar ochilmaydi.": [
+  "Для учётной записи администратора двухэтапная защита обязательна. Пока вы её не включите, другие разделы не откроются.",
+  "Two-step protection is required for the administrator account. Other sections stay locked until you turn it on.",
+  "Administrator akkauntı ushın eki basqıshlı qorǵaw mindetli. Onı qospaǵanıńızsha basqa bólimler ashılmaydı."
+ ],
+ "Administrator kirishi": [
+  "Вход администратора",
+  "Administrator sign-in",
+  "Administrator kiriwi"
+ ],
+ "Adminlar": [
+  "Администраторы",
+  "Administrators",
+  "Adminler"
+ ],
+ "Agar o‘z rasmingizni yuklamasangiz, YouTube videosining muqova rasmi avtomatik ishlatiladi.": [
+  "Если вы не загрузите своё изображение, будет автоматически использована обложка видео YouTube.",
+  "If you do not upload your own image, the YouTube video's cover is used automatically.",
+  "Eger óz súwretińizdi júklemeseńiz, YouTube videosınıń muqaba súwreti avtomat túrde qollanıladı."
+ ],
+ "Akademik tuzilma": [
+  "Академическая структура",
+  "Academic structure",
+  "Akademiyalıq dúzilis"
+ ],
+ "Akkaunt arxivlandi. Ma’lumotlari saqlandi.": [
+  "Учётная запись заархивирована. Её данные сохранены.",
+  "The account has been archived. Its data is kept.",
+  "Akkaunt arxivlendi. Maǵlıwmatları saqlandı."
+ ],
+ "Akkaunt faol": [
+  "Учётная запись активна",
+  "The account is active",
+  "Akkaunt aktiv"
+ ],
+ "Akkaunt qayta faollashtirildi.": [
+  "Учётная запись снова активирована.",
+  "The account has been reactivated.",
+  "Akkaunt qayta aktivlestirildi."
+ ],
+ "Akkaunt xavfsizligi": [
+  "Безопасность учётной записи",
+  "Account security",
+  "Akkaunt qáwipsizligi"
+ ],
+ "Akkaunt, rol, profil va parollar": [
+  "Учётные записи, роли, профили и пароли",
+  "Accounts, roles, profiles and passwords",
+  "Akkaunt, rol, profil hám paroller"
+ ],
+ "Akkauntingiz himoyalangan. Keyingi kirishda authenticator kodi so‘raladi.": [
+  "Ваша учётная запись защищена. При следующем входе будет запрошен код из приложения-аутентификатора.",
+  "Your account is protected. The authenticator code will be requested at your next sign-in.",
+  "Akkauntıńız qorǵalǵan. Keyingi kiriwde authenticator kodı soraladı."
+ ],
+ "Akkauntlar va biriktirilgan ma’lumotlarni ko‘ring. Shaxsiy ma’lumot, login va parolni faqat administrator o‘zgartiradi.": [
+  "Просматривайте учётные записи и связанные данные. Личные данные, логин и пароль меняет только администратор.",
+  "View accounts and their linked data. Only the administrator changes personal details, logins and passwords.",
+  "Akkauntlar hám biriktirilgen maǵlıwmatlardı kóriń. Jeke maǵlıwmat, login hám paroldi tek administrator ózgertedi."
+ ],
+ "Algoritm tuzadi va ishlaydigan dastur yozadi.": [
+  "Составляет алгоритм и пишет работающую программу.",
+  "Designs an algorithm and writes a working program.",
+  "Algoritm dúzedi hám isleytuǵın baǵdarlama jazadı."
+ ],
+ "Almashtirilayotgan ustoz": [
+  "Заменяемый учитель",
+  "Teacher being replaced",
+  "Almastırılıp atırǵan muǵallim"
+ ],
+ "Almashtirish": [
+  "Заменить",
+  "Replace",
+  "Almastırıw"
+ ],
+ "Aloqa o‘rnatilmadi": [
+  "Нет соединения",
+  "No connection",
+  "Baylanıs ornatılmadı"
+ ],
+ "Amal": [
+  "Действие",
+  "Action",
+  "Ámel"
+ ],
+ "Amal bajarilmadi.": [
+  "Действие не выполнено.",
+  "The action failed.",
+  "Ámel orınlanbadı."
+ ],
+ "Amal qiladi": [
+  "Действует",
+  "Valid",
+  "Ámel etedi"
+ ],
+ "Amal qilish muddati": [
+  "Срок действия",
+  "Valid until",
+  "Ámel etiw múddeti"
+ ],
+ "Amal qilish muddati berilgan sanadan oldin bo‘lishi mumkin emas.": [
+  "Срок действия не может быть раньше даты выдачи.",
+  "The expiry date cannot be before the issue date.",
+  "Ámel etiw múddeti berilgen sáneden aldın bolıwı múmkin emes."
+ ],
+ "Amal qilish muddati berilgan sanadan oldin bo‘lmasin.": [
+  "Срок действия не должен быть раньше даты выдачи.",
+  "The expiry date must not be before the issue date.",
+  "Ámel etiw múddeti berilgen sáneden aldın bolmasın."
+ ],
+ "Amaldagi admin paroli": [
+  "Текущий пароль администратора",
+  "Current admin password",
+  "Ámeldegi admin paroli"
+ ],
+ "Amaldagi admin paroli noto‘g‘ri.": [
+  "Текущий пароль администратора неверен.",
+  "The current admin password is wrong.",
+  "Ámeldegi admin paroli qáte."
+ ],
+ "Amaldagi parol": [
+  "Текущий пароль",
+  "Current password",
+  "Ámeldegi parol"
+ ],
+ "Amaldagi parol noto‘g‘ri.": [
+  "Текущий пароль неверен.",
+  "The current password is wrong.",
+  "Ámeldegi parol qáte."
+ ],
+ "Amaldagi parolni tasdiqlang": [
+  "Подтвердите текущий пароль",
+  "Confirm your current password",
+  "Ámeldegi paroldi tastıyıqlań"
+ ],
+ "Amaldagi vaqtinchalik parol": [
+  "Текущий временный пароль",
+  "Current temporary password",
+  "Ámeldegi waqıtsha parol"
+ ],
+ "Amallar tarixi": [
+  "История действий",
+  "Activity history",
+  "Ámeller tariyxı"
+ ],
+ "Amalni tasdiqlang.": [
+  "Подтвердите действие.",
+  "Confirm the action.",
+  "Ámeldi tastıyıqlań."
+ ],
+ "Aniq": [
+  "Точные",
+  "Exact",
+  "Anıq"
+ ]
+}

@@ -1,0 +1,1002 @@
+{
+ "Ctrl K": [
+  "Ctrl K",
+  "Ctrl K",
+  "Ctrl K"
+ ],
+ "Dalil": [
+  "Доказательство",
+  "Evidence",
+  "Dálil"
+ ],
+ "Dalil / Hujjat havolasi (ixtiyoriy)": [
+  "Ссылка на доказательство / документ (необязательно)",
+  "Evidence / document link (optional)",
+  "Dálil / Hújjet siltemesi (mindetli emes)"
+ ],
+ "Dalil manbai": [
+  "Источник доказательства",
+  "Evidence source",
+  "Dálil deregi"
+ ],
+ "Dalil rasmi (ixtiyoriy)": [
+  "Изображение доказательства (необязательно)",
+  "Evidence image (optional)",
+  "Dálil súwreti (mindetli emes)"
+ ],
+ "Dalil rasmi tayyor": [
+  "Изображение доказательства готово",
+  "The evidence image is ready",
+  "Dálil súwreti tayar"
+ ],
+ "Dalil topilmadi.": [
+  "Доказательство не найдено.",
+  "Evidence not found.",
+  "Dálil tabılmadı."
+ ],
+ "Dalil:": [
+  "Доказательство:",
+  "Evidence:",
+  "Dálil:"
+ ],
+ "Dalil: {value}": [
+  "Доказательство: {value}",
+  "Evidence: {value}",
+  "Dálil: {value}"
+ ],
+ "Dalilni baholaydi, xatoni topadi.": [
+  "Оценивает доказательства, находит ошибки.",
+  "Weighs evidence and finds mistakes.",
+  "Dálildi bahalaydı, qáteni tabadı."
+ ],
+ "Dalilni kamida 10 belgida yozing: nimani kuzatdingiz?": [
+  "Опишите доказательство не менее чем в 10 символах: что вы наблюдали?",
+  "Describe the evidence in at least 10 characters: what did you observe?",
+  "Dálildi keminde 10 belgide jazıń: neni baqladıńız?"
+ ],
+ "Dalilni ko‘rish": [
+  "Посмотреть доказательство",
+  "View evidence",
+  "Dálildi kóriw"
+ ],
+ "Daqiqa (masalan: 25)": [
+  "Минуты (например: 25)",
+  "Minutes (e.g. 25)",
+  "Minut (mısalı: 25)"
+ ],
+ "Daraja": [
+  "Уровень",
+  "Level",
+  "Dáreje"
+ ],
+ "Daraja (1–11)": [
+  "Параллель (1–11)",
+  "Grade (1–11)",
+  "Dáreje (1–11)"
+ ],
+ "Darajani tanlang.": [
+  "Выберите уровень.",
+  "Choose a level.",
+  "Dárejeni tańlań."
+ ],
+ "Dars biriktirishingiz o‘zgargan. Sahifani yangilang.": [
+  "Ваше закрепление за уроками изменилось. Обновите страницу.",
+  "Your lesson assignments have changed. Refresh the page.",
+  "Sabaq biriktiriliwińiz ózgergen. Betti jańalań."
+ ],
+ "Dars bo‘yicha qaydlar; bir o‘quvchi bir kunda bir necha darsda hisoblanadi.": [
+  "Записи по урокам; один ученик в один день учитывается на нескольких уроках.",
+  "Records per lesson; one student counts in several lessons on one day.",
+  "Sabaq boyınsha jazıwlar; bir oqıwshı bir kúnde bir neshe sabaqta esaplanadı."
+ ],
+ "Dars jadvaldan o‘chirildi.": [
+  "Урок удалён из расписания.",
+  "The lesson was removed from the timetable.",
+  "Sabaq kesteden óshirildi."
+ ],
+ "Dars jadvali": [
+  "Расписание уроков",
+  "Timetable",
+  "Sabaq kestesi"
+ ],
+ "Dars jadvali va “Oy fani” tanlovi uchun fanlar katalogi.": [
+  "Каталог предметов для расписания и выбора «Предмета месяца».",
+  "Subject catalogue for the timetable and the \"Subject of the Month\" choice.",
+  "Sabaq kestesi hám “Ay páni” tańlawı ushın pánler katalogı."
+ ],
+ "Dars jadvalida sizga biriktirilgan sinf yo‘q. Jadval kiritilgach o‘quvchilar shu yerda chiqadi.": [
+  "В расписании за вами не закреплён ни один класс. Ученики появятся здесь после заполнения расписания.",
+  "No class is assigned to you in the timetable. Students appear here once the timetable is filled in.",
+  "Sabaq kestesinde sizge biriktirilgen klass joq. Keste kirgizilgennen keyin oqıwshılar usı jerde shıǵadı."
+ ],
+ "Dars ma’lumotlarini tekshiring.": [
+  "Проверьте данные урока.",
+  "Check the lesson details.",
+  "Sabaq maǵlıwmatların tekseriń."
+ ],
+ "Dars qo‘shildi": [
+  "Урок добавлен",
+  "Lesson added",
+  "Sabaq qosıldı"
+ ],
+ "Dars qo‘shish": [
+  "Добавить урок",
+  "Add lesson",
+  "Sabaq qosıw"
+ ],
+ "Dars topilmadi.": [
+  "Урок не найден.",
+  "Lesson not found.",
+  "Sabaq tabılmadı."
+ ],
+ "Dars va davomat ma’lumotlarini tekshiring.": [
+  "Проверьте данные урока и посещаемости.",
+  "Check the lesson and attendance details.",
+  "Sabaq hám qatnasıw maǵlıwmatların tekseriń."
+ ],
+ "Dars yangilandi": [
+  "Урок обновлён",
+  "Lesson updated",
+  "Sabaq jańalandı"
+ ],
+ "Dars yangilandi.": [
+  "Урок обновлён.",
+  "Lesson updated.",
+  "Sabaq jańalandı."
+ ],
+ "Dars o‘zgardi. Sahifani yangilang.": [
+  "Урок изменился. Обновите страницу.",
+  "The lesson has changed. Refresh the page.",
+  "Sabaq ózgerdi. Betti jańalań."
+ ],
+ "Dars o‘chirildi": [
+  "Урок удалён",
+  "Lesson deleted",
+  "Sabaq óshirildi"
+ ],
+ "Darsni tanlang — o‘quvchilar ro‘yxati shu yerda ochiladi.": [
+  "Выберите урок — здесь откроется список учеников.",
+  "Choose a lesson — the student list opens here.",
+  "Sabaqtı tańlań — oqıwshılar dizimi usı jerde ashıladı."
+ ],
+ "Darsni yopish": [
+  "Закрыть урок",
+  "Close lesson",
+  "Sabaqtı jabıw"
+ ],
+ "Dasturlash": [
+  "Программирование",
+  "Programming",
+  "Baǵdarlamalaw"
+ ],
+ "Dasturlash, raqamli vositalar va xavfsiz internet.": [
+  "Программирование, цифровые инструменты и безопасный интернет.",
+  "Programming, digital tools and safe internet use.",
+  "Baǵdarlamalaw, cifrlıq qurallar hám qáwipsiz internet."
+ ],
+ "Database o‘zgarishini boshlashdan oldin shu rejimni yoqing. Ish tugagach “Saytni ishga tushirish” tugmasini bosing.": [
+  "Включите этот режим перед началом изменений в базе данных. После завершения нажмите «Запустить сайт».",
+  "Turn this mode on before starting database changes. When done, press \"Start the site\".",
+  "Maǵlıwmatlar bazası ózgerisin baslawdan aldın bul rejimdi qosıń. Jumıs tawsılǵannan keyin “Saytti iske túsiriw” túymesin basıń."
+ ],
+ "Davlat": [
+  "Государство",
+  "Country",
+  "Mámleket"
+ ],
+ "Davom etish": [
+  "Продолжить",
+  "Continue",
+  "Dawam etiw"
+ ],
+ "Davom etish uchun ikki bosqichli himoyani yoqing.": [
+  "Чтобы продолжить, включите двухэтапную защиту.",
+  "Turn on two-step protection to continue.",
+  "Dawam etiw ushın eki basqıshlı qorǵawdı qosıń."
+ ],
+ "Davom etishdan oldin vaqtinchalik parolni almashtiring.": [
+  "Прежде чем продолжить, смените временный пароль.",
+  "Change the temporary password before continuing.",
+  "Dawam etiwden aldın waqıtsha paroldi almastırıń."
+ ],
+ "Davomat": [
+  "Посещаемость",
+  "Attendance",
+  "Qatnasıw"
+ ],
+ "Davomat hisoboti": [
+  "Отчёт о посещаемости",
+  "Attendance report",
+  "Qatnasıw esabatı"
+ ],
+ "Davomat kunlari tanlangan oydagi kunlar sonidan oshmasligi kerak.": [
+  "Дни посещаемости не должны превышать число дней в выбранном месяце.",
+  "Attendance days must not exceed the number of days in the chosen month.",
+  "Qatnasıw kúnleri tańlanǵan aydaǵı kúnler sanınan aspawı kerek."
+ ],
+ "davomat qaydi": [
+  "запись посещаемости",
+  "attendance record",
+  "qatnasıw jazıwı"
+ ],
+ "Davomat qo‘lda kiritilgan; kunlik davomat bu oyni qayta hisoblamaydi.": [
+  "Посещаемость внесена вручную; ежедневная посещаемость не пересчитывает этот месяц.",
+  "Attendance was entered manually; daily attendance does not recalculate this month.",
+  "Qatnasıw qolda kirgizilgen; kúndelikli qatnasıw bul aydı qayta esaplamaydı."
+ ],
+ "Davomat saqlandi. {0} ta o‘quvchining oylik ko‘rsatkichi qo‘lda tuzatilgani uchun o‘zgartirilmadi.": [
+  "Посещаемость сохранена. Месячный показатель {0} учеников не изменён, так как он исправлен вручную.",
+  "Attendance saved. The monthly figure of {0} students was not changed because it was corrected manually.",
+  "Qatnasıw saqlandı. {0} oqıwshınıń aylıq kórsetkishi qolda dúzetilgeni ushın ózgertilmedi."
+ ],
+ "Davomat va oylik ko‘rsatkichlar saqlandi.": [
+  "Посещаемость и месячные показатели сохранены.",
+  "Attendance and monthly figures saved.",
+  "Qatnasıw hám aylıq kórsetkishler saqlandı."
+ ],
+ "Davomati yozilgan dars ustozini o‘zgartirib bo‘lmaydi.": [
+  "Нельзя сменить учителя урока, по которому уже записана посещаемость.",
+  "The teacher of a lesson with recorded attendance cannot be changed.",
+  "Qatnasıwı jazılǵan sabaq muǵallimin ózgertip bolmaydı."
+ ],
+ "Davomatni saqlash": [
+  "Сохранить посещаемость",
+  "Save attendance",
+  "Qatnasıwdı saqlaw"
+ ],
+ "Davomiyligi": [
+  "Длительность",
+  "Duration",
+  "Dawamlılıǵı"
+ ],
+ "Davr": [
+  "Период",
+  "Period",
+  "Dáwir"
+ ],
+ "Davr formati noto‘g‘ri.": [
+  "Неверный формат периода.",
+  "Invalid period format.",
+  "Dáwir formatı qáte."
+ ],
+ "Davr turi": [
+  "Тип периода",
+  "Period type",
+  "Dáwir túri"
+ ],
+ "Davr YYYY-MM yoki YYYY ko‘rinishida bo‘lishi kerak.": [
+  "Период должен иметь вид YYYY-MM или YYYY.",
+  "The period must be YYYY-MM or YYYY.",
+  "Dáwir YYYY-MM yamasa YYYY kórinisinde bolıwı kerek."
+ ],
+ "Davr g‘olibi yangilandi.": [
+  "Победитель периода обновлён.",
+  "The period winner was updated.",
+  "Dáwir jeńimpazı jańalandı."
+ ],
+ "deb yozing": [
+  "введите это слово",
+  "type this word",
+  "dep jazıń"
+ ],
+ "Direktor": [
+  "Директор",
+  "Director",
+  "Direktor"
+ ],
+ "Direktor e’tiroflari": [
+  "Признания директора",
+  "Director's recognitions",
+  "Direktor tanıwları"
+ ],
+ "Direktor F.I.Sh.": [
+  "Ф.И.О. директора",
+  "Director's full name",
+  "Direktor F.A.Á."
+ ],
+ "Direktor taqdirlagach, natija shu profilda saqlanadi.": [
+  "Когда директор наградит, результат сохранится в этом профиле.",
+  "Once the director gives an award, the result is kept in this profile.",
+  "Direktor sıylıqlaǵannan keyin nátiyje usı profilde saqlanadı."
+ ],
+ "Direktor tomonidan tasdiqlangan oylik va yillik taqdirlashlar": [
+  "Ежемесячные и годовые награды, утверждённые директором",
+  "Monthly and yearly awards approved by the director",
+  "Direktor tastıyıqlaǵan aylıq hám jıllıq sıylıqlar"
+ ],
+ "Direktor o‘rinbosari": [
+  "Заместитель директора",
+  "Deputy director",
+  "Direktor orınbasarı"
+ ],
+ "Direktor g‘olibni belgilagach shu yerda ko‘rinadi.": [
+  "Появится здесь после того, как директор определит победителя.",
+  "Shown here once the director picks the winner.",
+  "Direktor jeńimpazdı belgilegennen keyin usı jerde kórinedi."
+ ],
+ "Direktor g‘olibni e’lon qilgach, tarix shu yerda ko‘rinadi.": [
+  "История появится здесь после того, как директор объявит победителя.",
+  "The history appears here once the director announces the winner.",
+  "Direktor jeńimpazdı járiyalaǵannan keyin tariyx usı jerde kórinedi."
+ ],
+ "Direktor:": [
+  "Директор:",
+  "Director:",
+  "Direktor:"
+ ],
+ "Dushanba": [
+  "Понедельник",
+  "Monday",
+  "Dúyshembi"
+ ],
+ "E’lon": [
+  "Объявление",
+  "Announcement",
+  "Daǵaza"
+ ],
+ "E’lon qilingan": [
+  "Опубликовано",
+  "Published",
+  "Járiyalanǵan"
+ ],
+ "E’lon qilingan podcast uchun havola majburiy.": [
+  "Для опубликованного подкаста ссылка обязательна.",
+  "A link is required for a published podcast.",
+  "Járiyalanǵan podcast ushın silteme mindetli."
+ ],
+ "E’lon qilingan podcastlar mavjud emas": [
+  "Опубликованных подкастов нет",
+  "No published podcasts",
+  "Járiyalanǵan podcastlar joq"
+ ],
+ "E’lon qilinganlar ({publishedCount})": [
+  "Опубликованные ({publishedCount})",
+  "Published ({publishedCount})",
+  "Járiyalanǵanlar ({publishedCount})"
+ ],
+ "E’lon qilish": [
+  "Опубликовать",
+  "Publish",
+  "Járiyalaw"
+ ],
+ "E’lon vaqti": [
+  "Время публикации",
+  "Publication time",
+  "Járiyalaw waqtı"
+ ],
+ "E’lonlar va rasmli postlar": [
+  "Объявления и посты с изображениями",
+  "Announcements and posts with images",
+  "Daǵazalar hám súwretli postlar"
+ ],
+ "E’tibor talab qilinadi": [
+  "Требует внимания",
+  "Needs attention",
+  "Itibar talap etiledi"
+ ],
+ "E’tirof nomi": [
+  "Название признания",
+  "Recognition title",
+  "Tanıw atı"
+ ],
+ "E’tirof turi": [
+  "Тип признания",
+  "Recognition type",
+  "Tanıw túri"
+ ],
+ "e’tiroflari": [
+  "признания",
+  "recognitions",
+  "tanıwları"
+ ],
+ "Egasi turi noto‘g‘ri.": [
+  "Неверный тип владельца.",
+  "Invalid holder type.",
+  "Iyesi túri qáte."
+ ],
+ "Eksport faqat administrator uchun.": [
+  "Экспорт только для администратора.",
+  "Export is for the administrator only.",
+  "Eksport tek administrator ushın."
+ ],
+ "Eksport yuklanmadi.": [
+  "Экспорт не загрузился.",
+  "The export did not download.",
+  "Eksport júklenbedi."
+ ],
+ "Eksport, nusxa va tiklash": [
+  "Экспорт, копия и восстановление",
+  "Export, copy and restore",
+  "Eksport, nusqa hám tiklew"
+ ],
+ "Eksportni yuklash": [
+  "Скачать экспорт",
+  "Download export",
+  "Eksporttı júklew"
+ ],
+ "Email": [
+  "Email",
+  "Email",
+  "Email"
+ ],
+ "Email (ixtiyoriy)": [
+  "Email (необязательно)",
+  "Email (optional)",
+  "Email (mindetli emes)"
+ ],
+ "Email manzil noto‘g‘ri kiritilgan.": [
+  "Адрес электронной почты введён неверно.",
+  "The email address is invalid.",
+  "Email mánzil qáte kirgizilgen."
+ ],
+ "Email pochta": [
+  "Электронная почта",
+  "Email",
+  "Elektron pochta"
+ ],
+ "Email:": [
+  "Email:",
+  "Email:",
+  "Email:"
+ ],
+ "Eng faol o‘quvchi": [
+  "Самый активный ученик",
+  "Most active student",
+  "Eń aktiv oqıwshı"
+ ],
+ "Eng faol o‘quvchi va yangi fanni e’lon qilish": [
+  "Объявить самого активного ученика и новый предмет",
+  "Announce the most active student and the new subject",
+  "Eń aktiv oqıwshı hám jańa pándi járiyalaw"
+ ],
+ "Eng ko‘p sertifikatlar": [
+  "Больше всего сертификатов",
+  "Most common certificates",
+  "Eń kóp sertifikatlar"
+ ],
+ "Eng odobli o‘quvchilar": [
+  "Самые воспитанные ученики",
+  "Best-behaved students",
+  "Eń ádepli oqıwshılar"
+ ],
+ "Eng yaxshi ustozni faqat direktor taqdirlay oladi.": [
+  "Лучшего учителя может наградить только директор.",
+  "Only the director can award the best teacher.",
+  "Eń jaqsı muǵallimdi tek direktor sıylıqlay aladı."
+ ],
+ "Epizod haqida to‘liq tafsilotlar kiritilmagan.": [
+  "Подробное описание выпуска не добавлено.",
+  "No full description of the episode yet.",
+  "Epizod haqqında tolıq maǵlıwmat kirgizilmegen."
+ ],
+ "Epizod ma’lumotlarini to‘ldiring, o‘z kompyuteringizdan rasm yuklang va pastdagi jonli preview orqali tekshiring.": [
+  "Заполните данные выпуска, загрузите изображение со своего компьютера и проверьте его в живом предпросмотре ниже.",
+  "Fill in the episode details, upload an image from your computer and check it in the live preview below.",
+  "Epizod maǵlıwmatların toltırıń, óz kompyuterińizden súwret júkleń hám tómendegi tiri preview arqalı tekseriń."
+ ],
+ "Epizod tafsilotlari tez orada qo‘shiladi.": [
+  "Подробности выпуска скоро будут добавлены.",
+  "Episode details will be added soon.",
+  "Epizod tolıq maǵlıwmatları tez arada qosıladı."
+ ],
+ "Erishilgan natijani yozing…": [
+  "Опишите достигнутый результат…",
+  "Describe the result achieved…",
+  "Erisilgen nátiyjeni jazıń…"
+ ],
+ "Erkin XP": [
+  "Свободные XP",
+  "Custom XP",
+  "Erkin XP"
+ ],
+ "Erkin XP miqdori": [
+  "Произвольное количество XP",
+  "Custom XP amount",
+  "Erkin XP muǵdarı"
+ ],
+ "Erkin XP mukofoti": [
+  "Свободная награда XP",
+  "Custom XP reward",
+  "Erkin XP sıylıǵı"
+ ],
+ "Eski jadval tarixda saqlanadi; yangi yil uchun jadval qaytadan kiritiladi.": [
+  "Старое расписание сохраняется в истории; на новый год расписание вносится заново.",
+  "The old timetable is kept in the history; the timetable for the new year is entered again.",
+  "Eski keste tariyxta saqlanadı; jańa jıl ushın keste qaytadan kirgiziledi."
+ ],
+ "example@gmail.com": [
+  "example@gmail.com",
+  "example@gmail.com",
+  "example@gmail.com"
+ ],
+ "F.I.Sh.": [
+  "Ф.И.О.",
+  "Full name",
+  "F.A.Á."
+ ],
+ "F.I.Sh. yoki guruh": [
+  "Ф.И.О. или группа",
+  "Full name or group",
+  "F.A.Á. yamasa topar"
+ ],
+ "Familiya {name} belgidan oshmasin.": [
+  "Фамилия не должна превышать {name} символов.",
+  "The surname must not exceed {name} characters.",
+  "Familiya {name} belgiden aspasın."
+ ],
+ "Familiyasi": [
+  "Фамилия",
+  "Surname",
+  "Familiyası"
+ ],
+ "Fan": [
+  "Предмет",
+  "Subject",
+  "Pán"
+ ],
+ "Fan (ixtiyoriy)": [
+  "Предмет (необязательно)",
+  "Subject (optional)",
+  "Pán (mindetli emes)"
+ ],
+ "Fan bilimlarini qo‘llash, masala yechish va tadqiqot.": [
+  "Применение знаний, решение задач и исследования.",
+  "Applying knowledge, solving problems and research.",
+  "Pán bilimlerin qollanıw, másele sheshiw hám izertlew."
+ ],
+ "Fan holati o‘zgargan.": [
+  "Состояние предмета изменилось.",
+  "The subject's status has changed.",
+  "Pán jaǵdayı ózgergen."
+ ],
+ "Fan kiritilmagan": [
+  "Предмет не указан",
+  "No subject",
+  "Pán kirgizilmegen"
+ ],
+ "Fan ma’lumotlarini tekshiring.": [
+  "Проверьте данные предмета.",
+  "Check the subject details.",
+  "Pán maǵlıwmatların tekseriń."
+ ],
+ "Fan nomi": [
+  "Название предмета",
+  "Subject name",
+  "Pán atı"
+ ],
+ "Fan nomi va o‘qituvchini tekshiring.": [
+  "Проверьте название предмета и учителя.",
+  "Check the subject name and teacher.",
+  "Pán atı hám muǵallimdi tekseriń."
+ ],
+ "Fan nomi, qisqa kodi va interfeys rangini kiriting.": [
+  "Введите название предмета, краткий код и цвет интерфейса.",
+  "Enter the subject name, a short code and an interface colour.",
+  "Pán atın, qısqa kodın hám interfeys reńin kirgiziń."
+ ],
+ "Fan saqlandi.": [
+  "Предмет сохранён.",
+  "Subject saved.",
+  "Pán saqlandı."
+ ],
+ "Fan saqlanmadi.": [
+  "Предмет не сохранён.",
+  "The subject was not saved.",
+  "Pán saqlanbadı."
+ ],
+ "Fan sertifikatlari": [
+  "Предметные сертификаты",
+  "Subject certificates",
+  "Pán sertifikatları"
+ ],
+ "Fan tanlanmagan": [
+  "Предмет не выбран",
+  "No subject chosen",
+  "Pán tańlanbaǵan"
+ ],
+ "Fan tezkor yaratildi": [
+  "Предмет быстро создан",
+  "Subject created quickly",
+  "Pán tez jaratıldı"
+ ],
+ "Fan topilmadi.": [
+  "Предмет не найден.",
+  "Subject not found.",
+  "Pán tabılmadı."
+ ],
+ "Fan va tadqiqot": [
+  "Наука и исследования",
+  "Science and research",
+  "Pán hám izertlew"
+ ],
+ "Fan yangilandi": [
+  "Предмет обновлён",
+  "Subject updated",
+  "Pán jańalandı"
+ ],
+ "Fan yangilandi.": [
+  "Предмет обновлён.",
+  "Subject updated.",
+  "Pán jańalandı."
+ ],
+ "Fan yaratildi": [
+  "Предмет создан",
+  "Subject created",
+  "Pán jaratıldı"
+ ],
+ "Fan o‘qituvchiga biriktirildi": [
+  "Предмет закреплён за учителем",
+  "Subject assigned to the teacher",
+  "Pán muǵallimge biriktirildi"
+ ],
+ "Fan g‘olibi": [
+  "Победитель по предмету",
+  "Subject winner",
+  "Pán jeńimpazı"
+ ],
+ "Fan g‘olibligi hali yo‘q": [
+  "Побед по предметам пока нет",
+  "No subject wins yet",
+  "Pán jeńimpazlıǵı ele joq"
+ ],
+ "Fan g‘olibliklari": [
+  "Победы по предметам",
+  "Subject wins",
+  "Pán jeńimpazlıqları"
+ ],
+ "Fanlar": [
+  "Предметы",
+  "Subjects",
+  "Pánler"
+ ],
+ "Fanlar va o‘qituvchi biriktiruvi": [
+  "Предметы и закрепление учителей",
+  "Subjects and teacher assignments",
+  "Pánler hám muǵallim biriktiriliwi"
+ ],
+ "Fanlar yuklanmadi": [
+  "Предметы не загрузились",
+  "Subjects did not load",
+  "Pánler júklenbedi"
+ ],
+ "Fanni tahrirlash": [
+  "Редактировать предмет",
+  "Edit subject",
+  "Pándi ózgertiw"
+ ],
+ "Faol": [
+  "Активный",
+  "Active",
+  "Aktiv"
+ ],
+ "Faol adminlar": [
+  "Активные администраторы",
+  "Active administrators",
+  "Aktiv adminler"
+ ],
+ "Faol akkaunt": [
+  "Активная учётная запись",
+  "Active account",
+  "Aktiv akkaunt"
+ ],
+ "Faol fan": [
+  "Активный предмет",
+  "Active subject",
+  "Aktiv pán"
+ ],
+ "Faol fan topilmadi.": [
+  "Активный предмет не найден.",
+  "No active subject found.",
+  "Aktiv pán tabılmadı."
+ ],
+ "Faol foydalanuvchi topilmadi.": [
+  "Активный пользователь не найден.",
+  "No active user found.",
+  "Aktiv paydalanıwshı tabılmadı."
+ ],
+ "Faol foydalanuvchi va XP mezonini tekshiring.": [
+  "Проверьте активного пользователя и критерий XP.",
+  "Check the active user and the XP criterion.",
+  "Aktiv paydalanıwshı hám XP kriteriyin tekseriń."
+ ],
+ "Faol holatda": [
+  "Активен",
+  "Active",
+  "Aktiv jaǵdayda"
+ ],
+ "Faol sessiya yo‘q.": [
+  "Активных сеансов нет.",
+  "No active sessions.",
+  "Aktiv seans joq."
+ ],
+ "Faol sessiyalar": [
+  "Активные сеансы",
+  "Active sessions",
+  "Aktiv seanslar"
+ ],
+ "Faol sinf": [
+  "Активный класс",
+  "Active class",
+  "Aktiv klass"
+ ],
+ "Faol sinf topilmadi.": [
+  "Активный класс не найден.",
+  "No active class found.",
+  "Aktiv klass tabılmadı."
+ ],
+ "Faol sinflar uchun dars jadvalini to‘ldiring.": [
+  "Заполните расписание для активных классов.",
+  "Fill in the timetable for active classes.",
+  "Aktiv klaslar ushın sabaq kestesin toltırıń."
+ ],
+ "Faol to‘garaklar": [
+  "Активные кружки",
+  "Active clubs",
+  "Aktiv úyirmeler"
+ ],
+ "Faol o‘qituvchi topilmadi.": [
+  "Активный учитель не найден.",
+  "No active teacher found.",
+  "Aktiv muǵallim tabılmadı."
+ ],
+ "Faol o‘quvchi topilmadi.": [
+  "Активный ученик не найден.",
+  "No active student found.",
+  "Aktiv oqıwshı tabılmadı."
+ ],
+ "Faol o‘quvchi yoki ko‘nikma topilmadi.": [
+  "Активный ученик или навык не найден.",
+  "No active student or skill found.",
+  "Aktiv oqıwshı yamasa kónlikpe tabılmadı."
+ ],
+ "Faol o‘quvchi yo‘q": [
+  "Нет активных учеников",
+  "No active students",
+  "Aktiv oqıwshı joq"
+ ],
+ "Faol o‘quvchilari bor sinfni nofaol qilib bo‘lmaydi. Avval o‘quvchilarni boshqa sinfga o‘tkazing.": [
+  "Нельзя сделать неактивным класс с активными учениками. Сначала переведите учеников в другой класс.",
+  "A class with active students cannot be made inactive. Move the students to another class first.",
+  "Aktiv oqıwshıları bar klastı aktiv emes etip bolmaydı. Aldın oqıwshılardı basqa klasqa ótkiziń."
+ ],
+ "Faollashtirish": [
+  "Активировать",
+  "Activate",
+  "Aktivlestiriw"
+ ],
+ "Faqat administrator uchun": [
+  "Только для администратора",
+  "Administrator only",
+  "Tek administrator ushın"
+ ],
+ "Faqat administrator uchun.": [
+  "Только для администратора.",
+  "Administrator only.",
+  "Tek administrator ushın."
+ ],
+ "Faqat faol o‘qituvchi yoki ma’muriyat xodimi tayinlanadi.": [
+  "Назначается только активный учитель или сотрудник администрации.",
+  "Only an active teacher or management staff member can be appointed.",
+  "Tek aktiv muǵallim yamasa basqarma xızmetkeri tayınlanadı."
+ ],
+ "Faqat http yoki https havola kiriting.": [
+  "Вводите только ссылку http или https.",
+  "Enter an http or https link only.",
+  "Tek http yamasa https silteme kirgiziń."
+ ],
+ "Faqat JPG, PNG yoki WebP rasm yuklang.": [
+  "Загружайте только изображения JPG, PNG или WebP.",
+  "Upload JPG, PNG or WebP images only.",
+  "Tek JPG, PNG yamasa WebP súwret júkleń."
+ ],
+ "Faqat ma’muriyatga ko‘rinadi, o‘quvchilarga chiqmaydi.": [
+  "Видно только администрации, ученикам не показывается.",
+  "Visible to management only, not shown to students.",
+  "Tek basqarmaǵa kórinedi, oqıwshılarǵa shıqpaydı."
+ ],
+ "Faqat mening sinflarim": [
+  "Только мои классы",
+  "Only my classes",
+  "Tek meniń klaslarım"
+ ],
+ "Faqat siz o‘tadigan darslar — barcha sinflaringiz bo‘yicha.": [
+  "Только ваши уроки — по всем вашим классам.",
+  "Only the lessons you teach — across all your classes.",
+  "Tek siz ótetuǵın sabaqlar — barlıq klaslarıńız boyınsha."
+ ],
+ "Faqat sizga berilgan oylik va yillik rasmiy e’tiroflar. Boshqa o‘qituvchilarning natijalari ko‘rsatilmaydi.": [
+  "Только ваши ежемесячные и годовые официальные признания. Результаты других учителей не показываются.",
+  "Only your own monthly and yearly official recognitions. Other teachers' results are not shown.",
+  "Tek sizge berilgen aylıq hám jıllıq rásmiy tanıwlar. Basqa muǵallimlerdiń nátiyjeleri kórsetilmeydi."
+ ],
+ "Faqat sizga tegishli, direktor tasdiqlagan taqdirlashlar": [
+  "Только ваши награды, утверждённые директором",
+  "Only your awards approved by the director",
+  "Tek sizge tiyisli, direktor tastıyıqlaǵan sıylıqlar"
+ ],
+ "Faqat tanlangan sana uchun o‘rinbosar tayinlandi.": [
+  "Замена назначена только на выбранную дату.",
+  "The substitute was assigned for the chosen date only.",
+  "Tek tańlanǵan sáne ushın orınbasar tayınlandı."
+ ],
+ "Faqat tasdiqlangan sertifikatlar; muddati tugagan sertifikat va uning XP’si saqlanib qoladi": [
+  "Только подтверждённые сертификаты; сертификат с истёкшим сроком и его XP сохраняются",
+  "Verified certificates only; an expired certificate and its XP are kept",
+  "Tek tastıyıqlanǵan sertifikatlar; múddeti ótken sertifikat hám onıń XP-ı saqlanıp qaladı"
+ ],
+ "Faqat tasdiqlangan sertifikatni bekor qilish mumkin.": [
+  "Отменить можно только подтверждённый сертификат.",
+  "Only a verified certificate can be revoked.",
+  "Tek tastıyıqlanǵan sertifikattı biykar etiw múmkin."
+ ],
+ "Faqat to‘garagi bor ustozlar": [
+  "Только учителя с кружками",
+  "Only teachers with clubs",
+  "Tek úyirmesi bar muǵallimler"
+ ],
+ "Faqat vaqtinchalik parolda": [
+  "Только с временным паролем",
+  "Temporary password only",
+  "Tek waqıtsha parolda"
+ ],
+ "Faqat o‘z e’tiroflaringizni ko‘rishingiz mumkin.": [
+  "Вы можете видеть только свои признания.",
+  "You can only see your own recognitions.",
+  "Tek óz tanıwlarıńızdı kóre alasız."
+ ],
+ "Faqat o‘z faningiz va sinfingiz o‘quvchisi uchun yuboring.": [
+  "Отправляйте только для ученика своего предмета и класса.",
+  "Submit only for a student of your own subject and class.",
+  "Tek óz pánińiz hám klasıńız oqıwshısı ushın jiberiń."
+ ],
+ "Faqat o‘z portfolioingizni ko‘rishingiz mumkin.": [
+  "Вы можете видеть только своё портфолио.",
+  "You can only see your own portfolio.",
+  "Tek óz portfoliońızdı kóre alasız."
+ ],
+ "Faqat o‘z sinfingiz jadvalini ko‘rishingiz mumkin.": [
+  "Вы можете видеть только расписание своего класса.",
+  "You can only see your own class's timetable.",
+  "Tek óz klasıńız kestesin kóre alasız."
+ ],
+ "Faqat o‘z sinfingiz to‘garaklarini ko‘rishingiz mumkin.": [
+  "Вы можете видеть только кружки своего класса.",
+  "You can only see your own class's clubs.",
+  "Tek óz klasıńız úyirmelerin kóre alasız."
+ ],
+ "Faqat o‘z yutuqlaringizni ko‘rishingiz mumkin.": [
+  "Вы можете видеть только свои достижения.",
+  "You can only see your own achievements.",
+  "Tek óz jetiskenliklerińizdi kóre alasız."
+ ],
+ "Faqat o‘zingiz dars beradigan sinf o‘quvchilarini ko‘rishingiz mumkin.": [
+  "Вы можете видеть только учеников классов, в которых преподаёте.",
+  "You can only see students of the classes you teach.",
+  "Tek ózińiz sabaq beretuǵın klass oqıwshıların kóre alasız."
+ ],
+ "Faqat o‘zingiz dars beradigan sinf o‘quvchisining ko‘nikmasini tasdiqlay olasiz.": [
+  "Вы можете подтверждать навыки только учеников классов, в которых преподаёте.",
+  "You can only confirm skills of students in the classes you teach.",
+  "Tek ózińiz sabaq beretuǵın klass oqıwshısınıń kónlikpesin tastıyıqlay alasız."
+ ],
+ "Faqat o‘zingiz dars beradigan sinfdan tanlashingiz mumkin.": [
+  "Выбирать можно только из класса, в котором вы преподаёте.",
+  "You can only choose from a class you teach.",
+  "Tek ózińiz sabaq beretuǵın klastan tańlay alasız."
+ ],
+ "Faqat o‘zingizga biriktirilgan dars davomatini ko‘rasiz.": [
+  "Вы видите посещаемость только своих уроков.",
+  "You only see attendance for your own lessons.",
+  "Tek ózińizge biriktirilgen sabaq qatnasıwın kóresiz."
+ ],
+ "Fayl tiklash transactionida tekshiriladi va barcha o‘zgarishlar bekor qilinadi. Joriy ma’lumotlar saqlanadi.": [
+  "Файл проверяется в транзакции восстановления, и все изменения отменяются. Текущие данные сохраняются.",
+  "The file is checked inside a restore transaction and every change is rolled back. The current data is kept.",
+  "Fayl tiklew tranzakciyasında tekseriledi hám barlıq ózgerisler biykar etiledi. Ámeldegi maǵlıwmatlar saqlanadı."
+ ],
+ "Fayl to‘liq tiklash tekshiruvidan o‘tdi. Joriy ma’lumotlar o‘zgarmadi.": [
+  "Файл прошёл полную проверку восстановления. Текущие данные не изменились.",
+  "The file passed a full restore check. The current data did not change.",
+  "Fayl tolıq tiklew tekseriwinen ótti. Ámeldegi maǵlıwmatlar ózgermedi."
+ ],
+ "Fayl:": [
+  "Файл:",
+  "File:",
+  "Fayl:"
+ ],
+ "Faylni tekshirish": [
+  "Проверить файл",
+  "Check file",
+  "Fayldı tekseriw"
+ ],
+ "Fikrlash": [
+  "Мышление",
+  "Thinking",
+  "Pikirlew"
+ ],
+ "Filtrni o‘zgartirib ko‘ring.": [
+  "Попробуйте изменить фильтр.",
+  "Try changing the filter.",
+  "Filtrdi ózgertip kóriń."
+ ],
+ "Fizika": [
+  "Физика",
+  "Physics",
+  "Fizika"
+ ],
+ "Foydalanuvchi": [
+  "Пользователь",
+  "User",
+  "Paydalanıwshı"
+ ],
+ "Foydalanuvchi holati o‘zgargan.": [
+  "Состояние пользователя изменилось.",
+  "The user's status has changed.",
+  "Paydalanıwshı jaǵdayı ózgergen."
+ ],
+ "Foydalanuvchi ma’lumotlarini tekshiring.": [
+  "Проверьте данные пользователя.",
+  "Check the user details.",
+  "Paydalanıwshı maǵlıwmatların tekseriń."
+ ],
+ "Foydalanuvchi paroli yangilandi": [
+  "Пароль пользователя обновлён",
+  "User password updated",
+  "Paydalanıwshı paroli jańalandı"
+ ],
+ "Foydalanuvchi saqlanmadi.": [
+  "Пользователь не сохранён.",
+  "The user was not saved.",
+  "Paydalanıwshı saqlanbadı."
+ ],
+ "Foydalanuvchi topilmadi": [
+  "Пользователь не найден",
+  "User not found",
+  "Paydalanıwshı tabılmadı"
+ ],
+ "Foydalanuvchi topilmadi.": [
+  "Пользователь не найден.",
+  "User not found.",
+  "Paydalanıwshı tabılmadı."
+ ],
+ "Foydalanuvchi turi": [
+  "Тип пользователя",
+  "User type",
+  "Paydalanıwshı túri"
+ ],
+ "Foydalanuvchi yangilandi": [
+  "Пользователь обновлён",
+  "User updated",
+  "Paydalanıwshı jańalandı"
+ ],
+ "Foydalanuvchi yangilandi.": [
+  "Пользователь обновлён.",
+  "User updated.",
+  "Paydalanıwshı jańalandı."
+ ],
+ "Foydalanuvchi yaratildi": [
+  "Пользователь создан",
+  "User created",
+  "Paydalanıwshı jaratıldı"
+ ],
+ "Foydalanuvchi yoki yil noto‘g‘ri.": [
+  "Неверный пользователь или год.",
+  "Invalid user or year.",
+  "Paydalanıwshı yamasa jıl qáte."
+ ],
+ "Foydalanuvchi o‘chirildi. Tarixiy jadval va natijalar yaxlitligi saqlandi.": [
+  "Пользователь удалён. Целостность исторического расписания и результатов сохранена.",
+  "User deleted. The historical timetable and results remain intact.",
+  "Paydalanıwshı óshirildi. Tariyxıy keste hám nátiyjeler pútinligi saqlandı."
+ ],
+ "Foydalanuvchi o‘chirilmadi.": [
+  "Пользователь не удалён.",
+  "The user was not deleted.",
+  "Paydalanıwshı óshirilmedi."
+ ],
+ "Foydalanuvchilar": [
+  "Пользователи",
+  "Users",
+  "Paydalanıwshılar"
+ ]
+}

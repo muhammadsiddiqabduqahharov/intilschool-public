@@ -1,0 +1,3 @@
+-- Certificate XP is configured only through certificate_types.xp_scale (migration 0041).
+-- Do not create independently grantable CERTIFICATE xp_rules: that would bypass
+-- the result validation, certificate review, and revocation ledger.

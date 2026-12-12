@@ -1,0 +1,1002 @@
+{
+ "Foydalanuvchilar yuklanmadi": [
+  "Пользователи не загрузились",
+  "Users did not load",
+  "Paydalanıwshılar júklenbedi"
+ ],
+ "Foydalanuvchilarga ko‘rinadigan izoh": [
+  "Комментарий, видимый пользователям",
+  "Comment visible to users",
+  "Paydalanıwshılarǵa kórinetuǵın túsindirme"
+ ],
+ "Foydalanuvchini qidirish": [
+  "Поиск пользователя",
+  "Search users",
+  "Paydalanıwshını izlew"
+ ],
+ "Foydalanuvchini tahrirlash": [
+  "Редактировать пользователя",
+  "Edit user",
+  "Paydalanıwshını ózgertiw"
+ ],
+ "Foydalanuvchini tanlang": [
+  "Выберите пользователя",
+  "Choose a user",
+  "Paydalanıwshını tańlań"
+ ],
+ "Foydalanuvchini o‘chirish": [
+  "Удалить пользователя",
+  "Delete user",
+  "Paydalanıwshını óshiriw"
+ ],
+ "Goethe / DELF (nemis, fransuz)": [
+  "Goethe / DELF (немецкий, французский)",
+  "Goethe / DELF (German, French)",
+  "Goethe / DELF (nemis, francuz)"
+ ],
+ "Google Authenticator, Microsoft Authenticator yoki shunga o‘xshash ilovada «Kalitni kiritish» bandini tanlang. Kalitni hech kimga bermang.": [
+  "В Google Authenticator, Microsoft Authenticator или похожем приложении выберите «Ввести ключ». Никому не сообщайте ключ.",
+  "In Google Authenticator, Microsoft Authenticator or a similar app, choose \"Enter a setup key\". Never share the key.",
+  "Google Authenticator, Microsoft Authenticator yamasa soǵan uqsas qosımshada «Giltti kirgiziw» bántin tańlań. Giltti hesh kimge bermeń."
+ ],
+ "Ha, backupni tiklash": [
+  "Да, восстановить резервную копию",
+  "Yes, restore the backup",
+  "Awa, backupti tiklew"
+ ],
+ "Ha, vaqtincha to‘xtatish": [
+  "Да, временно остановить",
+  "Yes, pause for now",
+  "Awa, waqıtsha toqtatıw"
+ ],
+ "Ha, o‘chirilsin": [
+  "Да, удалить",
+  "Yes, delete",
+  "Awa, óshirilsin"
+ ],
+ "Hafta kuni *": [
+  "День недели *",
+  "Day of the week *",
+  "Hápte kúni *"
+ ],
+ "Hafta kuni noto‘g‘ri.": [
+  "Неверный день недели.",
+  "Invalid day of the week.",
+  "Hápte kúni qáte."
+ ],
+ "Haftalik darslar:": [
+  "Уроков в неделю:",
+  "Lessons per week:",
+  "Háptelik sabaqlar:"
+ ],
+ "Haftalik mashg‘ulotlar": [
+  "Еженедельные занятия",
+  "Weekly sessions",
+  "Háptelik sabaqlar"
+ ],
+ "Haftalik yagona jadval ko‘rinishi": [
+  "Единое недельное расписание",
+  "Single weekly timetable view",
+  "Háptelik bir keste kórinisi"
+ ],
+ "Haftalik:": [
+  "В неделю:",
+  "Weekly:",
+  "Háptelik:"
+ ],
+ "Hajm:": [
+  "Объём:",
+  "Size:",
+  "Kólem:"
+ ],
+ "Hali birorta o‘quv yili yakunlanmagan.": [
+  "Ни один учебный год ещё не завершён.",
+  "No academic year has been closed yet.",
+  "Ele bir de oqıw jılı juwmaqlanbaǵan."
+ ],
+ "Hali boshlanmagan davr uchun nominatsiya e’lon qilib bo‘lmaydi.": [
+  "Нельзя объявить номинацию на период, который ещё не начался.",
+  "A nomination cannot be announced for a period that has not started.",
+  "Ele baslanbaǵan dáwir ushın nominaciya járiyalap bolmaydı."
+ ],
+ "Hali e’lon qilinmagan": [
+  "Ещё не объявлено",
+  "Not announced yet",
+  "Ele járiyalanbaǵan"
+ ],
+ "Hali hech kim tayinlanmagan. Hozircha nominatsiyani faqat administrator belgilay oladi.": [
+  "Пока никто не назначен. Сейчас номинации может отмечать только администратор.",
+  "No one has been appointed yet. For now only the administrator can mark nominations.",
+  "Ele hesh kim tayınlanbaǵan. Házirshe nominaciyanı tek administrator belgiley aladı."
+ ],
+ "Hali kuzatuv qayd etilmagan.": [
+  "Наблюдений пока нет.",
+  "No observations recorded yet.",
+  "Ele baqlaw jazılmaǵan."
+ ],
+ "Hali ma’lumot kiritilmagan.": [
+  "Данные пока не внесены.",
+  "No data entered yet.",
+  "Ele maǵlıwmat kirgizilmegen."
+ ],
+ "Hali maqsad kiritilmagan.": [
+  "Цель пока не указана.",
+  "No goal entered yet.",
+  "Ele maqset kirgizilmegen."
+ ],
+ "Hali qo‘lda backup yaratilmagan.": [
+  "Ручных резервных копий пока нет.",
+  "No manual backup has been made yet.",
+  "Ele qolda backup jaratılmaǵan."
+ ],
+ "Hali tanlanmagan": [
+  "Ещё не выбрано",
+  "Not chosen yet",
+  "Ele tańlanbaǵan"
+ ],
+ "Hali yozuvlar yo‘q.": [
+  "Записей пока нет.",
+  "No entries yet.",
+  "Ele jazıwlar joq."
+ ],
+ "Hali yutuq kiritilmagan": [
+  "Достижения пока не внесены",
+  "No achievements entered yet",
+  "Ele jetiskenlik kirgizilmegen"
+ ],
+ "Hammasini nusxalash": [
+  "Скопировать все",
+  "Copy all",
+  "Barlıǵın kóshiriw"
+ ],
+ "Hamshira": [
+  "Медсестра",
+  "Nurse",
+  "Medicina hámshiresi"
+ ],
+ "Haqiqatan ham": [
+  "Действительно",
+  "Really",
+  "Haqıyqatında da"
+ ],
+ "Har bir sinfdan eng odobli 3 nafar va maktab bo‘yicha eng odobli 5 nafar o‘quvchi. Tanlovni administrator tayinlagan mas’ul shaxslar o‘tkazadi.": [
+  "По 3 самых воспитанных ученика из каждого класса и 5 по всей школе. Выбор проводят ответственные лица, назначенные администратором.",
+  "The 3 best-behaved students from each class and the 5 best-behaved in the whole school. Chosen by people the administrator appoints.",
+  "Hár bir klastan eń ádepli 3 oqıwshı hám mektep boyınsha eń ádepli 5 oqıwshı. Tańlawdı administrator tayınlaǵan juwapker shaxslar ótkeredi."
+ ],
+ "Har bir sinfdan ko‘pi bilan {CONDUCT_CLASS_LIMIT} ta o‘quvchi tanlanadi.": [
+  "Из каждого класса выбирается не более {CONDUCT_CLASS_LIMIT} учеников.",
+  "At most {CONDUCT_CLASS_LIMIT} students are chosen from each class.",
+  "Hár bir klastan kóbi menen {CONDUCT_CLASS_LIMIT} oqıwshı tańlanadı."
+ ],
+ "Har bir ustun shu oyda tasdiqlangan XP va yutuqlar yig‘indisi.": [
+  "Каждый столбец — сумма XP и достижений, подтверждённых в этом месяце.",
+  "Each bar is the total XP and achievements approved in that month.",
+  "Hár bir baǵana usı ayda tastıyıqlanǵan XP hám jetiskenlikler jıyındısı."
+ ],
+ "Har bir XP nima uchun, qayerdan, kim kiritgani va kim tasdiqlagani bilan — barcha yillar bo‘yicha.": [
+  "Каждый XP — за что, откуда, кто внёс и кто подтвердил — за все годы.",
+  "Every XP with what it was for, where it came from, who entered it and who approved it — across all years.",
+  "Hár bir XP ne ushın, qay jerden, kim kirgizgeni hám kim tastıyıqlaǵanı menen — barlıq jıllar boyınsha."
+ ],
+ "Har bir yil yakunida jadval, a’zolik va davomat o‘zgarmas nusxada saqlanadi.": [
+  "В конце каждого года расписание, состав классов и посещаемость сохраняются в неизменной копии.",
+  "At the end of each year the timetable, class membership and attendance are kept in a read-only copy.",
+  "Hár bir jıl juwmaǵında keste, aǵzalıq hám qatnasıw ózgermeytuǵın nusqada saqlanadı."
+ ],
+ "Har bir shaxsiy va manzil ma’lumotingizni alohida tahrirlang va saqlang.": [
+  "Редактируйте и сохраняйте каждое личное и адресное поле отдельно.",
+  "Edit and save each personal and address detail separately.",
+  "Hár bir jeke hám mánzil maǵlıwmatıńızdı bólek ózgertiń hám saqlań."
+ ],
+ "Har oy va har yil uchun faqat bitta rasmiy g‘olib saqlanadi.": [
+  "Для каждого месяца и года хранится только один официальный победитель.",
+  "Only one official winner is kept for each month and year.",
+  "Hár ay hám hár jıl ushın tek bir rásmiy jeńimpaz saqlanadı."
+ ],
+ "Har oy yoki butun o‘quv yili uchun alohida ro‘yxat saqlanadi.": [
+  "Для каждого месяца или всего учебного года хранится отдельный список.",
+  "A separate list is kept for each month or the whole academic year.",
+  "Hár ay yamasa pútkil oqıw jılı ushın bólek dizim saqlanadı."
+ ],
+ "Harf": [
+  "Буква",
+  "Letter",
+  "Hárip"
+ ],
+ "Havolani to‘liq ochish": [
+  "Открыть ссылку полностью",
+  "Open the full link",
+  "Siltemeni tolıq ashıw"
+ ],
+ "Himoya yoqildi.": [
+  "Защита включена.",
+  "Protection turned on.",
+  "Qorǵaw qosıldı."
+ ],
+ "Himoyani yoqish": [
+  "Включить защиту",
+  "Turn on protection",
+  "Qorǵawdı qosıw"
+ ],
+ "Hisobot yilini to‘liq kiriting": [
+  "Введите год отчёта полностью",
+  "Enter the full report year",
+  "Esabat jılın tolıq kirgiziń"
+ ],
+ "Hisobchi": [
+  "Бухгалтер",
+  "Accountant",
+  "Buxgalter"
+ ],
+ "Holat": [
+  "Статус",
+  "Status",
+  "Jaǵday"
+ ],
+ "Holat bo‘yicha filtr": [
+  "Фильтр по статусу",
+  "Filter by status",
+  "Jaǵday boyınsha filtr"
+ ],
+ "Holat filtri noto‘g‘ri.": [
+  "Неверный фильтр статуса.",
+  "Invalid status filter.",
+  "Jaǵday filtri qáte."
+ ],
+ "Hozir snapshot olish": [
+  "Сделать снимок сейчас",
+  "Take a snapshot now",
+  "Házir snapshot alıw"
+ ],
+ "Hozircha murojaatlar yo‘q.": [
+  "Обращений пока нет.",
+  "No requests yet.",
+  "Házirshe múrájátlar joq."
+ ],
+ "Hozircha rasmiy unvon yo‘q": [
+  "Официальных званий пока нет",
+  "No official title yet",
+  "Házirshe rásmiy ataq joq"
+ ],
+ "HSK (xitoy tili)": [
+  "HSK (китайский язык)",
+  "HSK (Chinese)",
+  "HSK (qıtay tili)"
+ ],
+ "Hujjat, jadval, taqdimot va onlayn vositalar.": [
+  "Документы, таблицы, презентации и онлайн-инструменты.",
+  "Documents, spreadsheets, presentations and online tools.",
+  "Hújjet, keste, tanıstırıw hám onlayn qurallar."
+ ],
+ "Hujjatni ochish": [
+  "Открыть документ",
+  "Open document",
+  "Hújjetti ashıw"
+ ],
+ "Identifikator noto‘g‘ri.": [
+  "Неверный идентификатор.",
+  "Invalid identifier.",
+  "Identifikator qáte."
+ ],
+ "IELTS 6.0–6.5": [
+  "IELTS 6.0–6.5",
+  "IELTS 6.0–6.5",
+  "IELTS 6.0–6.5"
+ ],
+ "IELTS 7.0–7.5": [
+  "IELTS 7.0–7.5",
+  "IELTS 7.0–7.5",
+  "IELTS 7.0–7.5"
+ ],
+ "IELTS 8.0+": [
+  "IELTS 8.0+",
+  "IELTS 8.0+",
+  "IELTS 8.0+"
+ ],
+ "Ijodkorlik": [
+  "Креативность",
+  "Creativity",
+  "Dóretiwshilik"
+ ],
+ "Ijtimoiy fanlar": [
+  "Общественные науки",
+  "Social sciences",
+  "Social pánler"
+ ],
+ "Ijtimoiy faollik": [
+  "Общественная активность",
+  "Civic engagement",
+  "Social belsendilik"
+ ],
+ "Ijtimoiy pedagog": [
+  "Социальный педагог",
+  "Social worker",
+  "Social pedagog"
+ ],
+ "Ikki bosqichli himoya": [
+  "Двухэтапная защита",
+  "Two-step protection",
+  "Eki basqıshlı qorǵaw"
+ ],
+ "Ikki bosqichli himoya va akkauntingizga kirilgan qurilmalar.": [
+  "Двухэтапная защита и устройства, с которых входили в вашу учётную запись.",
+  "Two-step protection and the devices signed in to your account.",
+  "Eki basqıshlı qorǵaw hám akkauntıńızǵa kirilgen qurılmalar."
+ ],
+ "Ikkinchi ustoz (ixtiyoriy)": [
+  "Второй учитель (необязательно)",
+  "Second teacher (optional)",
+  "Ekinshi muǵallim (mindetli emes)"
+ ],
+ "Ikkinchi o‘qituvchi birinchi o‘qituvchidan boshqa bo‘lishi kerak.": [
+  "Второй учитель должен отличаться от первого.",
+  "The second teacher must be different from the first.",
+  "Ekinshi muǵallim birinshi muǵallimnen basqa bolıwı kerek."
+ ],
+ "Ikkinchi o‘qituvchiga ham shu fan biriktirilgan bo‘lishi kerak.": [
+  "За вторым учителем тоже должен быть закреплён этот предмет.",
+  "The second teacher must also be assigned this subject.",
+  "Ekinshi muǵallimge de usı pán biriktirilgen bolıwı kerek."
+ ],
+ "Ilmiy yozish": [
+  "Научное письмо",
+  "Scientific writing",
+  "Ilimiy jazıw"
+ ],
+ "Ilovadagi 6 xonali kodni kiriting": [
+  "Введите 6-значный код из приложения",
+  "Enter the 6-digit code from the app",
+  "Qosımshadaǵı 6 xanalı kodtı kirgiziń"
+ ],
+ "Ilg‘or": [
+  "Продвинутый",
+  "Advanced",
+  "Aldıńǵı"
+ ],
+ "Informatika": [
+  "Информатика",
+  "Computer science",
+  "Informatika"
+ ],
+ "Ingliz tili": [
+  "Английский язык",
+  "English",
+  "Inglis tili"
+ ],
+ "INTILSCHOOL axborot markazi": [
+  "Информационный центр INTILSCHOOL",
+  "INTILSCHOOL information centre",
+  "INTILSCHOOL maǵlıwmat orayı"
+ ],
+ "INTILSCHOOL boshqaruvi, tizim xavfsizligi va ma’lumotlar sifati uchun yagona operatsion markaz.": [
+  "Единый операционный центр управления INTILSCHOOL, безопасности системы и качества данных.",
+  "The single operations centre for INTILSCHOOL management, system security and data quality.",
+  "INTILSCHOOL basqarıwı, sistema qáwipsizligi hám maǵlıwmatlar sapası ushın birden-bir operaciyalıq oray."
+ ],
+ "INTILSCHOOL jamoasi": [
+  "Команда INTILSCHOOL",
+  "The INTILSCHOOL team",
+  "INTILSCHOOL komandası"
+ ],
+ "INTILSCHOOL media": [
+  "Медиа INTILSCHOOL",
+  "INTILSCHOOL media",
+  "INTILSCHOOL media"
+ ],
+ "INTILSCHOOL media markazi": [
+  "Медиацентр INTILSCHOOL",
+  "INTILSCHOOL media centre",
+  "INTILSCHOOL media orayı"
+ ],
+ "Ism 1–{name} belgidan iborat bo‘lsin.": [
+  "Имя должно содержать от 1 до {name} символов.",
+  "The first name must be 1–{name} characters.",
+  "Atı 1–{name} belgiden ibarat bolsın."
+ ],
+ "Ism yoki sinf bo‘yicha qidirish…": [
+  "Поиск по имени или классу…",
+  "Search by name or class…",
+  "At yamasa klass boyınsha izlew…"
+ ],
+ "Ism, login yoki o‘quvchi kodi…": [
+  "Имя, логин или код ученика…",
+  "Name, login or student code…",
+  "At, login yamasa oqıwshı kodı…"
+ ],
+ "Ism, sinf yoki lavozim…": [
+  "Имя, класс или должность…",
+  "Name, class or position…",
+  "At, klass yamasa lawazım…"
+ ],
+ "Ismdan boshqa barcha ma’lumotlarni keyin ham to‘ldirish mumkin.": [
+  "Все данные, кроме имени, можно заполнить позже.",
+  "Everything except the name can be filled in later.",
+  "Attan basqa barlıq maǵlıwmatlardı keyin de toltırıw múmkin."
+ ],
+ "Ismi": [
+  "Имя",
+  "First name",
+  "Atı"
+ ],
+ "Ismni kiriting.": [
+  "Введите имя.",
+  "Enter the first name.",
+  "Attı kirgiziń."
+ ],
+ "IT sertifikati (Cisco, Microsoft, Google…)": [
+  "ИТ-сертификат (Cisco, Microsoft, Google…)",
+  "IT certificate (Cisco, Microsoft, Google…)",
+  "IT sertifikatı (Cisco, Microsoft, Google…)"
+ ],
+ "IXTISOSLASHTIRILGAN TA'LIM MAKTABI": [
+  "СПЕЦИАЛИЗИРОВАННАЯ ШКОЛА",
+  "SPECIALISED SCHOOL",
+  "QÁNIGELESTIRILGEN BILIM MEKTEBI"
+ ],
+ "Ixtisoslashtirilgan ta’lim maktabi rekvizitlari va aloqa ma’lumotlari.": [
+  "Реквизиты и контактные данные специализированной школы.",
+  "The specialised school's official details and contacts.",
+  "Qánigelestirilgen bilim mektebi rekvizitleri hám baylanıs maǵlıwmatları."
+ ],
+ "Izoh": [
+  "Комментарий",
+  "Comment",
+  "Túsindirme"
+ ],
+ "Izoh (ixtiyoriy)": [
+  "Комментарий (необязательно)",
+  "Comment (optional)",
+  "Túsindirme (mindetli emes)"
+ ],
+ "Izoh / Yutuq sababi": [
+  "Комментарий / причина достижения",
+  "Comment / reason for the achievement",
+  "Túsindirme / Jetiskenlik sebebi"
+ ],
+ "Izoh{value}": [
+  "Комментарий{value}",
+  "Comment{value}",
+  "Túsindirme{value}"
+ ],
+ "Izchil va asosli mulohaza yuritadi.": [
+  "Рассуждает последовательно и обоснованно.",
+  "Reasons consistently and soundly.",
+  "Izbe-iz hám tiykarlı pikir júrgizedi."
+ ],
+ "Ishga tushirilmoqda...": [
+  "Запуск...",
+  "Starting...",
+  "Iske túsirilip atır..."
+ ],
+ "Ishlamoqda": [
+  "Работает",
+  "Running",
+  "Islep tur"
+ ],
+ "Ishni boshlaydi va boshqalarni ergashtiradi.": [
+  "Берёт на себя инициативу и ведёт за собой других.",
+  "Takes the initiative and leads others.",
+  "Jumıstı baslaydı hám basqalardı ertedi."
+ ],
+ "Ichki sabab": [
+  "Внутренняя причина",
+  "Internal reason",
+  "Ishki sebep"
+ ],
+ "Jadval ko‘rinishi": [
+  "Вид расписания",
+  "Timetable view",
+  "Keste kórinisi"
+ ],
+ "Jadval, biriktirish va o‘rinbosarlik tekshiruvi": [
+  "Проверка расписания, закреплений и замен",
+  "Checks on the timetable, assignments and substitutions",
+  "Keste, biriktiriw hám orınbasarlıq tekseriwi"
+ ],
+ "Jadvalda faqat o‘qituvchi faniga mos dars tanlanishi uchun fanlarni biriktiring.": [
+  "Закрепите предметы, чтобы в расписании выбирались только уроки по предмету учителя.",
+  "Assign subjects so the timetable only offers lessons matching the teacher's subject.",
+  "Kestede tek muǵallim pánine sáykes sabaq tańlanıwı ushın pánlerdi biriktiriń."
+ ],
+ "Jadvalda ishlatilayotgan fanlarni ustozdan olib tashlab bo‘lmaydi.": [
+  "Нельзя открепить от учителя предметы, используемые в расписании.",
+  "Subjects used in the timetable cannot be removed from the teacher.",
+  "Kestede qollanılıp atırǵan pánlerdi muǵallimnen alıp taslap bolmaydı."
+ ],
+ "Jadvalda ishlatilayotgan fanlarni o‘qituvchidan olib tashlab bo‘lmaydi.": [
+  "Нельзя открепить от учителя предметы, используемые в расписании.",
+  "Subjects used in the timetable cannot be removed from the teacher.",
+  "Kestede qollanılıp atırǵan pánlerdi muǵallimnen alıp taslap bolmaydı."
+ ],
+ "Jadvalni chop etish yoki PDF sifatida saqlash": [
+  "Распечатать расписание или сохранить в PDF",
+  "Print the timetable or save it as a PDF",
+  "Kesteni basıp shıǵarıw yamasa PDF retinde saqlaw"
+ ],
+ "Jami XP": [
+  "Всего XP",
+  "Total XP",
+  "Jámi XP"
+ ],
+ "Jamoa a’zolari": [
+  "Участники команды",
+  "Team members",
+  "Komanda aǵzaları"
+ ],
+ "Jamoa a’zolari hali kiritilmagan": [
+  "Участники команды пока не добавлены",
+  "No team members added yet",
+  "Komanda aǵzaları ele kirgizilmegen"
+ ],
+ "Jamoa a’zosi ma’lumotlarini tekshiring.": [
+  "Проверьте данные участника команды.",
+  "Check the team member's details.",
+  "Komanda aǵzası maǵlıwmatların tekseriń."
+ ],
+ "Jamoa a’zosi qo‘shildi": [
+  "Участник команды добавлен",
+  "Team member added",
+  "Komanda aǵzası qosıldı"
+ ],
+ "Jamoa a’zosi qo‘shildi.": [
+  "Участник команды добавлен.",
+  "Team member added.",
+  "Komanda aǵzası qosıldı."
+ ],
+ "Jamoa a’zosi topilmadi.": [
+  "Участник команды не найден.",
+  "Team member not found.",
+  "Komanda aǵzası tabılmadı."
+ ],
+ "Jamoa a’zosi yangilandi": [
+  "Участник команды обновлён",
+  "Team member updated",
+  "Komanda aǵzası jańalandı"
+ ],
+ "Jamoa a’zosi yangilandi.": [
+  "Участник команды обновлён.",
+  "Team member updated.",
+  "Komanda aǵzası jańalandı."
+ ],
+ "Jamoa a’zosi o‘chirildi": [
+  "Участник команды удалён",
+  "Team member removed",
+  "Komanda aǵzası óshirildi"
+ ],
+ "Jamoa a’zosi o‘chirildi.": [
+  "Участник команды удалён.",
+  "Team member removed.",
+  "Komanda aǵzası óshirildi."
+ ],
+ "Jamoa a’zosini qo‘shish": [
+  "Добавить участника команды",
+  "Add team member",
+  "Komanda aǵzasın qosıw"
+ ],
+ "Jamoa a’zosini tahrirlash": [
+  "Редактировать участника команды",
+  "Edit team member",
+  "Komanda aǵzasın ózgertiw"
+ ],
+ "Jamoa tarkibi tez orada joylanadi.": [
+  "Состав команды скоро появится.",
+  "The team will be listed soon.",
+  "Komanda quramı tez arada jaylastırıladı."
+ ],
+ "Jamoa yuklanmadi": [
+  "Команда не загрузилась",
+  "The team did not load",
+  "Komanda júklenbedi"
+ ],
+ "Jamoa, bio va maqsadlar": [
+  "Команда, биография и цели",
+  "Team, bio and goals",
+  "Komanda, bio hám maqsetler"
+ ],
+ "Jamoada ishlash": [
+  "Работа в команде",
+  "Teamwork",
+  "Komandada islew"
+ ],
+ "Jamoat ishlarida muntazam qatnashadi.": [
+  "Регулярно участвует в общественных делах.",
+  "Takes part in community work regularly.",
+  "Jámiyetlik islerde turaqlı qatnasadı."
+ ],
+ "Jarayonda": [
+  "В процессе",
+  "In progress",
+  "Processte"
+ ],
+ "JLPT (yapon tili)": [
+  "JLPT (японский язык)",
+  "JLPT (Japanese)",
+  "JLPT (yapon tili)"
+ ],
+ "Jonli Preview (Haqiqiy ko‘rinish)": [
+  "Живой предпросмотр (реальный вид)",
+  "Live preview (real view)",
+  "Tiri preview (haqıyqıy kórinis)"
+ ],
+ "Joriy yil uchun faol sinflar yo‘q.": [
+  "На текущий год активных классов нет.",
+  "No active classes this year.",
+  "Ámeldegi jıl ushın aktiv klaslar joq."
+ ],
+ "Joriy o‘quv yili XP": [
+  "XP текущего учебного года",
+  "XP this academic year",
+  "Ámeldegi oqıw jılı XP"
+ ],
+ "JPG, PNG yoki WebP · 10 MB gacha.": [
+  "JPG, PNG или WebP · до 10 МБ.",
+  "JPG, PNG or WebP · up to 10 MB.",
+  "JPG, PNG yamasa WebP · 10 MB-qa shekem."
+ ],
+ "JPG, PNG yoki WebP · 10 MB gacha. Rasm avtomatik siqiladi.": [
+  "JPG, PNG или WebP · до 10 МБ. Изображение сжимается автоматически.",
+  "JPG, PNG or WebP · up to 10 MB. The image is compressed automatically.",
+  "JPG, PNG yamasa WebP · 10 MB-qa shekem. Súwret avtomat qısıladı."
+ ],
+ "JPG, PNG yoki WebP · maksimal 10 MB. Rasm avtomatik siqiladi.": [
+  "JPG, PNG или WebP · максимум 10 МБ. Изображение сжимается автоматически.",
+  "JPG, PNG or WebP · 10 MB maximum. The image is compressed automatically.",
+  "JPG, PNG yamasa WebP · maksimal 10 MB. Súwret avtomat qısıladı."
+ ],
+ "JPG, PNG yoki WebP rasm tanlang": [
+  "Выберите изображение JPG, PNG или WebP",
+  "Choose a JPG, PNG or WebP image",
+  "JPG, PNG yamasa WebP súwret tańlań"
+ ],
+ "JPG, PNG yoki WebP. Rasm avtomatik siqiladi.": [
+  "JPG, PNG или WebP. Изображение сжимается автоматически.",
+  "JPG, PNG or WebP. The image is compressed automatically.",
+  "JPG, PNG yamasa WebP. Súwret avtomat qısıladı."
+ ],
+ "Juda ko‘p noto‘g‘ri urinish. 15 daqiqadan keyin qayta urinib ko‘ring.": [
+  "Слишком много неверных попыток. Попробуйте снова через 15 минут.",
+  "Too many wrong attempts. Try again in 15 minutes.",
+  "Júdá kóp qáte urınıw. 15 minuttan keyin qayta urınıp kóriń."
+ ],
+ "Juma": [
+  "Пятница",
+  "Friday",
+  "Juma"
+ ],
+ "JShShIR 14 ta raqamdan iborat bo‘lsin yoki bo‘sh qoldiring.": [
+  "ПИНФЛ должен состоять из 14 цифр, либо оставьте поле пустым.",
+  "The PINFL must be 14 digits, or leave it empty.",
+  "JShShIR 14 sannan ibarat bolsın yamasa bos qaldırıń."
+ ],
+ "Kadrlar bo‘yicha inspektor": [
+  "Инспектор по кадрам",
+  "HR officer",
+  "Kadrlar boyınsha inspektor"
+ ],
+ "Kalitni authenticator ilovasiga qo‘shing": [
+  "Добавьте ключ в приложение-аутентификатор",
+  "Add the key to your authenticator app",
+  "Giltti authenticator qosımshasına qosıń"
+ ],
+ "Kalitni nusxalash": [
+  "Скопировать ключ",
+  "Copy key",
+  "Giltti kóshiriw"
+ ],
+ "Kamida 12 belgi, katta-kichik harf, raqam va maxsus belgi; ko‘pi bilan 72 UTF-8 bayt.": [
+  "Не менее 12 символов, заглавные и строчные буквы, цифра и спецсимвол; не более 72 байт UTF-8.",
+  "At least 12 characters with upper- and lower-case letters, a digit and a symbol; at most 72 UTF-8 bytes.",
+  "Keminde 12 belgi, úlken-kishi hárip, san hám arnawlı belgi; kóbi menen 72 UTF-8 bayt."
+ ],
+ "Kamida 5 belgi. Murojaat egasiga ko‘rinadi.": [
+  "Не менее 5 символов. Видно автору обращения.",
+  "At least 5 characters. Visible to the person who sent the request.",
+  "Keminde 5 belgi. Múráját iyesine kórinedi."
+ ],
+ "Kartada ko‘rinadigan 2–3 jumla": [
+  "2–3 предложения, видимые на карточке",
+  "2–3 sentences shown on the card",
+  "Kartada kórinetuǵın 2–3 gáp"
+ ],
+ "Kategoriya": [
+  "Категория",
+  "Category",
+  "Kategoriya"
+ ],
+ "Katta tanaffus · 45 daqiqa": [
+  "Большая перемена · 45 минут",
+  "Long break · 45 minutes",
+  "Úlken tánepis · 45 minut"
+ ],
+ "Katta tanaffus (45 min)": [
+  "Большая перемена (45 мин)",
+  "Long break (45 min)",
+  "Úlken tánepis (45 min)"
+ ],
+ "Katta tanaffus (Tushlik)": [
+  "Большая перемена (обед)",
+  "Long break (lunch)",
+  "Úlken tánepis (Túski awqat)"
+ ],
+ "Katta tanaffus va tushlik vaqti": [
+  "Большая перемена и обед",
+  "Long break and lunch",
+  "Úlken tánepis hám túski awqat waqtı"
+ ],
+ "Kelajak davomatini belgilab bo‘lmaydi.": [
+  "Нельзя отмечать посещаемость будущих дней.",
+  "Future attendance cannot be marked.",
+  "Keleshek qatnasıwın belgilep bolmaydı."
+ ],
+ "Kelajak davri uchun g‘olib e’lon qilib bo‘lmaydi.": [
+  "Нельзя объявить победителя будущего периода.",
+  "A winner cannot be announced for a future period.",
+  "Keleshek dáwiri ushın jeńimpaz járiyalap bolmaydı."
+ ],
+ "Kelajak maqsadim": [
+  "Моя цель на будущее",
+  "My future goal",
+  "Keleshektegi maqsetim"
+ ],
+ "Kelajak maqsadlari": [
+  "Цели на будущее",
+  "Future goals",
+  "Keleshek maqsetleri"
+ ],
+ "Kelajak oyiga tanlov berib bo‘lmaydi.": [
+  "Нельзя делать выбор на будущий месяц.",
+  "A choice cannot be made for a future month.",
+  "Keleshek ayına tańlaw berip bolmaydı."
+ ],
+ "Kelajak sana uchun davomat belgilanmaydi.": [
+  "Посещаемость на будущую дату не отмечается.",
+  "Attendance is not marked for a future date.",
+  "Keleshek sáne ushın qatnasıw belgilenbeydi."
+ ],
+ "Kelajak sanasiga XP berib bo‘lmaydi.": [
+  "Нельзя начислить XP на будущую дату.",
+  "XP cannot be given for a future date.",
+  "Keleshek sánesine XP berip bolmaydı."
+ ],
+ "Kelajakdagi maqsadi": [
+  "Цель на будущее",
+  "Future goal",
+  "Keleshektegi maqseti"
+ ],
+ "Kelajakdagi maqsadingiz…": [
+  "Ваша цель на будущее…",
+  "Your future goal…",
+  "Keleshektegi maqsetińiz…"
+ ],
+ "Kelajakdagi maqsadlar": [
+  "Цели на будущее",
+  "Future goals",
+  "Keleshektegi maqsetler"
+ ],
+ "Kelajakdagi rejalari va maqsadlari…": [
+  "Планы и цели на будущее…",
+  "Plans and goals for the future…",
+  "Keleshektegi rejeleri hám maqsetleri…"
+ ],
+ "Kelajakdagi o‘rinbosarlik bilan to‘qnashuv. Avval o‘rinbosarni yangilang.": [
+  "Пересечение с будущей заменой. Сначала обновите замену.",
+  "This clashes with a future substitution. Update the substitute first.",
+  "Keleshektegi orınbasarlıq penen soqlıǵısıw. Aldın orınbasardı jańalań."
+ ],
+ "Keyingi": [
+  "Далее",
+  "Next",
+  "Keyingi"
+ ],
+ "Keyingi bosqichdagi public leaderboard uchun tayyor sozlama": [
+  "Готовая настройка для публичной таблицы лидеров на следующем этапе",
+  "Ready setting for the public leaderboard at the next stage",
+  "Keyingi basqıshtaǵı public leaderboard ushın tayar sazlama"
+ ],
+ "Keyingi yil sinflari mavjud. Avval qo‘lda tekshirish kerak.": [
+  "Классы следующего года уже есть. Сначала нужна ручная проверка.",
+  "Next year's classes already exist. A manual check is needed first.",
+  "Keyingi jıl klasları bar. Aldın qolda tekseriw kerek."
+ ],
+ "Kechikdi": [
+  "Опоздал",
+  "Late",
+  "Keshikti"
+ ],
+ "Kim": [
+  "Кто",
+  "Who",
+  "Kim"
+ ],
+ "Kim nominatsiya belgilashini tanlang. Sinf uchun tayinlangan shaxs faqat o‘sha sinfning 3 nafarini, butun maktab uchun tayinlangan shaxs esa barcha sinflarni va maktab TOP-5 ni belgilaydi.": [
+  "Выберите, кто отмечает номинации. Назначенный на класс отмечает только 3 учеников этого класса, а назначенный на всю школу — все классы и школьный ТОП-5.",
+  "Choose who marks nominations. Someone appointed for a class marks only 3 students of that class; someone appointed for the whole school marks every class and the school TOP-5.",
+  "Nominaciyanı kim belgilewin tańlań. Klass ushın tayınlanǵan shaxs tek sol klastıń 3 oqıwshısın, pútkil mektep ushın tayınlanǵan shaxs bolsa barlıq klaslardı hám mektep TOP-5 ti belgileydi."
+ ],
+ "Kim, qachon va nimani o‘zgartirgani.": [
+  "Кто, когда и что изменил.",
+  "Who changed what, and when.",
+  "Kim, qashan hám neni ózgertkeni."
+ ],
+ "Kimlar ko‘radi": [
+  "Кто видит",
+  "Who can see it",
+  "Kimler kóredi"
+ ],
+ "Kimning sertifikatlari": [
+  "Чьи сертификаты",
+  "Whose certificates",
+  "Kimniń sertifikatları"
+ ],
+ "Kimyo": [
+  "Химия",
+  "Chemistry",
+  "Ximiya"
+ ],
+ "Kiritgan:": [
+  "Внёс:",
+  "Entered by:",
+  "Kirgizgen:"
+ ],
+ "Kirish ma’lumotlari": [
+  "Данные для входа",
+  "Sign-in details",
+  "Kiriw maǵlıwmatları"
+ ],
+ "Kirish urinishi rad etildi": [
+  "Попытка входа отклонена",
+  "Sign-in attempt refused",
+  "Kiriw urınıwı biykarlandı"
+ ],
+ "Kirishda paroldan tashqari authenticator ilovasidagi 6 xonali kod so‘raladi.": [
+  "При входе помимо пароля запрашивается 6-значный код из приложения-аутентификатора.",
+  "At sign-in, the 6-digit code from the authenticator app is required as well as the password.",
+  "Kiriwde paroldan tısqarı authenticator qosımshasındaǵı 6 xanalı kod soraladı."
+ ],
+ "Kitob": [
+  "Книги",
+  "Books",
+  "Kitap"
+ ],
+ "Kod": [
+  "Код",
+  "Code",
+  "Kod"
+ ],
+ "Kompetensiyalar": [
+  "Компетенции",
+  "Competencies",
+  "Kompetenciyalar"
+ ],
+ "Kompyuterdan rasm tanlash": [
+  "Выбрать изображение с компьютера",
+  "Choose an image from your computer",
+  "Kompyuterden súwret tańlaw"
+ ],
+ "Kotib / ish yurituvchi": [
+  "Секретарь / делопроизводитель",
+  "Secretary / clerk",
+  "Xatker / is júrgiziwshi"
+ ],
+ "Kun tartibi va sog‘lom odatlarga amal qiladi.": [
+  "Соблюдает режим дня и здоровые привычки.",
+  "Keeps a daily routine and healthy habits.",
+  "Kún tártibi hám salamat ádetlerge ámel etedi."
+ ],
+ "Kunlar bo‘yicha": [
+  "По дням",
+  "By day",
+  "Kúnler boyınsha"
+ ],
+ "Kunlar bo‘yicha to‘garaklar": [
+  "Кружки по дням",
+  "Clubs by day",
+  "Kúnler boyınsha úyirmeler"
+ ],
+ "Kunlar kesimidagi kartochkalar": [
+  "Карточки по дням",
+  "Cards by day",
+  "Kúnler kesimindegi kartochkalar"
+ ],
+ "Kunlar yig‘indisi {monthLength} dan oshmasligi kerak.": [
+  "Сумма дней не должна превышать {monthLength}.",
+  "The total days must not exceed {monthLength}.",
+  "Kúnler jıyındısı {monthLength} den aspawı kerek."
+ ],
+ "Kunlik darslar": [
+  "Уроки дня",
+  "Daily lessons",
+  "Kúndelikli sabaqlar"
+ ],
+ "Kunlik ishlar": [
+  "Ежедневные дела",
+  "Daily operations",
+  "Kúndelikli isler"
+ ],
+ "Kurs nomi va soati": [
+  "Название курса и число часов",
+  "Course name and hours",
+  "Kurs atı hám saatı"
+ ],
+ "Kurs yoki imtihon darajasi": [
+  "Уровень курса или экзамена",
+  "Course or exam level",
+  "Kurs yamasa imtixan dárejesi"
+ ],
+ "Kutilayotganlar yuqorida turadi.": [
+  "Ожидающие показываются сверху.",
+  "Pending items are shown at the top.",
+  "Kútilip atırǵanlar joqarıda turadı."
+ ],
+ "Kutilmagan xatolik yuz berdi. Qayta urinib ko‘ring.": [
+  "Произошла непредвиденная ошибка. Попробуйте снова.",
+  "An unexpected error occurred. Please try again.",
+  "Kútilmegen qátelik júz berdi. Qayta urınıp kóriń."
+ ],
+ "Kutilmoqda": [
+  "Ожидается",
+  "Pending",
+  "Kútilmekte"
+ ],
+ "Kutubxonachi": [
+  "Библиотекарь",
+  "Librarian",
+  "Kitapxanashı"
+ ],
+ "Kuzatgan": [
+  "Наблюдал",
+  "Observed by",
+  "Baqlaǵan"
+ ],
+ "Kuzatilgan": [
+  "Наблюдено",
+  "Observed",
+  "Baqlanǵan"
+ ],
+ "Kuzatilgan ko‘nikmalar": [
+  "Наблюдаемые навыки",
+  "Observed skills",
+  "Baqlanǵan kónlikpeler"
+ ],
+ "Kuzatilmagan": [
+  "Не наблюдалось",
+  "Not observed",
+  "Baqlanbaǵan"
+ ],
+ "Kuzatuv": [
+  "Наблюдение",
+  "Observation",
+  "Baqlaw"
+ ],
+ "Kuzatuv qamrovi": [
+  "Охват наблюдений",
+  "Observation coverage",
+  "Baqlaw qamtıwı"
+ ],
+ "Kuzatuv qo‘shish": [
+  "Добавить наблюдение",
+  "Add observation",
+  "Baqlaw qosıw"
+ ],
+ "Kuzatuv sanasi": [
+  "Дата наблюдения",
+  "Observation date",
+  "Baqlaw sánesi"
+ ],
+ "Kuzatuv sanasi so‘nggi bir yil ichida va bugundan kech bo‘lmasligi kerak.": [
+  "Дата наблюдения должна быть в пределах последнего года и не позже сегодняшнего дня.",
+  "The observation date must be within the last year and not later than today.",
+  "Baqlaw sánesi sońǵı bir jıl ishinde hám búginnen keyin bolmawı kerek."
+ ],
+ "Kuzatuv saqlandi.": [
+  "Наблюдение сохранено.",
+  "Observation saved.",
+  "Baqlaw saqlandı."
+ ],
+ "Kuzatuv saqlanmadi.": [
+  "Наблюдение не сохранено.",
+  "The observation was not saved.",
+  "Baqlaw saqlanbadı."
+ ]
+}

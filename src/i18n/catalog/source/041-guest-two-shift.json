@@ -1,0 +1,442 @@
+{
+  "{0}-sinfda {1}-soatga qo‘yilgan dars tanlangan smena tartibiga mos emas.": [
+    "Урок на {1}-й час в {0}-м классе не соответствует выбранному режиму смен.",
+    "The lesson at period {1} in grade {0} does not match the selected shift schedule.",
+    "{0}-klasta {1}-saatqa qoyılǵan sabaq tańlanǵan smena tártibine sáykes emes."
+  ],
+  "{0}-sinflar 1-smenada o‘qiydi — darsni 1-smena ({1}-soatgacha) vaqtiga qo‘ying.": [
+    "{0}-е классы учатся в 1-ю смену — выберите время 1-й смены (до {1}-го урока).",
+    "Grade {0} studies in Shift 1 — place the lesson before period {1}.",
+    "{0}-klasslar 1-smenada oqıydı — sabaqtı 1-smena ({1}-saatqa shekem) waqtına qoyıń."
+  ],
+  "{0}-sinflar 2-smenada o‘qiydi — darsni {1}-soatdan keyingi vaqtga qo‘ying.": [
+    "{0}-е классы учатся во 2-ю смену — выберите время начиная с {1}-го урока.",
+    "Grade {0} studies in Shift 2 — place the lesson from period {1} onwards.",
+    "{0}-klasslar 2-smenada oqıydı — sabaqtı {1}-saattan keyingi waqıtqa qoyıń."
+  ],
+  "{count} nafar": [
+    "{count} чел.",
+    "{count} people",
+    "{count} adam"
+  ],
+  "{count} nafar ustoz": [
+    "{count} преподавателей",
+    "{count} teachers",
+    "{count} ustaz"
+  ],
+  "{grades}-sinflar · {count} soatgacha": [
+    "{grades} классы · до {count} уроков",
+    "Grades {grades} · up to {count} lessons",
+    "{grades}-klasslar · {count} saatqa shekem"
+  ],
+  "{start}–{end}": [
+    "{start}–{end}",
+    "{start}–{end}",
+    "{start}–{end}"
+  ],
+  "{total} nafardan {start}–{end} ko‘rsatilmoqda": [
+    "Показано {start}–{end} из {total}",
+    "Showing {start}–{end} of {total}",
+    "{total} adamnan {start}–{end} kórsetilmekte"
+  ],
+  "{value} XP": [
+    "{value} XP",
+    "{value} XP",
+    "{value} XP"
+  ],
+  "{shift}-smena": [
+    "{shift}-я смена",
+    "Shift {shift}",
+    "{shift}-smena"
+  ],
+  "{shift}-smena · {start}–{end}": [
+    "{shift}-я смена · {start}–{end}",
+    "Shift {shift} · {start}–{end}",
+    "{shift}-smena · {start}–{end}"
+  ],
+  "1-smena 2-smena boshlanishidan oldin va barcha darslar bir kun ichida tugashi kerak.": [
+    "1-я смена должна заканчиваться до начала 2-й смены, а все уроки — в пределах одного дня.",
+    "Shift 1 must finish before Shift 2 begins and all lessons must finish within the same day.",
+    "1-smena 2-smena baslanıwınan aldın hám barlıq sabaqlar bir kún ishinde tawsılıwı kerek."
+  ],
+  "2-smena": [
+    "2-я смена",
+    "Shift 2",
+    "2-smena"
+  ],
+  "2-smena · {period}-soat": [
+    "2-я смена · {period}-й урок",
+    "Shift 2 · Lesson {period}",
+    "2-smena · {period}-saat"
+  ],
+  "2-smena · {value}-soat": [
+    "2-я смена · {value}-й урок",
+    "Shift 2 · Lesson {value}",
+    "2-smena · {value}-saat"
+  ],
+  "2-smena boshlanish soati": [
+    "Первый урок 2-й смены",
+    "Shift 2 start period",
+    "2-smena baslanıw saatı"
+  ],
+  "2-smena boshlanish soati jami darslar sonidan oshmasligi kerak.": [
+    "Номер начального урока 2-й смены не может превышать общее число уроков.",
+    "Shift 2 start period cannot exceed total daily periods.",
+    "2-smena baslanıw saatı jámi sabaqlar sanınan aspawı kerek."
+  ],
+  "2-smena boshlanish vaqti": [
+    "Время начала 2-й смены",
+    "Shift 2 start time",
+    "2-smena baslanıw waqtı"
+  ],
+  "2-smena uchun boshlanish soati va vaqtini birga kiriting.": [
+    "Укажите и начальный урок, и время начала 2-й смены.",
+    "Provide both the start period and start time for Shift 2.",
+    "2-smena ushın baslanıw saatı hám waqtın birge kiritiń."
+  ],
+  "2-smenada o‘qiydigan sinflar": [
+    "Классы 2-й смены",
+    "Grades in Shift 2",
+    "2-smenada oqıytuǵın klasslar"
+  ],
+  "Axborot xavfsizligi": [
+    "Информационная безопасность",
+    "Information security",
+    "Málimleme qáwipsizligi"
+  ],
+  "Ball (XP)": [
+    "Баллы (XP)",
+    "Points (XP)",
+    "Ball (XP)"
+  ],
+  "Ball to‘plagan o‘quvchilar": [
+    "Ученики с баллами",
+    "Students with points",
+    "Ball jıynaǵan oqıwshılar"
+  ],
+  "Bu davr uchun natijalar mavjud emas.": [
+    "За этот период нет результатов.",
+    "No results for this period.",
+    "Bul dáwir ushın nátiyjeler joq."
+  ],
+  "Bu sinf uchun dars jadvali hali kiritilmagan.": [
+    "Расписание для этого класса ещё не добавлено.",
+    "No timetable has been added for this class yet.",
+    "Bul klas ushın sabaq kestesi ele kiritilmegen."
+  ],
+  "Dars davomiyligi {duration} daqiqa · Katta tanaffus {after}-soatdan keyin ({breakMinutes} daqiqa)": [
+    "Длительность урока {duration} мин · Большая перемена после {after}-го урока ({breakMinutes} мин)",
+    "Lesson duration {duration} min · Big break after period {after} ({breakMinutes} min)",
+    "Sabaq dawamlılıǵı {duration} minut · Úlken tánepis {after}-saattan keyin ({breakMinutes} minut)"
+  ],
+  "Dars va qo‘ng‘iroqlar tartibi": [
+    "Режим уроков и звонков",
+    "Bell and shift schedule",
+    "Sabaq hám qońırawlar tártibi"
+  ],
+  "Dushanba – Juma": [
+    "Понедельник – Пятница",
+    "Monday – Friday",
+    "Dúyshembi – Juma"
+  ],
+  "Dushanba – Shanba": [
+    "Понедельник – Суббота",
+    "Monday – Saturday",
+    "Dúyshembi – Shembi"
+  ],
+  "Eng yuqori natija": [
+    "Лучший результат",
+    "Top score",
+    "Eń joqarı nátiyje"
+  ],
+  "Fan oyligi": [
+    "Месячник предмета",
+    "Subject month",
+    "Pán aylıǵı"
+  ],
+  "Faol sinflar": [
+    "Активные классы",
+    "Active classes",
+    "Belsendi klasslar"
+  ],
+  "Faol o‘quvchilar": [
+    "Активные ученики",
+    "Active students",
+    "Belsendi oqıwshılar"
+  ],
+  "Hisob davri": [
+    "Расчётный период",
+    "Reporting period",
+    "Esap dáwiri"
+  ],
+  "Ikkinchi smena tartibi": [
+    "Режим второй смены",
+    "Second shift schedule",
+    "Ekinshi smena tártibi"
+  ],
+  "Jami berilgan XP": [
+    "Всего начислено XP",
+    "Total awarded XP",
+    "Jámi berilgen XP"
+  ],
+  "Kunlik": [
+    "По дням",
+    "Daily",
+    "Kúnlik"
+  ],
+  "Kuch ko‘rsatkichi": [
+    "Показатель силы",
+    "Performance index",
+    "Kúsh kórsetkishi"
+  ],
+  "Maktab bosh sahifasiga qaytish": [
+    "Вернуться на главную страницу школы",
+    "Back to school home page",
+    "Mektep bas betine qaytıw"
+  ],
+  "Maktab ko‘rsatkichlari": [
+    "Показатели школы",
+    "School overview",
+    "Mektep kórsetkishleri"
+  ],
+  "Maktablar ro‘yxati": [
+    "Список школ",
+    "Schools list",
+    "Mektepler dizimi"
+  ],
+  "Maktabni tanlang:": [
+    "Выберите школу:",
+    "Select school:",
+    "Mektepti tańlań:"
+  ],
+  "Maxfiylik va axborot xavfsizligi kafolati": [
+    "Гарантия конфиденциальности и информационной безопасности",
+    "Privacy and information security notice",
+    "Qupıyalıq hám málimleme qáwipsizligi kepilligi"
+  ],
+  "Oy tanlang:": [
+    "Выберите месяц:",
+    "Select month:",
+    "Ay tańlań:"
+  ],
+  "Oy g‘olibi:": [
+    "Победитель месяца:",
+    "Month winner:",
+    "Ay jeńimpazı:"
+  ],
+  "Oylik peshqadam": [
+    "Лидер месяца",
+    "Monthly leader",
+    "Aylıq jetekshi"
+  ],
+  "Oylik reyting": [
+    "Месячный рейтинг",
+    "Monthly ranking",
+    "Aylıq reyting"
+  ],
+  "Peshqadam o‘quvchilar": [
+    "Лидеры среди учеников",
+    "Top students",
+    "Jetekshi oqıwshılar"
+  ],
+  "Qidiruv bo‘yicha natija topilmadi.": [
+    "По вашему запросу ничего не найдено.",
+    "No results found for your search.",
+    "Izlew boyınsha nátiyje tabılmadı."
+  ],
+  "Sinf nomini qidirish...": [
+    "Поиск класса...",
+    "Search class...",
+    "Klas atamasın izlew..."
+  ],
+  "Sinflar baholash tizimi:": [
+    "Система оценки классов:",
+    "Class ranking methodology:",
+    "Klasslardı bahalaw sisteması:"
+  ],
+  "Sinflar bitta o‘quvchiga to‘g‘ri keladigan o‘rtacha XP bo‘yicha tartiblanadi. Bu sinflar soni va o‘quvchilar sonidan qat’i nazar eng adolatli musobaqani ta’minlaydi.": [
+    "Классы ранжируются по среднему XP на одного ученика, что обеспечивает честное сравнение независимо от размера класса.",
+    "Classes are ranked by average XP per student, ensuring fair competition regardless of class size.",
+    "Klasslar bir oqıwshıǵa tuwra keletuǵın ortasha XP boyınsha tártiplenedi. Bul oqıwshılar sanına qaramastan ádil jarıstı támiyinleydi."
+  ],
+  "Sinflar bo‘yicha natija topilmadi.": [
+    "Результаты по классам не найдены.",
+    "No class results found.",
+    "Klasslar boyınsha nátiyje tabılmadı."
+  ],
+  "Sinflar ligasi": [
+    "Лига классов",
+    "Class league",
+    "Klasslar ligası"
+  ],
+  "Sinflar:": [
+    "Классы:",
+    "Grades:",
+    "Klasslar:"
+  ],
+  "Student Growth League — Maktab reytingi": [
+    "Student Growth League — Рейтинг школы",
+    "Student Growth League — School Rankings",
+    "Student Growth League — Mektep reytingi"
+  ],
+  "Tanlangan sinflar abetdan keyingi smenada, qolgan sinflar 1-smenada o‘qiydi.": [
+    "Выбранные классы учатся во второй смене после обеда, остальные — в 1-й смене.",
+    "Selected grades study in the afternoon shift; remaining grades attend Shift 1.",
+    "Tańlanǵan klasslar tústen keyingi smenada, qalǵan klasslar 1-smenada oqıydı."
+  ],
+  "Tasdiqlangan umumiy ballar": [
+    "Подтверждённые общие баллы",
+    "Verified total points",
+    "Tastıyıqlanǵan ulıwma ballar"
+  ],
+  "Tezkor xizmatlar": [
+    "Быстрые переходы",
+    "Quick links",
+    "Tez ótiwler"
+  ],
+  "Top 5": [
+    "Топ-5",
+    "Top 5",
+    "Top 5"
+  ],
+  "To‘liq hafta": [
+    "Вся неделя",
+    "Full week",
+    "Tolıq hápte"
+  ],
+  "To‘liq maktab reytingi va sinflar jadvalini ko‘rish": [
+    "Открыть полный рейтинг школы и таблицу классов",
+    "View full school rankings and class standings",
+    "Tolıq mektep reytingi hám klasslar kestesin kóriw"
+  ],
+  "Ushbu sahifa rasmiy ochiq portal hisoblanadi. O‘quvchilarning shaxsiy xavfsizligini ta’minlash maqsadida familiyasi faqat bosh harfi bilan beriladi, shaxsiy login kodi, telefon raqami, paroli va davomat hisoboti ochiq tarmoqqa chiqarilmaydi. To‘liq shaxsiy profil faqat o‘quvchi va ota-onalarning shaxsiy kabinetida ko‘rinadi.": [
+    "Эта страница является официальным открытым порталом. Для защиты персональных данных фамилии учеников сокращены до инициала, а логины, телефоны, пароли и табели посещаемости не публикуются.",
+    "This page is an official public portal. To protect privacy, student surnames are abbreviated to an initial, and logins, phone numbers, passwords, and attendance logs are never published.",
+    "Bul bet rásmiy ashıq portal esaplanadı. Oqıwshılardıń jeke qáwipsizligin támiyinlew ushın familiyası tek bas háribi menen beriledi, jeke login, telefon nomer, parol hám qatnas esabatı ashıq járiyalanbaydı."
+  ],
+  "Yetakchi sinf": [
+    "Ведущий класс",
+    "Leading class",
+    "Jetekshi klass"
+  ],
+  "Yutuqlar": [
+    "Достижения",
+    "Achievements",
+    "Jetiskenlikler"
+  ],
+  "O‘qitiladigan fanlar": [
+    "Преподаваемые предметы",
+    "Subjects taught",
+    "Oqıtılatuǵın pánler"
+  ],
+  "O‘quv smenasi": [
+    "Учебная смена",
+    "Study shift",
+    "Oqıw smenası"
+  ],
+  "O‘quv yili (Umumiy)": [
+    "Учебный год (Общий)",
+    "Academic year (Overall)",
+    "Oqıw jılı (Ulıwma)"
+  ],
+  "O‘quv yili rekordi": [
+    "Рекорд учебного года",
+    "Academic year record",
+    "Oqıw jılı rekordı"
+  ],
+  "O‘quvchi ismi yoki sinf (masalan: 11-B)...": [
+    "Имя ученика или класс (например: 11-B)...",
+    "Student name or class (e.g., 11-B)...",
+    "Oqıwshı atı yamasa klas (mısalı: 11-B)..."
+  ],
+  "O‘quvchi ismi yoki sinf nomini to‘g‘ri kiritganingizni tekshiring.": [
+    "Проверьте правильность имени ученика или названия класса.",
+    "Check the student name or class name you entered.",
+    "Oqıwshı atı yamasa klas atamasın tuwrı kiritkenińizdi tekseriń."
+  ],
+  "O‘quvchilar faolligi va yutuqlari kiritilgach reyting jadvali shu yerda shakllanadi.": [
+    "Рейтинг появится здесь после начисления баллов ученикам.",
+    "Rankings will appear here once student activity points are recorded.",
+    "Oqıwshılar belsendiligi hám jetiskenlikleri kiritilgennen keyin reyting kestesi usı jerde qáliplesedi."
+  ],
+  "O‘quvchilar reytingi": [
+    "Рейтинг учеников",
+    "Student rankings",
+    "Oqıwshılar reytingi"
+  ],
+  "O‘quvchilar va sinflarning darsdagi faolligi, fan olimpiadalari va sertifikatlari bo‘yicha rasmiy reytingi.": [
+    "Официальный рейтинг учеников и классов по учебной активности, олимпиадам и сертификатам.",
+    "Official student and class rankings based on class activity, olympiads, and certificates.",
+    "Oqıwshılar hám klasslardıń sabaqtaǵı belsendiligi, pán olimpiadaları hám sertifikatları boyınsha rásmiy reytingi."
+  ],
+  "O‘rin": [
+    "Место",
+    "Rank",
+    "Orın"
+  ],
+  "O‘rtacha ball bo‘yicha 1-o‘rin": [
+    "1-е место по среднему баллу",
+    "1st place by average score",
+    "Ortasha ball boyınsha 1-orın"
+  ],
+  "O‘rtacha XP": [
+    "Средний XP",
+    "Average XP",
+    "Ortasha XP"
+  ],
+  "Faqat o‘zingiz biriktirilgan maktab ma’lumotlarini ko‘rishingiz mumkin.": [
+    "Вы можете просматривать данные только своей школы.",
+    "You can only view data for your assigned school.",
+    "Tek ózińiz biriktirilgen mektep maǵlıwmatların kóriwińiz múmkin."
+  ],
+  "Yangi administratorni faqat super admin tayinlay oladi.": [
+    "Назначать нового администратора может только суперадминистратор.",
+    "Only a super administrator can assign an admin role.",
+    "Jańa administratordı tek super admin tayınlay aladı."
+  ],
+  "Yangi administratorni faqat super admin yarata oladi.": [
+    "Создавать нового администратора может только суперадминистратор.",
+    "Only a super administrator can create an admin account.",
+    "Jańa administratordı tek super admin jarata aladı."
+  ],
+  "O‘quvchi, o‘qituvchi va maktab ma’muriyati akkauntlarini boshqaring.": [
+    "Управляйте учётными записями учеников, учителей и администрации школы.",
+    "Manage student, teacher, and school administration accounts.",
+    "Oqıwshı, oqıtıwshı hám mektep administraciyası akkauntların basqarıń."
+  ],
+  "Dars davomiyligi {duration} daqiqa · Tanaffus 5 daqiqa (katta tanaffus yo‘q)": [
+    "Длительность урока {duration} мин · Перемена 5 мин (без большой перемены)",
+    "Lesson duration {duration} min · Break 5 min (no big break)",
+    "Sabaq dawamlılıǵı {duration} minut · Tánepis 5 minut (úlken tánepis joq)"
+  ],
+  "Katta tanaffus bor": [
+    "Есть большая перемена",
+    "Big break enabled",
+    "Úlken tánepis bar"
+  ],
+  "Katta tanaffus yo‘q": [
+    "Без большой перемены",
+    "No big break",
+    "Úlken tánepis joq"
+  ],
+  "Katta tanaffus yo‘q — darslar orasida 5 daqiqalik oddiy tanaffus qo‘llanadi.": [
+    "Большая перемена отключена — между уроками применяется обычная перемена 5 минут.",
+    "No big break — ordinary 5-minute breaks apply between lessons.",
+    "Úlken tánepis joq — sabaqlar arasında 5 minutlıq ápiwayı tánepis qollanıladı."
+  ],
+  "Katta tanaffus o‘chirilgan — barcha darslar orasida 5 daqiqalik oddiy tanaffus bo‘ladi.": [
+    "Большая перемена отключена — между всеми уроками будет обычная перемена 5 минут.",
+    "Big break disabled — all breaks between lessons will be 5 minutes.",
+    "Úlken tánepis óshirilgen — barlıq sabaqlar arasında 5 minutlıq ápiwayı tánepis boladı."
+  ],
+  "Tanlangan darsdan keyin katta tanaffus qo‘yiladi.": [
+    "После выбранного урока будет поставлена большая перемена.",
+    "A big break is placed after the selected lesson.",
+    "Tańlanǵan sabaqtan keyin úlken tánepis qoyıladı."
+  ],
+  "O‘rtacha XP bo‘yicha": [
+    "По среднему XP",
+    "By average XP",
+    "Ortasha XP boyınsha"
+  ]
+}

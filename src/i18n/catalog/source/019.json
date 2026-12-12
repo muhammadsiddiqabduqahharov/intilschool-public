@@ -1,0 +1,10 @@
+{
+ "Hozir zaxira nusxa olish": ["Создать резервную копию", "Back up now", "Házir zapas nusqa alıw"],
+ "scripts/backup.mjs topilmadi. Server ilova papkasidan ishga tushirilganini tekshiring.": ["scripts/backup.mjs не найден. Проверьте, что сервер запущен из папки приложения.", "scripts/backup.mjs not found. Check that the server runs from the application folder.", "scripts/backup.mjs tabılmadı. Server qosımsha papkasınan iske túsirilgenin tekseriń."],
+ "Server har kuni avtomatik zaxira nusxa oladi. So‘nggisi: {when}.": ["Сервер ежедневно создаёт резервную копию. Последняя: {when}.", "The server makes a backup automatically every day. Latest: {when}.", "Server hár kúni avtomat túrde zapas nusqa aladı. Sońǵısı: {when}."],
+ "Serverda hali zaxira nusxa yo‘q. Kunlik taymerni yoqing yoki hozir nusxa oling.": ["На сервере ещё нет резервных копий. Включите ежедневный таймер или создайте копию сейчас.", "There is no backup on the server yet. Turn on the daily timer or back up now.", "Serverde ele zapas nusqa joq. Kúndelikli taymerdi qosıń yamasa házir nusqa alıń."],
+ "So‘nggi zaxira nusxa eskirgan ({when}). Serverdagi kunlik taymerni tekshiring.": ["Последняя резервная копия устарела ({when}). Проверьте ежедневный таймер на сервере.", "The latest backup is out of date ({when}). Check the daily timer on the server.", "Sońǵı zapas nusqa eskirgen ({when}). Serverdegi kúndelikli taymerdi tekseriń."],
+ "Zaxira nusxa olinmadi.": ["Резервная копия не создана.", "Backup failed.", "Zapas nusqa alınbadı."],
+ "Zaxira nusxa olinmadi. Server jurnalini tekshiring.": ["Резервная копия не создана. Проверьте журнал сервера.", "Backup failed. Check the server log.", "Zapas nusqa alınbadı. Server jurnalın tekseriń."],
+ "Zaxira nusxa serverga saqlandi.": ["Резервная копия сохранена на сервере.", "Backup saved on the server.", "Zapas nusqa serverge saqlandı."]
+}

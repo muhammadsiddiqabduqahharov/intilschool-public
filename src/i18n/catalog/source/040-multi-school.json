@@ -1,0 +1,237 @@
+{
+  "Yangi maktab muvaffaqiyatli qo‘shildi.": [
+    "Новая школа успешно добавлена.",
+    "New school added successfully.",
+    "Jańa mektep tabıslı qosıldı."
+  ],
+  "Maktab yaratilmadi.": [
+    "Не удалось создать школу.",
+    "Failed to create school.",
+    "Mektep jaratılmadı."
+  ],
+  "Super admin yaratildi.": [
+    "Суперадминистратор создан.",
+    "Super admin created.",
+    "Super admin jaratıldı."
+  ],
+  "Super admin yaratilmadi.": [
+    "Не удалось создать суперадминистратора.",
+    "Failed to create super admin.",
+    "Super admin jaratılmadı."
+  ],
+  "Ko‘p maktab boshqaruvi": [
+    "Управление несколькими школами",
+    "Multi-school management",
+    "Kóp mektep basqarıwı"
+  ],
+  "Har bir maktab alohida ma’lumotlar bazasi sxemasida ishlaydi. Bu yerdan yangi maktab qo‘shishingiz va maktablar o‘rtasida o‘tishingiz mumkin.": [
+    "Каждая школа работает в отдельной схеме базы данных. Здесь можно добавлять новые школы и переключаться между ними.",
+    "Each school runs in its own isolated database schema. Here you can add new schools and switch between them.",
+    "Hár bir mektep bólek maǵlıwmatlar bazası sxemasında isleydi. Bul jerden jańa mektep qosıwıńız hám mektepler arasında ótiwińiz múmkin."
+  ],
+  "Asosiy maktabga qaytish": [
+    "Вернуться к основной школе",
+    "Return to primary school",
+    "Tiykarǵı mektepke qaytıw"
+  ],
+  "Yangi maktab qo‘shish": [
+    "Добавить новую школу",
+    "Add new school",
+    "Jańa mektep qosıw"
+  ],
+  "Jami maktablar": [
+    "Всего школ",
+    "Total schools",
+    "Jámi mektepler"
+  ],
+  "Jami o‘quvchilar": [
+    "Всего учеников",
+    "Total students",
+    "Jámi oqıwshılar"
+  ],
+  "Jami o‘qituvchilar": [
+    "Всего учителей",
+    "Total teachers",
+    "Jámi muǵallimler"
+  ],
+  "Hozirgi faol maktab": [
+    "Текущая активная школа",
+    "Current active school",
+    "Házirgi belsendi mektep"
+  ],
+  "Yangi maktab tayyor: {name}": [
+    "Новая школа готова: {name}",
+    "New school is ready: {name}",
+    "Jańa mektep tayar: {name}"
+  ],
+  "Maktab administratori logini:": [
+    "Логин администратора школы:",
+    "School administrator username:",
+    "Mektep administratorı logini:"
+  ],
+  "Vaqtinchalik parol:": [
+    "Временный пароль:",
+    "Temporary password:",
+    "Waqıtsha parol:"
+  ],
+  "Shu maktabga kirish": [
+    "Перейти в эту школу",
+    "Open this school",
+    "Usı mektepke kiriw"
+  ],
+  "Asosiy": [
+    "Основная",
+    "Primary",
+    "Tiykarǵı"
+  ],
+  "Faol oyna": [
+    "Активно",
+    "Active",
+    "Belsendi"
+  ],
+  "Hudud ko‘rsatilmagan": [
+    "Регион не указан",
+    "Region not specified",
+    "Aymaq kórsetilmegen"
+  ],
+  "Adminlar:": [
+    "Администраторы:",
+    "Admins:",
+    "Adminler:"
+  ],
+  "Tanlangan": [
+    "Выбрана",
+    "Selected",
+    "Tańlanǵan"
+  ],
+  "Barcha maktablar uchun global texnik rejim boshqaruvi": [
+    "Глобальное управление техническим режимом для всех школ",
+    "Global maintenance mode control for all schools",
+    "Barlıq mektepler ushın global texnikalıq rejim basqarıwı"
+  ],
+  "Super adminlar barcha maktablarni boshqara oladi va yangi maktab qo‘shishi mumkin.": [
+    "Суперадминистраторы могут управлять всеми школами и добавлять новые школы.",
+    "Super admins can manage all schools and add new schools.",
+    "Super adminler barlıq mekteplerdi basqara aladı hám jańa mektep qosa aladı."
+  ],
+  "Yangi maktab uchun alohida baza sxemasi va boshlang‘ich administrator hisobi yaratiladi.": [
+    "Для новой школы будут созданы отдельная схема базы данных и начальный аккаунт администратора.",
+    "A separate database schema and initial administrator account will be created for the new school.",
+    "Jańa mektep ushın bólek baza sxeması hám baslanǵısh administrator esabı jaratıladı."
+  ],
+  "Masalan: Buloqboshi tumani IM": [
+    "Например: Булакбашинская специализированная школа",
+    "For example: Buloqboshi Specialized School",
+    "Mısalı: Bulaqbası rayonı IM"
+  ],
+  "Ixtiyoriy": [
+    "Необязательно",
+    "Optional",
+    "Íqtıyarlı"
+  ],
+  "Viloyat / hudud": [
+    "Область / регион",
+    "Region",
+    "Wálayat / aymaq"
+  ],
+  "Masalan: Andijon viloyati": [
+    "Например: Андижанская область",
+    "For example: Andijan region",
+    "Mısalı: Ándijan wálayatı"
+  ],
+  "Maktab administratori hisobi": [
+    "Аккаунт администратора школы",
+    "School administrator account",
+    "Mektep administratorı esabı"
+  ],
+  "Maktab administratori logini": [
+    "Логин администратора школы",
+    "School administrator username",
+    "Mektep administratorı logini"
+  ],
+  "Maktab administratori paroli": [
+    "Пароль администратора школы",
+    "School administrator password",
+    "Mektep administratorı paroli"
+  ],
+  "Parol yaratish": [
+    "Сгенерировать пароль",
+    "Generate password",
+    "Parol jaratıw"
+  ],
+  "Maktab qo‘shish": [
+    "Добавить школу",
+    "Add school",
+    "Mektep qosıw"
+  ],
+  "Maktabni tahrirlash": [
+    "Редактировать школу",
+    "Edit school",
+    "Mektepti ózgertiw"
+  ],
+  "Yoqilsa ushbu maktabning adminlardan boshqa foydalanuvchilari vaqtincha kira olmaydi.": [
+    "При включении пользователи этой школы, кроме администраторов, временно не смогут войти.",
+    "When enabled, non-admin users of this school will temporarily be unable to sign in.",
+    "Qosılsa bul mekteptiń adminlerden basqa paydalanıwshıları waqıtsha kire almaydı."
+  ],
+  "Maktabni almashtirish": [
+    "Переключить школу",
+    "Switch school",
+    "Mektepti almastırıw"
+  ],
+  "Maktablar ({count})": [
+    "Школы ({count})",
+    "Schools ({count})",
+    "Mektepler ({count})"
+  ],
+  "Maktablar boshqaruvi": [
+    "Управление школами",
+    "Manage schools",
+    "Mektepler basqarıwı"
+  ],
+  "Maktabni tanlang": [
+    "Выберите школу",
+    "Select school",
+    "Mektepti tańlań"
+  ],
+  "Maktab yaratildi": [
+    "Школа создана",
+    "School created",
+    "Mektep jaratıldı"
+  ],
+  "Bu login va parol bir nechta maktabda ishlatilgan. Maktabni tanlang yoki administratorga murojaat qiling.": [
+    "Этот логин и пароль используются в нескольких школах. Выберите школу или обратитесь к администратору.",
+    "This username and password match multiple schools. Select your school or contact an administrator.",
+    "Bul login hám parol birneshe mektepte qollanılǵan. Mektepti tańlań yamasa administratorǵa múrájat etiń."
+  ],
+  "Kamida bitta maydon yuboring.": [
+    "Укажите хотя бы одно поле.",
+    "Provide at least one field.",
+    "Keminde bir maydan jiberiń."
+  ],
+  "Login prefiksi": [
+    "Префикс логина",
+    "Login prefix",
+    "Login prefiksi"
+  ],
+  "Bu login prefiksi boshqa maktabga biriktirilgan.": [
+    "Этот префикс логина уже закреплён за другой школой.",
+    "This login prefix is already assigned to another school.",
+    "Bul login prefiksi basqa mektepke biriktirilgen."
+  ],
+  "Bu login tizimdagi boshqa akkaunt yoki maktabda allaqachon band.": [
+    "Этот логин уже занят другим аккаунтом или школой в системе.",
+    "This username is already taken in this or another school.",
+    "Bul login sistemadaǵı basqa akkaunt yamasa mektepte bánt."
+  ],
+  "Bu login band. Maktab uchun boshqa login tanlang.": [
+    "Этот логин занят. Выберите другой логин для школы.",
+    "This username is already taken. Choose a different username for the school.",
+    "Bul login bánt. Mektep ushın basqa login tańlań."
+  ],
+  "Biriktirilgan fanlar (ixtiyoriy)": [
+    "Закреплённые предметы (необязательно)",
+    "Assigned subjects (optional)",
+    "Biriktirilgen pánler (ıqtıyarlı)"
+  ]
+}

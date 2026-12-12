@@ -1,0 +1,237 @@
+{
+  "Maktab direktori": [
+    "Директор школы",
+    "School Principal",
+    "Mektep direktorı"
+  ],
+  "MMIBDO' (tarbiya fani)": [
+    "Заместитель директора по духовно-просветительской работе (предмет воспитания)",
+    "Deputy Principal for Spiritual & Educational Affairs (Character Education)",
+    "Ruwxıy-aǵartıwshılıq isleri boyınsha direktor orınbasarı (tárbiya páni)"
+  ],
+  "Maktab Maslaxatchisi (tarbiya fani)": [
+    "Школьный советник (предмет воспитания)",
+    "School Counselor (Character Education)",
+    "Mektep másláhátshisi (tárbiya páni)"
+  ],
+  "{count} ta yutuq": [
+    "{count} дост.",
+    "{count} achievements",
+    "{count} jetiskenlik"
+  ],
+  "{date} dan {date2} gacha · {value}": [
+    "с {date} по {date2} · {value}",
+    "from {date} to {date2} · {value}",
+    "{date} dan {date2} shekem · {value}"
+  ],
+  "{date} dan {date2} gacha · Darslar vaqtincha to‘xtatilgan.": [
+    "с {date} по {date2} · Занятия временно приостановлены.",
+    "from {date} to {date2} · Lessons are temporarily suspended.",
+    "{date} dan {date2} shekem · Sabaqlar waqtınsha toqtatılǵan."
+  ],
+  "{date} dan {date2} gacha · Darslar vaqtinchalik to‘xtatilgan.": [
+    "с {date} по {date2} · Занятия временно приостановлены.",
+    "from {date} to {date2} · Lessons are temporarily suspended.",
+    "{date} dan {date2} shekem · Sabaqlar waqtınshalıq toqtatılǵan."
+  ],
+  "{grade}-sinf": [
+    "{grade} класс",
+    "Grade {grade}",
+    "{grade}-klass"
+  ],
+  "{pupils} nafar o‘quvchi · {xp} XP jami": [
+    "{pupils} уч. · всего {xp} XP",
+    "{pupils} pupils · {xp} XP total",
+    "{pupils} oqıwshı · jámi {xp} XP"
+  ],
+  "Bu admin akkaunti uchun amal ruxsat etilmagan. Administratorlarni faqat bosh admin boshqaradi.": [
+    "Действие для этой учётной записи администратора запрещено. Администраторами управляет только главный администратор.",
+    "This action is not permitted for this administrator account. Only the chief administrator manages administrators.",
+    "Bul admin akkauntı ushın ámel ruxsat etilmegen. Administratorlardı tek bas admin basqaradı."
+  ],
+  "ℹ️ {value}": [
+    "ℹ️ {value}",
+    "ℹ️ {value}",
+    "ℹ️ {value}"
+  ],
+  "Oyning eng odobli o‘quvchisi (maktab) — 1-o‘rin": [
+    "Самый воспитанный ученик месяца (школа) — 1-е место",
+    "Most Well-Behaved Student of the Month (School) — 1st place",
+    "Aydıń eń ádepli oqıwshısı (mektep) — 1-orın"
+  ],
+  "Oyning eng odobli o‘quvchisi (maktab) — 2-o‘rin": [
+    "Самый воспитанный ученик месяца (школа) — 2-е место",
+    "Most Well-Behaved Student of the Month (School) — 2nd place",
+    "Aydıń eń ádepli oqıwshısı (mektep) — 2-orın"
+  ],
+  "Oyning eng odobli o‘quvchisi (maktab) — 3-o‘rin": [
+    "Самый воспитанный ученик месяца (школа) — 3-е место",
+    "Most Well-Behaved Student of the Month (School) — 3rd place",
+    "Aydıń eń ádepli oqıwshısı (mektep) — 3-orın"
+  ],
+  "Oyning eng odobli o‘quvchisi (maktab) — 4-o‘rin": [
+    "Самый воспитанный ученик месяца (школа) — 4-е место",
+    "Most Well-Behaved Student of the Month (School) — 4th place",
+    "Aydıń eń ádepli oqıwshısı (mektep) — 4-orın"
+  ],
+  "Oyning eng odobli o‘quvchisi (maktab) — 5-o‘rin": [
+    "Самый воспитанный ученик месяца (школа) — 5-е место",
+    "Most Well-Behaved Student of the Month (School) — 5th place",
+    "Aydıń eń ádepli oqıwshısı (mektep) — 5-orın"
+  ],
+  "Oyning eng odobli o‘quvchisi (sinf) — 1-o‘rin": [
+    "Самый воспитанный ученик месяца (класс) — 1-е место",
+    "Most Well-Behaved Student of the Month (Class) — 1st place",
+    "Aydıń eń ádepli oqıwshısı (klass) — 1-orın"
+  ],
+  "Oyning eng odobli o‘quvchisi (sinf) — 2-o‘rin": [
+    "Самый воспитанный ученик месяца (класс) — 2-е место",
+    "Most Well-Behaved Student of the Month (Class) — 2nd place",
+    "Aydıń eń ádepli oqıwshısı (klass) — 2-orın"
+  ],
+  "Oyning eng odobli o‘quvchisi (sinf) — 3-o‘rin": [
+    "Самый воспитанный ученик месяца (класс) — 3-е место",
+    "Most Well-Behaved Student of the Month (Class) — 3rd place",
+    "Aydıń eń ádepli oqıwshısı (klass) — 3-orın"
+  ],
+  "TA’LIM MUASSASASI": [
+    "ОБРАЗОВАТЕЛЬНОЕ УЧРЕЖДЕНИЕ",
+    "EDUCATIONAL INSTITUTION",
+    "BILIMLENDIRIW MÁKEMESI"
+  ],
+  "Ta’lim muassasasi rekvizitlari va aloqa ma’lumotlari.": [
+    "Реквизиты и контактные данные образовательного учреждения.",
+    "Educational institution details and contact information.",
+    "Bilimlendiriw mákemesi rekvizitleri hám baylanıs maǵlıwmatları."
+  ],
+  "Yilning eng odobli o‘quvchisi (maktab) — 1-o‘rin": [
+    "Самый воспитанный ученик года (школа) — 1-е место",
+    "Most Well-Behaved Student of the Year (School) — 1st place",
+    "Jıldıń eń ádepli oqıwshısı (mektep) — 1-orın"
+  ],
+  "Yilning eng odobli o‘quvchisi (maktab) — 2-o‘rin": [
+    "Самый воспитанный ученик года (школа) — 2-е место",
+    "Most Well-Behaved Student of the Year (School) — 2nd place",
+    "Jıldıń eń ádepli oqıwshısı (mektep) — 2-orın"
+  ],
+  "Yilning eng odobli o‘quvchisi (maktab) — 3-o‘rin": [
+    "Самый воспитанный ученик года (школа) — 3-е место",
+    "Most Well-Behaved Student of the Year (School) — 3rd place",
+    "Jıldıń eń ádepli oqıwshısı (mektep) — 3-orın"
+  ],
+  "Yilning eng odobli o‘quvchisi (maktab) — 4-o‘rin": [
+    "Самый воспитанный ученик года (школа) — 4-е место",
+    "Most Well-Behaved Student of the Year (School) — 4th place",
+    "Jıldıń eń ádepli oqıwshısı (mektep) — 4-orın"
+  ],
+  "Yilning eng odobli o‘quvchisi (maktab) — 5-o‘rin": [
+    "Самый воспитанный ученик года (школа) — 5-е место",
+    "Most Well-Behaved Student of the Year (School) — 5th place",
+    "Jıldıń eń ádepli oqıwshısı (mektep) — 5-orın"
+  ],
+  "Yilning eng odobli o‘quvchisi (sinf) — 1-o‘rin": [
+    "Самый воспитанный ученик года (класс) — 1-е место",
+    "Most Well-Behaved Student of the Year (Class) — 1st place",
+    "Jıldıń eń ádepli oqıwshısı (klass) — 1-orın"
+  ],
+  "Yilning eng odobli o‘quvchisi (sinf) — 2-o‘rin": [
+    "Самый воспитанный ученик года (класс) — 2-е место",
+    "Most Well-Behaved Student of the Year (Class) — 2nd place",
+    "Jıldıń eń ádepli oqıwshısı (klass) — 2-orın"
+  ],
+  "Yilning eng odobli o‘quvchisi (sinf) — 3-o‘rin": [
+    "Самый воспитанный ученик года (класс) — 3-е место",
+    "Most Well-Behaved Student of the Year (Class) — 3rd place",
+    "Jıldıń eń ádepli oqıwshısı (klass) — 3-orın"
+  ],
+  "O‘quvchi, o‘qituvchi, koordinator va maktab ma’muriyati akkauntlarini boshqaring.": [
+    "Управляйте учётными записями учеников, учителей, координаторов и администрации школы.",
+    "Manage student, teacher, coordinator, and school administration accounts.",
+    "Oqıwshı, muǵallim, koordinator hám mektep basqarması akkauntların basqarıń."
+  ],
+  "1 ta yutuq": [
+    "1 достижение",
+    "1 achievement",
+    "1 jetiskenlik"
+  ],
+  "{count} nafar o‘quvchi": [
+    "{count} уч.",
+    "{count} pupils",
+    "{count} oqıwshı"
+  ],
+  "Bilim, intizom va yuksak maqsadlar sari.": [
+    "К знаниям, дисциплине и высоким целям.",
+    "Toward knowledge, discipline, and high goals.",
+    "Bilim, tártip hám joqarı maqsetlerge qaray."
+  ],
+  "Marhamat tumani ixtisoslashtirilgan maktabining rasmiy ochiq portali — dars jadvali, fan to‘garaklari, ustozlar jamoasi, yangiliklar va o‘quvchilar reytingini kuzatib boring.": [
+    "Официальный открытый портал специализированной школы Мархаматского района — следите за расписанием уроков, кружками, командой учителей, новостями и рейтингом учеников.",
+    "Official public portal of Marhamat District Specialized School — follow class schedules, subject clubs, teaching staff, news, and student rankings.",
+    "Marxamat rayonı qánigelestirilgen mektebiniń rásmiy ashıq portalı — sabaq kestesi, pán dógerekleri, muǵallimler jámááti, jańalıqlar hám oqıwshılar reytingin gúzetip barıń."
+  ],
+  "Marhamat tumani ixtisoslashtirilgan maktabida chuqurlashtirilgan fan darslari, to‘garaklar, fan oyliklari va o‘quvchilarning akademik hamda ijodiy yutuqlarini rag‘batlantiruvchi reyting tizimi yo‘lga qo‘yilgan.": [
+    "В специализированной школе Мархаматского района налажены углублённые занятия по предметам, кружки, предметные месячники и рейтинговая система, поощряющая академические и творческие достижения учеников.",
+    "Marhamat District Specialized School runs advanced subject classes, clubs, subject months, and a ranking system recognizing students’ academic and creative achievements.",
+    "Marxamat rayonı qánigelestirilgen mektebinde tereńlestirilgen pán sabaqları, dógerekler, pán aylıqları hám oqıwshılardıń akademiyalıq hám dóretiwshilik jetiskenliklerin xoshametlewshi reyting sisteması jolǵa qoyılǵan."
+  ],
+  "Ikki smenali tizimli ta’lim va faol maktab hayoti.": [
+    "Системное двухсменное обучение и активная школьная жизнь.",
+    "Structured two-shift education and an active school life.",
+    "Eki smenalı sistemalı bilimlendiriw hám aktiv mektep turmısı."
+  ],
+  "47-sonli umumiy o‘rta ta’lim maktabining ochiq portali — 8–11-sinflar dars jadvali, ikki smenali qo‘ng‘iroq tartibi, ustozlar jamoasi va maktab rahbariyati bilan tanishing.": [
+    "Открытый портал средней общеобразовательной школы № 47 — расписание уроков 8–11 классов, график звонков двух смен, педагогический коллектив и руководство школы.",
+    "Public portal of General Secondary School No. 47 — explore Grade 8–11 timetables, two-shift bell schedule, faculty, and school leadership.",
+    "47-sanlı ulıwma orta bilim beriw mektebiniń ashıq portalı — 8–11-klass sabaq kestesi, eki smenalı qońıraw tártibi, muǵallimler jámááti hám mektep basshılıǵı menen tanısıń."
+  ],
+  "Maktabda 8, 9 va 11-sinflar 1-smenada (08:00–13:05), 10-sinflar esa abetdan keyingi 2-smenada (13:15–17:20) tahsil oladi. Ochiq portal orqali dars jadvallari, o‘qitiladigan fanlar, ustozlar jamoasi va reytingni kuzatishingiz mumkin.": [
+    "В школе 8, 9 и 11 классы учатся в 1-ю смену (08:00–13:05), а 10 классы — во 2-ю смену после обеда (13:15–17:20). На открытом портале доступны расписания, предметы, список учителей и рейтинг.",
+    "At the school, Grades 8, 9, and 11 attend Shift 1 (08:00–13:05), while Grade 10 attends the afternoon Shift 2 (13:15–17:20). Use the public portal to follow timetables, subjects, teachers, and rankings.",
+    "Mektepte 8, 9 hám 11-klasslar 1-smenada (08:00–13:05), al 10-klasslar tústen keyingi 2-smenada (13:15–17:20) oqıydı. Ashıq portal arqalı sabaq kesteleri, oqıtılatuǵın pánler, muǵallimler jámááti hám reytingdi gúzetiwińiz múmkin."
+  ],
+  "Dushanba – Shanba · 08:00 – 17:20": [
+    "Понедельник – Суббота · 08:00 – 17:20",
+    "Monday – Saturday · 08:00 – 17:20",
+    "Dúyshembi – Shembi · 08:00 – 17:20"
+  ],
+  "Andijon viloyati": [
+    "Андижанская область",
+    "Andijan Region",
+    "Ándijan wálayatı"
+  ],
+  "Matematika fani faoli": [
+    "Активист предмета математики",
+    "Mathematics Top Achiever",
+    "Matematika páni belsendisi"
+  ],
+  "Ona tili fani faoli": [
+    "Активист предмета родного языка",
+    "Native Language Top Achiever",
+    "Ana tili páni belsendisi"
+  ],
+  "Matematika Fan oyligi g‘olibi": [
+    "Победитель месячника математики",
+    "Mathematics Subject Month Winner",
+    "Matematika Pán aylıǵı jeńimpazı"
+  ],
+  "1 nafar o‘quvchi": [
+    "1 уч.",
+    "1 pupil",
+    "1 oqıwshı"
+  ],
+  "Geografiya / Iqtisodiy bilim asoslari": [
+    "География / Основы экономических знаний",
+    "Geography / Economics Fundamentals",
+    "Geografiya / Ekonomikalıq bilimler tiykarları"
+  ],
+  "Iqtisodiy bilim asoslari / Geografiya": [
+    "Основы экономических знаний / География",
+    "Economics Fundamentals / Geography",
+    "Ekonomikalıq bilimler tiykarları / Geografiya"
+  ],
+  "Tadbirkorlik asoslari": [
+    "Основы предпринимательства",
+    "Entrepreneurship Fundamentals",
+    "Isbilermenlik tiykarları"
+  ]
+}

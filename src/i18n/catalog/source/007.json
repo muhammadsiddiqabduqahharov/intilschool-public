@@ -1,0 +1,1002 @@
+{
+ "Ro‘yxat to‘liq emas. Kerakli odamni topish uchun qidiruvni aniqlashtiring.": [
+  "Список неполный. Уточните поиск, чтобы найти нужного человека.",
+  "The list is incomplete. Refine the search to find the right person.",
+  "Dizim tolıq emes. Kerekli adamdı tabıw ushın izlewdi anıqlastırıń."
+ ],
+ "Ro‘yxat yuklanmadi": [
+  "Список не загрузился",
+  "The list did not load",
+  "Dizim júklenbedi"
+ ],
+ "Ro‘yxatni tozalash": [
+  "Очистить список",
+  "Clear the list",
+  "Dizimdi tazalaw"
+ ],
+ "Sabab": [
+  "Причина",
+  "Reason",
+  "Sebep"
+ ],
+ "sabab ko‘rsatilmagan": [
+  "причина не указана",
+  "no reason given",
+  "sebep kórsetilmegen"
+ ],
+ "Sabab: {reviewNote}": [
+  "Причина: {reviewNote}",
+  "Reason: {reviewNote}",
+  "Sebep: {reviewNote}"
+ ],
+ "Sababini kamida 5 belgida yozing.": [
+  "Напишите причину не менее чем в 5 символах.",
+  "Write the reason in at least 5 characters.",
+  "Sebebin keminde 5 belgide jazıń."
+ ],
+ "Sababli yo‘q": [
+  "Отсутствовал по уважительной причине",
+  "Excused absence",
+  "Sebepli joq"
+ ],
+ "Sababsiz": [
+  "Без уважительной причины",
+  "Unexcused",
+  "Sebepsiz"
+ ],
+ "Sababsiz yo‘q": [
+  "Отсутствовал без уважительной причины",
+  "Unexcused absence",
+  "Sebepsiz joq"
+ ],
+ "Sahifa vaqtincha ochilmadi": [
+  "Страница временно не открылась",
+  "The page did not open for now",
+  "Bet waqıtsha ashılmadı"
+ ],
+ "Sahifalar": [
+  "Страницы",
+  "Pages",
+  "Betler"
+ ],
+ "Sahifani yangilab qayta urinib ko‘ring.": [
+  "Обновите страницу и попробуйте снова.",
+  "Refresh the page and try again.",
+  "Betti jańalap qayta urınıp kóriń."
+ ],
+ "San’at va sport": [
+  "Искусство и спорт",
+  "Arts and sport",
+  "Óner hám sport"
+ ],
+ "Sana": [
+  "Дата",
+  "Date",
+  "Sáne"
+ ],
+ "Sana bo‘yicha darslar": [
+  "Уроки по дате",
+  "Lessons by date",
+  "Sáne boyınsha sabaqlar"
+ ],
+ "Sana yoki darsdagi ustoz mos emas.": [
+  "Дата или учитель урока не совпадают.",
+  "The date or the lesson's teacher does not match.",
+  "Sáne yamasa sabaqtaǵı muǵallim sáykes emes."
+ ],
+ "Saqlandi.": [
+  "Сохранено.",
+  "Saved.",
+  "Saqlandı."
+ ],
+ "Saqlandi. Bu oy endi kunlik davomatdan avtomatik hisoblanadi.": [
+  "Сохранено. Теперь этот месяц рассчитывается автоматически по ежедневной посещаемости.",
+  "Saved. This month is now calculated automatically from daily attendance.",
+  "Saqlandı. Bul ay endi kúndelikli qatnasıwdan avtomat esaplanadı."
+ ],
+ "Saqlanmoqda…": [
+  "Сохранение…",
+  "Saving…",
+  "Saqlanıp atır…"
+ ],
+ "Saqlash": [
+  "Сохранить",
+  "Save",
+  "Saqlaw"
+ ],
+ "Saqlash va e’lon qilish": [
+  "Сохранить и опубликовать",
+  "Save and publish",
+  "Saqlaw hám járiyalaw"
+ ],
+ "Sarlavha": [
+  "Заголовок",
+  "Title",
+  "Atama"
+ ],
+ "Sarlavha, mazmun, auditoriya va e’lon holatini boshqaring.": [
+  "Управляйте заголовком, содержанием, аудиторией и статусом публикации.",
+  "Manage the title, content, audience and publishing status.",
+  "Atama, mazmun, auditoriya hám járiyalaw jaǵdayın basqarıń."
+ ],
+ "Savodli yozish va ravon nutq.": [
+  "Грамотное письмо и беглая речь.",
+  "Correct writing and fluent speech.",
+  "Sawatlı jazıw hám erkin sóylew."
+ ],
+ "Savol qo‘yadi, manba to‘playdi, xulosa chiqaradi.": [
+  "Ставит вопросы, собирает источники, делает выводы.",
+  "Asks questions, gathers sources and draws conclusions.",
+  "Soraw qoyadı, derek jıynaydı, juwmaq shıǵaradı."
+ ],
+ "Saytda ko‘rsatish": [
+  "Показывать на сайте",
+  "Show on the site",
+  "Saytta kórsetiw"
+ ],
+ "Saytni ishga tushirish": [
+  "Запустить сайт",
+  "Start the site",
+  "Saytti iske túsiriw"
+ ],
+ "Search for a command to run...": [
+  "Поиск команды…",
+  "Search for a command…",
+  "Buyrıqtı izlew…"
+ ],
+ "security_attempts jadvali yo‘q (0022 migratsiyasi qo‘llanmagan): qo‘shimcha urinish hisoblagichi o‘tkazib yuborildi.": [
+  "Таблицы security_attempts нет (миграция 0022 не применена): дополнительный счётчик попыток пропущен.",
+  "The security_attempts table is missing (migration 0022 not applied): the extra attempt counter was skipped.",
+  "security_attempts kestesi joq (0022 migraciyası qollanılmaǵan): qosımsha urınıw esaplawshısı ótkizip jiberildi."
+ ],
+ "Sertifikat": [
+  "Сертификат",
+  "Certificate",
+  "Sertifikat"
+ ],
+ "Sertifikat avval ko‘rib chiqilgan.": [
+  "Сертификат уже рассмотрен.",
+  "The certificate has already been reviewed.",
+  "Sertifikat aldın kórip shıǵılǵan."
+ ],
+ "Sertifikat avval yuborilgan.": [
+  "Сертификат уже отправлен.",
+  "The certificate has already been sent.",
+  "Sertifikat aldın jiberilgen."
+ ],
+ "Sertifikat egasi": [
+  "Владелец сертификата",
+  "Certificate holder",
+  "Sertifikat iyesi"
+ ],
+ "Sertifikat egasi faol o‘quvchi yoki ustoz bo‘lishi kerak.": [
+  "Владелец сертификата должен быть активным учеником или учителем.",
+  "The certificate holder must be an active student or teacher.",
+  "Sertifikat iyesi aktiv oqıwshı yamasa muǵallim bolıwı kerek."
+ ],
+ "Sertifikat hali yo‘q": [
+  "Сертификатов пока нет",
+  "No certificates yet",
+  "Sertifikat ele joq"
+ ],
+ "Sertifikat kiritilmagan.": [
+  "Сертификаты не внесены.",
+  "No certificates entered.",
+  "Sertifikat kirgizilmegen."
+ ],
+ "Sertifikat kiritish": [
+  "Внести сертификат",
+  "Enter a certificate",
+  "Sertifikat kirgiziw"
+ ],
+ "Sertifikat nomini yozing.": [
+  "Напишите название сертификата.",
+  "Write the certificate's name.",
+  "Sertifikat atın jazıń."
+ ],
+ "Sertifikat nusxasi topilmadi.": [
+  "Копия сертификата не найдена.",
+  "The certificate copy was not found.",
+  "Sertifikat nusqası tabılmadı."
+ ],
+ "Sertifikat nusxasini rasm sifatida biriktiring.": [
+  "Приложите копию сертификата в виде изображения.",
+  "Attach a copy of the certificate as an image.",
+  "Sertifikat nusqasın súwret retinde biriktiriń."
+ ],
+ "Sertifikat rad etildi.": [
+  "Сертификат отклонён.",
+  "The certificate was rejected.",
+  "Sertifikat biykarlandı."
+ ],
+ "Sertifikat raqami": [
+  "Номер сертификата",
+  "Certificate number",
+  "Sertifikat nomeri"
+ ],
+ "Sertifikat saqlanmadi.": [
+  "Сертификат не сохранён.",
+  "The certificate was not saved.",
+  "Sertifikat saqlanbadı."
+ ],
+ "Sertifikat tasdiqlandi (XP berilmadi).": [
+  "Сертификат подтверждён (XP не начислены).",
+  "Certificate approved (no XP given).",
+  "Sertifikat tastıyıqlandı (XP berilmedi)."
+ ],
+ "Sertifikat tasdiqlandi va {0} XP qo‘shildi.": [
+  "Сертификат подтверждён, начислено {0} XP.",
+  "Certificate approved and {0} XP added.",
+  "Sertifikat tastıyıqlandı hám {0} XP qosıldı."
+ ],
+ "Sertifikat tekshiruvga yuborildi. XP tasdiqlangandan keyin qo‘shiladi.": [
+  "Сертификат отправлен на проверку. XP начисляются после подтверждения.",
+  "The certificate was sent for review. XP is added after approval.",
+  "Sertifikat tekseriwge jiberildi. XP tastıyıqlanǵannan keyin qosıladı."
+ ],
+ "Sertifikat topilmadi": [
+  "Сертификат не найден",
+  "No certificate found",
+  "Sertifikat tabılmadı"
+ ],
+ "Sertifikat topilmadi.": [
+  "Сертификат не найден.",
+  "Certificate not found.",
+  "Sertifikat tabılmadı."
+ ],
+ "Sertifikat turi topilmadi.": [
+  "Тип сертификата не найден.",
+  "Certificate type not found.",
+  "Sertifikat túri tabılmadı."
+ ],
+ "Sertifikat turi, nomi va berilgan sanasini to‘g‘ri kiriting.": [
+  "Правильно укажите тип, название и дату выдачи сертификата.",
+  "Enter the certificate's type, name and issue date correctly.",
+  "Sertifikat túri, atı hám berilgen sánesin durıs kirgiziń."
+ ],
+ "Sertifikat turini tanlang.": [
+  "Выберите тип сертификата.",
+  "Choose the certificate type.",
+  "Sertifikat túrin tańlań."
+ ],
+ "Sertifikat va unga berilgan XP bekor qilindi.": [
+  "Сертификат и начисленные за него XP отменены.",
+  "The certificate and the XP it gave were revoked.",
+  "Sertifikat hám oǵan berilgen XP biykar etildi."
+ ],
+ "Sertifikat XP yozuvi holati o‘zgargan. Sahifani yangilang.": [
+  "Статус записи XP сертификата изменился. Обновите страницу.",
+  "The certificate's XP entry has changed. Refresh the page.",
+  "Sertifikat XP jazıwı jaǵdayı ózgergen. Betti jańalań."
+ ],
+ "Sertifikat XP’si faqat Sertifikatlar bo‘limida tasdiqlash orqali beriladi.": [
+  "XP за сертификат начисляются только через подтверждение в разделе «Сертификаты».",
+  "Certificate XP is only given through approval in the Certificates section.",
+  "Sertifikat XP-ı tek Sertifikatlar bóliminde tastıyıqlaw arqalı beriledi."
+ ],
+ "Sertifikat yuklash": [
+  "Загрузить сертификат",
+  "Upload a certificate",
+  "Sertifikat júklew"
+ ],
+ "Sertifikat yutug‘i qo‘shilganda u shu arxivda saqlanadi.": [
+  "Когда будет добавлено достижение-сертификат, оно сохранится в этом архиве.",
+  "When a certificate achievement is added, it is kept in this archive.",
+  "Sertifikat jetiskenligi qosılǵanda ol usı arxivte saqlanadı."
+ ],
+ "Sertifikatimni yuklash": [
+  "Загрузить мой сертификат",
+  "Upload my certificate",
+  "Sertifikatımdı júklew"
+ ],
+ "Sertifikatlar": [
+  "Сертификаты",
+  "Certificates",
+  "Sertifikatlar"
+ ],
+ "Sertifikatlar bu yerda emas: ularni sinf rahbari “Ko‘nikmalar va sertifikatlar” bo‘limida kiritadi.": [
+  "Сертификаты вносятся не здесь: их вносит классный руководитель в разделе «Навыки и сертификаты».",
+  "Certificates are not entered here: the class teacher enters them in \"Skills and certificates\".",
+  "Sertifikatlar bul jerde emes: olardı klass basshısı “Kónlikpeler hám sertifikatlar” bóliminde kirgizedi."
+ ],
+ "Sertifikatlar uchun 0024–0025 migratsiyalarini qo‘llash kerak.": [
+  "Для сертификатов нужно применить миграции 0024–0025.",
+  "Migrations 0024–0025 must be applied for certificates.",
+  "Sertifikatlar ushın 0024–0025 migraciyaların qollanıw kerek."
+ ],
+ "Sertifikatlar yuklanmadi": [
+  "Сертификаты не загрузились",
+  "Certificates did not load",
+  "Sertifikatlar júklenbedi"
+ ],
+ "Sertifikatlar, mehnat e’tiroflari va direktor tomonidan berilgan rasmiy unvonlar.": [
+  "Сертификаты, признание труда и официальные звания, присвоенные директором.",
+  "Certificates, recognition of work and official titles given by the director.",
+  "Sertifikatlar, miynet tanıwları hám direktor tárepinen berilgen rásmiy ataqlar."
+ ],
+ "Sertifikatlarim": [
+  "Мои сертификаты",
+  "My certificates",
+  "Sertifikatlarım"
+ ],
+ "Sertifikatli": [
+  "С сертификатом",
+  "With a certificate",
+  "Sertifikatlı"
+ ],
+ "Sertifikatni bekor qilish": [
+  "Отменить сертификат",
+  "Revoke the certificate",
+  "Sertifikattı biykar etiw"
+ ],
+ "Sertifikatni faqat sinf rahbari yoki admin kiritadi.": [
+  "Сертификат вносит только классный руководитель или администратор.",
+  "Only the class teacher or an administrator enters a certificate.",
+  "Sertifikattı tek klass basshısı yamasa admin kirgizedi."
+ ],
+ "Sertifikatni ko‘rib chiqish": [
+  "Рассмотреть сертификат",
+  "Review the certificate",
+  "Sertifikattı kórip shıǵıw"
+ ],
+ "Server bilan bog‘lanib bo‘lmadi.": [
+  "Не удалось связаться с сервером.",
+  "Could not reach the server.",
+  "Server menen baylanısıp bolmadı."
+ ],
+ "Server himoyasi faol. Panel maxfiy login ma’lumoti, parol hash yoki foydalanuvchi IP manzilini ko‘rsatmaydi.": [
+  "Защита сервера активна. Панель не показывает конфиденциальные данные входа, хеши паролей и IP-адреса пользователей.",
+  "Server protection is on. The panel never shows confidential sign-in data, password hashes or user IP addresses.",
+  "Server qorǵawı aktiv. Panel jasırın login maǵlıwmatın, parol hashın yamasa paydalanıwshı IP mánzilin kórsetpeydi."
+ ],
+ "Server javob bermadi. Qayta urinib ko‘ring.": [
+  "Сервер не ответил. Попробуйте снова.",
+  "The server did not respond. Please try again.",
+  "Server juwap bermedi. Qayta urınıp kóriń."
+ ],
+ "Server qayta ishga tushgan yoki internet uzilgan bo‘lishi mumkin. Sahifani yangilang yoki xavfsiz login oynasiga qayting.": [
+  "Возможно, сервер перезапустился или пропал интернет. Обновите страницу или вернитесь на защищённую страницу входа.",
+  "The server may have restarted or the internet may be down. Refresh the page or go back to the secure sign-in page.",
+  "Server qayta iske túsken yamasa internet úzilgen bolıwı múmkin. Betti jańalań yamasa qáwipsiz login aynasına qaytıń."
+ ],
+ "Serverda MFA shifrlash kaliti sozlanmagan. Tizim administratoriga murojaat qiling.": [
+  "На сервере не настроен ключ шифрования MFA. Обратитесь к системному администратору.",
+  "The MFA encryption key is not configured on the server. Contact the system administrator.",
+  "Serverde MFA shifrlaw gilti sazlanbaǵan. Sistema administratorına múráját etiń."
+ ],
+ "Serverga ulanib bo‘lmadi. Internetni tekshiring va qayta urinib ko‘ring.": [
+  "Не удалось подключиться к серверу. Проверьте интернет и попробуйте снова.",
+  "Could not connect to the server. Check your internet and try again.",
+  "Serverge qosılıp bolmadı. Internetti tekserip, qayta urınıp kóriń."
+ ],
+ "Sessiya topilmadi.": [
+  "Сеанс не найден.",
+  "Session not found.",
+  "Seans tabılmadı."
+ ],
+ "Sessiya yoki vakolatingiz o‘zgargan. Qayta tizimga kiring.": [
+  "Ваш сеанс или полномочия изменились. Войдите в систему снова.",
+  "Your session or permissions have changed. Sign in again.",
+  "Seans yamasa wákilligińiz ózgergen. Sistemaǵa qayta kiriń."
+ ],
+ "Sessiya yopilmadi.": [
+  "Сеанс не закрыт.",
+  "The session was not closed.",
+  "Seans jabılmadı."
+ ],
+ "Sessiyalar yopilmadi.": [
+  "Сеансы не закрыты.",
+  "The sessions were not closed.",
+  "Seanslar jabılmadı."
+ ],
+ "Sessiyalar yuklanmadi.": [
+  "Сеансы не загрузились.",
+  "Sessions did not load.",
+  "Seanslar júklenbedi."
+ ],
+ "SETUP_KEY sozlanmagan.": [
+  "SETUP_KEY не настроен.",
+  "SETUP_KEY is not configured.",
+  "SETUP_KEY sazlanbaǵan."
+ ],
+ "Seshanba": [
+  "Вторник",
+  "Tuesday",
+  "Siyshembi"
+ ],
+ "Sinf": [
+  "Класс",
+  "Class",
+  "Klass"
+ ],
+ "Sinf / lavozim": [
+  "Класс / должность",
+  "Class / position",
+  "Klass / lawazım"
+ ],
+ "Sinf biriktirilmagan": [
+  "Класс не назначен",
+  "No class assigned",
+  "Klass biriktirilmegen"
+ ],
+ "Sinf bo‘yicha tayinlov yo‘q.": [
+  "Назначений по классам нет.",
+  "No class appointments.",
+  "Klass boyınsha tayınlaw joq."
+ ],
+ "Sinf dars jadvalini ochish": [
+  "Открыть расписание класса",
+  "Open the class timetable",
+  "Klass sabaq kestesin ashıw"
+ ],
+ "Sinf identifikatori noto‘g‘ri.": [
+  "Неверный идентификатор класса.",
+  "Invalid class identifier.",
+  "Klass identifikatorı qáte."
+ ],
+ "Sinf ma’lumotlarini tekshiring.": [
+  "Проверьте данные класса.",
+  "Check the class details.",
+  "Klass maǵlıwmatların tekseriń."
+ ],
+ "Sinf rahbari": [
+  "Классный руководитель",
+  "Class teacher",
+  "Klass basshısı"
+ ],
+ "Sinf rahbari biriktirildi.": [
+  "Классный руководитель назначен.",
+  "Class teacher appointed.",
+  "Klass basshısı biriktirildi."
+ ],
+ "Sinf rahbari biriktirilgan har bir sinf uchun bir bosishda.": [
+  "Одним нажатием для каждого класса, у которого есть классный руководитель.",
+  "In one click for every class that has a class teacher.",
+  "Klass basshısı biriktirilgen hár bir klass ushın bir basıwda."
+ ],
+ "Sinf rahbari biriktirilmagan": [
+  "Классный руководитель не назначен",
+  "No class teacher assigned",
+  "Klass basshısı biriktirilmegen"
+ ],
+ "Sinf rahbari faol ustoz bo‘lishi kerak.": [
+  "Классный руководитель должен быть активным учителем.",
+  "The class teacher must be an active teacher.",
+  "Klass basshısı aktiv muǵallim bolıwı kerek."
+ ],
+ "Sinf rahbari olib tashlandi.": [
+  "Классный руководитель снят.",
+  "Class teacher removed.",
+  "Klass basshısı alıp taslandı."
+ ],
+ "Sinf rahbari saqlanmadi.": [
+  "Классный руководитель не сохранён.",
+  "The class teacher was not saved.",
+  "Klass basshısı saqlanbadı."
+ ],
+ "Sinf rahbari: {homeroomName}": [
+  "Классный руководитель: {homeroomName}",
+  "Class teacher: {homeroomName}",
+  "Klass basshısı: {homeroomName}"
+ ],
+ "Sinf rahbaringiz kiritgan sertifikat ma’muriyat tasdiqlagach shu yerda ko‘rinadi.": [
+  "Сертификат, внесённый вашим классным руководителем, появится здесь после подтверждения администрацией.",
+  "A certificate your class teacher enters appears here once management approves it.",
+  "Klass basshıńız kirgizgen sertifikat basqarma tastıyıqlaǵannan keyin usı jerde kórinedi."
+ ],
+ "Sinf rahbarini tanlang.": [
+  "Выберите классного руководителя.",
+  "Choose the class teacher.",
+  "Klass basshısın tańlań."
+ ],
+ "Sinf rahbarligi yoki foydalanuvchi holati o‘zgargan. Sahifani yangilang.": [
+  "Классное руководство или статус пользователя изменились. Обновите страницу.",
+  "The class teacher assignment or the user's status changed. Refresh the page.",
+  "Klass basshılıǵı yamasa paydalanıwshı jaǵdayı ózgergen. Betti jańalań."
+ ],
+ "Sinf saqlandi.": [
+  "Класс сохранён.",
+  "Class saved.",
+  "Klass saqlandı."
+ ],
+ "Sinf saqlanmadi.": [
+  "Класс не сохранён.",
+  "The class was not saved.",
+  "Klass saqlanbadı."
+ ],
+ "Sinf tarkibi va xonalar": [
+  "Состав классов и кабинеты",
+  "Class members and rooms",
+  "Klass quramı hám xanalar"
+ ],
+ "Sinf topilmadi": [
+  "Класс не найден",
+  "No class found",
+  "Klass tabılmadı"
+ ],
+ "Sinf topilmadi.": [
+  "Класс не найден.",
+  "Class not found.",
+  "Klass tabılmadı."
+ ],
+ "Sinf yangilandi": [
+  "Класс обновлён",
+  "Class updated",
+  "Klass jańalandı"
+ ],
+ "Sinf yangilandi.": [
+  "Класс обновлён.",
+  "Class updated.",
+  "Klass jańalandı."
+ ],
+ "Sinf yaratildi": [
+  "Класс создан",
+  "Class created",
+  "Klass jaratıldı"
+ ],
+ "Sinf yoki dars biriktirishingiz o‘zgargan.": [
+  "Ваше закрепление за классом или уроком изменилось.",
+  "Your class or lesson assignment has changed.",
+  "Klass yamasa sabaq biriktiriliwińiz ózgergen."
+ ],
+ "Sinf yoki ustoz ma’lumotlari o‘zgardi. Jadvalni yangilang.": [
+  "Данные класса или учителя изменились. Обновите расписание.",
+  "The class or teacher details changed. Refresh the timetable.",
+  "Klass yamasa muǵallim maǵlıwmatları ózgerdi. Kesteni jańalań."
+ ],
+ "Sinf, fan yoki ustoz ma’lumotlari o‘zgardi. Jadvalni yangilang.": [
+  "Данные класса, предмета или учителя изменились. Обновите расписание.",
+  "The class, subject or teacher details changed. Refresh the timetable.",
+  "Klass, pán yamasa muǵallim maǵlıwmatları ózgerdi. Kesteni jańalań."
+ ],
+ "Sinf, o‘quvchi va yutuq mezonini tanlang.": [
+  "Выберите класс, ученика и критерий достижения.",
+  "Choose the class, student and achievement criterion.",
+  "Klass, oqıwshı hám jetiskenlik kriteriyin tańlań."
+ ],
+ "Sinfga biriktirilgan o‘quvchilar va akkaunt holatini ko‘ring.": [
+  "Посмотрите учеников класса и состояние их учётных записей.",
+  "See the students in a class and their account status.",
+  "Klasqa biriktirilgen oqıwshılar hám akkaunt jaǵdayın kóriń."
+ ],
+ "Sinflar": [
+  "Классы",
+  "Classes",
+  "Klaslar"
+ ],
+ "Sinflar bo‘yicha": [
+  "По классам",
+  "By class",
+  "Klaslar boyınsha"
+ ],
+ "Sinflar bo‘yicha — har sinfdan": [
+  "По классам — из каждого класса",
+  "By class — from each class",
+  "Klaslar boyınsha — hár klastan"
+ ],
+ "Sinflar kesimida": [
+  "В разрезе классов",
+  "By class",
+  "Klaslar kesiminde"
+ ],
+ "Sinflar va o‘quvchilar yuklanmadi. Internet yoki baza ulanishini tekshiring.": [
+  "Классы и ученики не загрузились. Проверьте интернет или подключение к базе.",
+  "Classes and students did not load. Check the internet or the database connection.",
+  "Klaslar hám oqıwshılar júklenbedi. Internet yamasa baza baylanısın tekseriń."
+ ],
+ "Sinflar yuklanmadi": [
+  "Классы не загрузились",
+  "Classes did not load",
+  "Klaslar júklenbedi"
+ ],
+ "Sinflarda 1-o‘rin olganlar — bosib qo‘shing:": [
+  "Занявшие 1-е место в классах — нажмите, чтобы добавить:",
+  "First place in their class — click to add:",
+  "Klaslarda 1-orın alǵanlar — basıp qosıń:"
+ ],
+ "Sinfni tahrirlash": [
+  "Редактировать класс",
+  "Edit class",
+  "Klastı ózgertiw"
+ ],
+ "Sinfni tanlang": [
+  "Выберите класс",
+  "Choose a class",
+  "Klastı tańlań"
+ ],
+ "Sinfni tanlang.": [
+  "Выберите класс.",
+  "Choose a class.",
+  "Klastı tańlań."
+ ],
+ "Siz sinf rahbari etib biriktirilmagansiz: dars beradigan o‘quvchilaringizning faqat tasdiqlangan sertifikatlari ko‘rinadi.": [
+  "Вы не назначены классным руководителем: видны только подтверждённые сертификаты учеников, у которых вы ведёте уроки.",
+  "You are not a class teacher: you only see the verified certificates of students you teach.",
+  "Siz klass basshısı etip tayınlanbaǵansız: sabaq beretuǵın oqıwshılarıńızdıń tek tastıyıqlanǵan sertifikatları kórinedi."
+ ],
+ "Siz yuborgan va sizga tegishli murojaatlar.": [
+  "Обращения, которые вы отправили и которые касаются вас.",
+  "Requests you sent and those about you.",
+  "Siz jibergen hám sizge tiyisli múrájátlar."
+ ],
+ "Sizga e’tirof berilganda shu yerda ko‘rinadi.": [
+  "Когда вам присвоят признание, оно появится здесь.",
+  "When you are given a recognition, it appears here.",
+  "Sizge tanıw berilgende usı jerde kórinedi."
+ ],
+ "Sizga rasmiy e’tirof berilgach, tarix shu yerda ko‘rinadi.": [
+  "История появится здесь после того, как вам будет присвоено официальное признание.",
+  "The history appears here once you are given an official recognition.",
+  "Sizge rásmiy tanıw berilgennen keyin tariyx usı jerde kórinedi."
+ ],
+ "Snapshot yoki operatsion eksport yaratishingiz mumkin.": [
+  "Можно создать снимок или операционный экспорт.",
+  "You can create a snapshot or an operational export.",
+  "Snapshot yamasa operaciyalıq eksport jaratıwıńız múmkin."
+ ],
+ "Sozlash kerak": [
+  "Требуется настройка",
+  "Needs setup",
+  "Sazlaw kerek"
+ ],
+ "Sog‘lom turmush": [
+  "Здоровый образ жизни",
+  "Healthy lifestyle",
+  "Salamat turmıs"
+ ],
+ "Sport natijalari": [
+  "Спортивные результаты",
+  "Sports results",
+  "Sport nátiyjeleri"
+ ],
+ "Sport natijalari va sog‘lom turmush tarzi.": [
+  "Спортивные результаты и здоровый образ жизни.",
+  "Sports results and a healthy lifestyle.",
+  "Sport nátiyjeleri hám salamat turmıs tárizi."
+ ],
+ "Sport va salomatlik": [
+  "Спорт и здоровье",
+  "Sport and health",
+  "Sport hám salamatlıq"
+ ],
+ "Sport yoki san’at guvohnomasi": [
+  "Спортивное или художественное удостоверение",
+  "Sports or arts certificate",
+  "Sport yamasa óner gúwalıǵı"
+ ],
+ "Sport, San’at va Ijod": [
+  "Спорт, искусство и творчество",
+  "Sport, arts and creativity",
+  "Sport, Óner hám Dóretiwshilik"
+ ],
+ "Standart INTILSCHOOL rasmi": [
+  "Стандартное изображение INTILSCHOOL",
+  "Default INTILSCHOOL image",
+  "Standart INTILSCHOOL súwreti"
+ ],
+ "Standart muqova": [
+  "Стандартная обложка",
+  "Default cover",
+  "Standart muqaba"
+ ],
+ "So‘nggi backup": [
+  "Последняя резервная копия",
+  "Latest backup",
+  "Sońǵı backup"
+ ],
+ "So‘nggi oy g‘olibi": [
+  "Победитель прошлого месяца",
+  "Last month's winner",
+  "Sońǵı ay jeńimpazı"
+ ],
+ "So‘nggi oylik e’tirofim": [
+  "Моё последнее ежемесячное признание",
+  "My latest monthly recognition",
+  "Sońǵı aylıq tanıwım"
+ ],
+ "So‘nggi qo‘lda backup olinganiga 7 kundan oshgan.": [
+  "С последней ручной резервной копии прошло больше 7 дней.",
+  "More than 7 days have passed since the last manual backup.",
+  "Sońǵı qolda backup alınǵanına 7 kúnnen asqan."
+ ],
+ "So‘ragan admin": [
+  "Запросивший администратор",
+  "Requesting admin",
+  "Soraǵan admin"
+ ],
+ "So‘rov bajarilmadi. Qayta urinib ko‘ring.": [
+  "Запрос не выполнен. Попробуйте снова.",
+  "The request failed. Please try again.",
+  "Soraw orınlanbadı. Qayta urınıp kóriń."
+ ],
+ "So‘rov hajmi ruxsat etilganidan katta.": [
+  "Размер запроса превышает допустимый.",
+  "The request is larger than allowed.",
+  "Soraw kólemi ruxsat etilgennen úlken."
+ ],
+ "So‘rov ma’lumotlarini tekshiring.": [
+  "Проверьте данные запроса.",
+  "Check the request details.",
+  "Soraw maǵlıwmatların tekseriń."
+ ],
+ "So‘rov manbasi tasdiqlanmadi.": [
+  "Источник запроса не подтверждён.",
+  "The request's origin could not be verified.",
+  "Soraw deregi tastıyıqlanbadı."
+ ],
+ "So‘rovni o‘qib bo‘lmadi.": [
+  "Не удалось прочитать запрос.",
+  "The request could not be read.",
+  "Sorawdı oqıp bolmadı."
+ ],
+ "Ta’lim muassasasi": [
+  "Образовательное учреждение",
+  "Educational institution",
+  "Bilimlendiriw mákemesi"
+ ],
+ "Tabiiy": [
+  "Естественные",
+  "Natural",
+  "Tábiyiy"
+ ],
+ "Tabiiy fanlar": [
+  "Естественные науки",
+  "Natural sciences",
+  "Tábiyiy pánler"
+ ],
+ "Tabiiy fanlar yo‘nalishi": [
+  "Направление естественных наук",
+  "Natural sciences track",
+  "Tábiyiy pánler baǵdarı"
+ ],
+ "Tadbir": [
+  "Мероприятие",
+  "Event",
+  "Ilaj"
+ ],
+ "Tadqiqot olib borish": [
+  "Проведение исследований",
+  "Conducting research",
+  "Izertlew júrgiziw"
+ ],
+ "Tafsilot": [
+  "Подробности",
+  "Details",
+  "Tolıq maǵlıwmat"
+ ],
+ "Tahlil yuklanmadi": [
+  "Аналитика не загрузилась",
+  "Analytics did not load",
+  "Talqılaw júklenbedi"
+ ],
+ "Tahrirlash": [
+  "Редактировать",
+  "Edit",
+  "Ózgertiw"
+ ],
+ "Tajriba, qiziqishlar va jamoaga qo‘shgan hissasi…": [
+  "Опыт, интересы и вклад в команду…",
+  "Experience, interests and contribution to the team…",
+  "Tájiriybe, qızıǵıwshılıqlar hám komandaǵa qosqan úlesi…"
+ ],
+ "Tanimagan qurilmani ko‘rsangiz, sessiyani yoping va parolni almashtiring. 1 soat ishlatilmagan sessiya avtomatik yopiladi.": [
+  "Если вы видите незнакомое устройство, закройте сеанс и смените пароль. Сеанс, не использовавшийся 1 час, закрывается автоматически.",
+  "If you see a device you don't recognise, close its session and change your password. A session unused for 1 hour closes automatically.",
+  "Tanımaytuǵın qurılmanı kórseńiz, seanstı jabıń hám paroldi almastırıń. 1 saat paydalanılmaǵan seans avtomat jabıladı."
+ ],
+ "Tanlang": [
+  "Выберите",
+  "Choose",
+  "Tańlań"
+ ],
+ "Tanlang…": [
+  "Выберите…",
+  "Choose…",
+  "Tańlań…"
+ ],
+ "Tanlangan fanlardan biri faol emas yoki mavjud emas.": [
+  "Один из выбранных предметов неактивен или не существует.",
+  "One of the chosen subjects is inactive or does not exist.",
+  "Tańlanǵan pánlerden biri aktiv emes yamasa joq."
+ ],
+ "Tanlangan fayl yaroqli rasm emas.": [
+  "Выбранный файл не является изображением.",
+  "The chosen file is not a valid image.",
+  "Tańlanǵan fayl jaramlı súwret emes."
+ ],
+ "Tanlangan filtr bo‘yicha sertifikat yo‘q.": [
+  "По выбранному фильтру сертификатов нет.",
+  "No certificates for the chosen filter.",
+  "Tańlanǵan filtr boyınsha sertifikat joq."
+ ],
+ "Tanlangan filtr bo‘yicha sertifikat yo‘q. Sertifikatlarni sinf rahbarlari va admin kiritadi.": [
+  "По выбранному фильтру сертификатов нет. Сертификаты вносят классные руководители и администратор.",
+  "No certificates for the chosen filter. Class teachers and the administrator enter certificates.",
+  "Tańlanǵan filtr boyınsha sertifikat joq. Sertifikatlardı klass basshıları hám admin kirgizedi."
+ ],
+ "Tanlangan foydalanuvchi": [
+  "Выбранный пользователь",
+  "Selected user",
+  "Tańlanǵan paydalanıwshı"
+ ],
+ "Tanlangan ma’lumotlardan biri topilmadi.": [
+  "Один из выбранных элементов не найден.",
+  "One of the chosen items was not found.",
+  "Tańlanǵan maǵlıwmatlardan biri tabılmadı."
+ ],
+ "Tanlangan mas’ul ustoz topilmadi.": [
+  "Выбранный ответственный учитель не найден.",
+  "The chosen responsible teacher was not found.",
+  "Tańlanǵan juwapker muǵallim tabılmadı."
+ ],
+ "Tanlangan rasm": [
+  "Выбранное изображение",
+  "Selected image",
+  "Tańlanǵan súwret"
+ ],
+ "Tanlangan sertifikat nusxasi": [
+  "Выбранная копия сертификата",
+  "Selected certificate copy",
+  "Tańlanǵan sertifikat nusqası"
+ ],
+ "Tanlangan sinf faol emas yoki mavjud emas.": [
+  "Выбранный класс неактивен или не существует.",
+  "The chosen class is inactive or does not exist.",
+  "Tańlanǵan klass aktiv emes yamasa joq."
+ ],
+ "Tanlangan sinf mavjud emas yoki nofaol.": [
+  "Выбранный класс не существует или неактивен.",
+  "The chosen class does not exist or is inactive.",
+  "Tańlanǵan klass joq yamasa aktiv emes."
+ ],
+ "Tanlangan sinf yoki fan topilmadi.": [
+  "Выбранный класс или предмет не найден.",
+  "The chosen class or subject was not found.",
+  "Tańlanǵan klass yamasa pán tabılmadı."
+ ],
+ "Tanlangan sinf, fan, o‘qituvchi yoki vaqt mavjud emas.": [
+  "Выбранный класс, предмет, учитель или время не существуют.",
+  "The chosen class, subject, teacher or time does not exist.",
+  "Tańlanǵan klass, pán, muǵallim yamasa waqıt joq."
+ ],
+ "Tanlangan to‘garak rahbari mavjud emas yoki faol emas.": [
+  "Выбранный руководитель кружка не существует или неактивен.",
+  "The chosen club leader does not exist or is inactive.",
+  "Tańlanǵan úyirme basshısı joq yamasa aktiv emes."
+ ],
+ "Tanlangan yilda sizga berilgan e’tiroflar ko‘rsatiladi.": [
+  "Показываются признания, присвоенные вам в выбранном году.",
+  "Recognitions given to you in the chosen year are shown.",
+  "Tańlanǵan jılı sizge berilgen tanıwlar kórsetiledi."
+ ],
+ "Tanlangan o‘qituvchi topilmadi yoki faol emas.": [
+  "Выбранный учитель не найден или неактивен.",
+  "The chosen teacher was not found or is inactive.",
+  "Tańlanǵan muǵallim tabılmadı yamasa aktiv emes."
+ ],
+ "Tanlangan o‘quvchi bu sinfda o‘qimaydi.": [
+  "Выбранный ученик не учится в этом классе.",
+  "The chosen student is not in this class.",
+  "Tańlanǵan oqıwshı bul klasta oqımaydı."
+ ],
+ "Tanlanmagan": [
+  "Не выбрано",
+  "Not chosen",
+  "Tańlanbaǵan"
+ ],
+ "Tanlash": [
+  "Выбрать",
+  "Choose",
+  "Tańlaw"
+ ],
+ "Tanlov ma’lumotlarini tekshiring.": [
+  "Проверьте данные выбора.",
+  "Check the selection details.",
+  "Tańlaw maǵlıwmatların tekseriń."
+ ],
+ "Tanqidiy fikrlash": [
+  "Критическое мышление",
+  "Critical thinking",
+  "Kritikalıq pikirlew"
+ ],
+ "Tanqidiy, mantiqiy va ijodiy fikrlash.": [
+  "Критическое, логическое и творческое мышление.",
+  "Critical, logical and creative thinking.",
+  "Kritikalıq, logikalıq hám dóretiwshilik pikirlew."
+ ],
+ "Taqdirlash davri": [
+  "Период награждения",
+  "Award period",
+  "Sıylıqlaw dáwiri"
+ ],
+ "Taqdirlash ma’lumotlarini tekshiring.": [
+  "Проверьте данные награждения.",
+  "Check the award details.",
+  "Sıylıqlaw maǵlıwmatların tekseriń."
+ ],
+ "Taqdirlash sanasi": [
+  "Дата награждения",
+  "Award date",
+  "Sıylıqlaw sánesi"
+ ],
+ "Taqdirlash sanasi kelajakda bo‘lishi mumkin emas.": [
+  "Дата награждения не может быть в будущем.",
+  "The award date cannot be in the future.",
+  "Sıylıqlaw sánesi keleshekte bolıwı múmkin emes."
+ ],
+ "Taqdirlash saqlanmadi.": [
+  "Награждение не сохранено.",
+  "The award was not saved.",
+  "Sıylıqlaw saqlanbadı."
+ ],
+ "Tarbiya va odob": [
+  "Воспитание и поведение",
+  "Conduct and manners",
+  "Tárbiya hám ádep"
+ ],
+ "Tarix": [
+  "История",
+  "History",
+  "Tariyx"
+ ],
+ "Tarix saqlanishi uchun band sinfning yil yoki nomini o‘zgartirib bo‘lmaydi. Yangi o‘quv yili uchun yangi sinf yarating.": [
+  "Чтобы сохранить историю, нельзя менять год или название занятого класса. Создайте новый класс для нового учебного года.",
+  "To keep the history, a class in use cannot change its year or name. Create a new class for the new academic year.",
+  "Tariyx saqlanıwı ushın bánt klastıń jılın yamasa atın ózgertip bolmaydı. Jańa oqıw jılı ushın jańa klass jaratıń."
+ ],
+ "Tasdiqlagan:": [
+  "Утвердил:",
+  "Approved by:",
+  "Tastıyıqlaǵan:"
+ ],
+ "tasdiqlagan: {0}": [
+  "утвердил: {0}",
+  "approved by: {0}",
+  "tastıyıqlaǵan: {0}"
+ ],
+ "Tasdiqlagan: {chosenByName}": [
+  "Утвердил: {chosenByName}",
+  "Approved by: {chosenByName}",
+  "Tastıyıqlaǵan: {chosenByName}"
+ ],
+ "Tasdiqlangan": [
+  "Подтверждён",
+  "Verified",
+  "Tastıyıqlanǵan"
+ ],
+ "Tasdiqlangan ariza": [
+  "Одобренная заявка",
+  "Approved request",
+  "Tastıyıqlanǵan arza"
+ ],
+ "Tasdiqlangan sertifikat": [
+  "Подтверждённый сертификат",
+  "Verified certificate",
+  "Tastıyıqlanǵan sertifikat"
+ ],
+ "Tasdiqlangan sertifikat hali yo‘q.": [
+  "Подтверждённых сертификатов пока нет.",
+  "No verified certificates yet.",
+  "Tastıyıqlanǵan sertifikat ele joq."
+ ],
+ "Tasdiqlangan sertifikat: {0}{1}": [
+  "Подтверждённый сертификат: {0}{1}",
+  "Verified certificate: {0}{1}",
+  "Tastıyıqlanǵan sertifikat: {0}{1}"
+ ],
+ "Tasdiqlangan sertifikatlar": [
+  "Подтверждённые сертификаты",
+  "Verified certificates",
+  "Tastıyıqlanǵan sertifikatlar"
+ ],
+ "Tasdiqlangan XP": [
+  "Подтверждённые XP",
+  "Approved XP",
+  "Tastıyıqlanǵan XP"
+ ],
+ "Tasdiqlash": [
+  "Подтвердить",
+  "Approve",
+  "Tastıyıqlaw"
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "Dars vaqti yoki ustoz to‘qnashuvi": [
+  "Пересечение времени урока или учителя",
+  "Lesson time or teacher clash",
+  "Sabaq waqtı yamasa muǵallim soqlıǵısıwı"
+ ],
+ "Darsdagi faollik va mehnat uchun": [
+  "За активность и старание на уроке",
+  "For activity and effort in class",
+  "Sabaqtaǵı aktivlik hám miynet ushın"
+ ],
+ "Faol sinf biriktirilmagan": [
+  "Не зачислен в активный класс",
+  "Not assigned to an active class",
+  "Aktiv klass biriktirilmegen"
+ ],
+ "Ismi bir xil akkauntlar bor — qo‘lda tekshiring": [
+  "Есть учётные записи с одинаковыми именами — проверьте вручную",
+  "Some accounts share the same name — check them manually",
+  "Atı birdey akkauntlar bar — qolda tekseriń"
+ ],
+ "Kelajakdagi o‘rinbosarlik yaroqsiz — ustoz bo‘sh emas yoki fanga biriktirilmagan": [
+  "Будущая замена недействительна — учитель занят или не закреплён за предметом",
+  "A future substitution is invalid — the teacher is busy or not assigned to the subject",
+  "Keleshektegi orınbasarlıq jaramsız — muǵallim bos emes yamasa pánge biriktirilmegen"
+ ],
+ "Snapshot yaratildi.": [
+  "Снимок создан.",
+  "Snapshot created.",
+  "Snapshot jaratıldı."
+ ],
+ "O‘quvchi natijasi uchun ustoz XPsi:": [
+  "XP учителя за результат ученика:",
+  "Teacher XP for a student's result:",
+  "Oqıwshı nátiyjesi ushın muǵallim XP-ı:"
+ ],
+ "G‘olib keyingi oyda e’lon qilinadi": [
+  "Победитель будет объявлен в следующем месяце",
+  "The winner is announced next month",
+  "Jeńimpaz keyingi ayda járiyalanadı"
+ ]
+}

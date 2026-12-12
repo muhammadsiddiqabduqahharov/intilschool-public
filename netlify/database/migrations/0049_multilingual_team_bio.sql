@@ -1,0 +1,6 @@
+ALTER TABLE team_members ADD COLUMN IF NOT EXISTS bio_en text NOT NULL DEFAULT '';
+ALTER TABLE team_members ADD COLUMN IF NOT EXISTS bio_ru text NOT NULL DEFAULT '';
+ALTER TABLE team_members ADD COLUMN IF NOT EXISTS bio_kaa text NOT NULL DEFAULT '';
+ALTER TABLE team_members ADD COLUMN IF NOT EXISTS future_goals_en text NOT NULL DEFAULT '';
+ALTER TABLE team_members ADD COLUMN IF NOT EXISTS future_goals_ru text NOT NULL DEFAULT '';
+ALTER TABLE team_members ADD COLUMN IF NOT EXISTS future_goals_kaa text NOT NULL DEFAULT '';

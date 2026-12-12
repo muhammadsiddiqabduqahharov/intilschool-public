@@ -1,0 +1,1002 @@
+{
+ "Kuzatuvlar tarixi": [
+  "История наблюдений",
+  "Observation history",
+  "Baqlawlar tariyxı"
+ ],
+ "Kuzatuvni saqlash": [
+  "Сохранить наблюдение",
+  "Save observation",
+  "Baqlawdı saqlaw"
+ ],
+ "Kuchli parol taklif qilish": [
+  "Предложить надёжный пароль",
+  "Suggest a strong password",
+  "Kúshli parol usınıw"
+ ],
+ "Ko‘nikma": [
+  "Навык",
+  "Skill",
+  "Kónlikpe"
+ ],
+ "Ko‘nikma kuzatuvi": [
+  "Наблюдение навыка",
+  "Skill observation",
+  "Kónlikpe baqlawı"
+ ],
+ "Ko‘nikma profili": [
+  "Профиль навыков",
+  "Skill profile",
+  "Kónlikpe profili"
+ ],
+ "Ko‘nikma profiliga qo‘shmaslik": [
+  "Не добавлять в профиль навыков",
+  "Do not add to the skill profile",
+  "Kónlikpe profiline qospaw"
+ ],
+ "Ko‘nikma, daraja va kamida 10 belgili dalilni kiriting.": [
+  "Укажите навык, уровень и доказательство не менее 10 символов.",
+  "Enter the skill, level and at least 10 characters of evidence.",
+  "Kónlikpe, dáreje hám keminde 10 belgili dálildi kirgiziń."
+ ],
+ "Ko‘nikmalar va sertifikatlar": [
+  "Навыки и сертификаты",
+  "Skills and certificates",
+  "Kónlikpeler hám sertifikatlar"
+ ],
+ "Ko‘nikmalar va sertifikatlar bo‘limi uchun 0024 migratsiyasini qo‘llash kerak.": [
+  "Для раздела «Навыки и сертификаты» нужно применить миграцию 0024.",
+  "Migration 0024 must be applied for the Skills and certificates section.",
+  "Kónlikpeler hám sertifikatlar bólimi ushın 0024 migraciyasın qollanıw kerek."
+ ],
+ "Ko‘nikmalar xaritasi": [
+  "Карта навыков",
+  "Skill map",
+  "Kónlikpeler kartası"
+ ],
+ "Ko‘nikmalarni kuzatish": [
+  "Наблюдение навыков",
+  "Skill observation",
+  "Kónlikpelerdi baqlaw"
+ ],
+ "Ko‘nikmani tanlang.": [
+  "Выберите навык.",
+  "Choose a skill.",
+  "Kónlikpeni tańlań."
+ ],
+ "Ko‘nikmani ustoz yoki ma’muriyat tasdiqlaydi.": [
+  "Навык подтверждает учитель или администрация.",
+  "A teacher or management confirms the skill.",
+  "Kónlikpeni muǵallim yamasa basqarma tastıyıqlaydı."
+ ],
+ "Ko‘nikmani ustoz yordami bilan, tanish vaziyatda qo‘llaydi.": [
+  "Применяет навык с помощью учителя в знакомой ситуации.",
+  "Uses the skill with a teacher's help in a familiar situation.",
+  "Kónlikpeni muǵallim járdeminde, tanıs jaǵdayda qollanadı."
+ ],
+ "Ko‘rib chiqish": [
+  "Рассмотреть",
+  "Review",
+  "Kórip shıǵıw"
+ ],
+ "ko‘rib chiqishni kutmoqda": [
+  "ожидают рассмотрения",
+  "awaiting review",
+  "kórip shıǵıwdı kútpekte"
+ ],
+ "Ko‘rinish tartibi": [
+  "Порядок отображения",
+  "Display order",
+  "Kóriniw tártibi"
+ ],
+ "Ko‘rsatish": [
+  "Показать",
+  "Show",
+  "Kórsetiw"
+ ],
+ "Ko‘rsatkichlarni tekshiring.": [
+  "Проверьте показатели.",
+  "Check the figures.",
+  "Kórsetkishlerdi tekseriń."
+ ],
+ "Ko‘cha, uy, xonadon yoki o‘quv binosi": [
+  "Улица, дом, квартира или учебный корпус",
+  "Street, house, flat or school building",
+  "Kóshe, úy, xana yamasa oqıw imaratı"
+ ],
+ "Lavozim": [
+  "Должность",
+  "Position",
+  "Lawazım"
+ ],
+ "Lavozim yoki jamoadagi vazifasi": [
+  "Должность или роль в команде",
+  "Position or role in the team",
+  "Lawazım yamasa komandadaǵı wazıypası"
+ ],
+ "Lavozimni tanlang": [
+  "Выберите должность",
+  "Choose a position",
+  "Lawazımdı tańlań"
+ ],
+ "Liderlik va jamoa": [
+  "Лидерство и команда",
+  "Leadership and teamwork",
+  "Liderlik hám komanda"
+ ],
+ "Login": [
+  "Логин",
+  "Login",
+  "Login"
+ ],
+ "Login / kod": [
+  "Логин / код",
+  "Login / code",
+  "Login / kod"
+ ],
+ "Login orqali kiradi; ochiq registratsiya mavjud emas.": [
+  "Вход по логину; открытой регистрации нет.",
+  "Sign in with a login; there is no open registration.",
+  "Login arqalı kiredi; ashıq registraciya joq."
+ ],
+ "Login sahifasi": [
+  "Страница входа",
+  "Sign-in page",
+  "Login beti"
+ ],
+ "Login yoki parol noto‘g‘ri.": [
+  "Неверный логин или пароль.",
+  "Wrong login or password.",
+  "Login yamasa parol qáte."
+ ],
+ "Login yoki parol o‘zgargan. Qayta kiring.": [
+  "Логин или пароль изменились. Войдите снова.",
+  "Your login or password has changed. Sign in again.",
+  "Login yamasa parol ózgergen. Qayta kiriń."
+ ],
+ "Login:": [
+  "Логин:",
+  "Login:",
+  "Login:"
+ ],
+ "Loyiha yoki ish": [
+  "Проект или работа",
+  "Project or work",
+  "Joybar yamasa jumıs"
+ ],
+ "Loyiha yuritish": [
+  "Управление проектами",
+  "Project management",
+  "Joybar júrgiziw"
+ ],
+ "Ma’lumot saqlanmadi.": [
+  "Данные не сохранены.",
+  "The details were not saved.",
+  "Maǵlıwmat saqlanbadı."
+ ],
+ "Ma’lumot yuklanmadi.": [
+  "Данные не загрузились.",
+  "The data did not load.",
+  "Maǵlıwmat júklenbedi."
+ ],
+ "Ma’lumot yo‘qolishidan himoyalanish uchun ilk backupni yuklab oling.": [
+  "Скачайте первую резервную копию, чтобы защититься от потери данных.",
+  "Download the first backup to protect against data loss.",
+  "Maǵlıwmat joǵalıwınan qorǵanıw ushın birinshi backupti júklep alıń."
+ ],
+ "Ma’lumotlar bazasi avtomatik snapshotlari va operatsion JSON nusxalari.": [
+  "Автоматические снимки базы данных и операционные копии JSON.",
+  "Automatic database snapshots and operational JSON copies.",
+  "Maǵlıwmatlar bazası avtomat snapshotları hám operaciyalıq JSON nusqaları."
+ ],
+ "Ma’lumotlar saqlanmadi.": [
+  "Данные не сохранены.",
+  "The details were not saved.",
+  "Maǵlıwmatlar saqlanbadı."
+ ],
+ "Ma’lumotlar sifati": [
+  "Качество данных",
+  "Data quality",
+  "Maǵlıwmatlar sapası"
+ ],
+ "Ma’lumotlar va rasmlarni saqlaydigan parol bilan shifrlangan backup (.intil). Ochilgan hajmi 128 MB gacha; faylni xavfsiz joyda saqlang.": [
+  "Зашифрованная паролем резервная копия (.intil) с данными и изображениями. Размер после распаковки — до 128 МБ; храните файл в надёжном месте.",
+  "A password-encrypted backup (.intil) with data and images. Up to 128 MB unpacked; keep the file somewhere safe.",
+  "Maǵlıwmatlar hám súwretlerdi saqlaytuǵın parol menen shifrlanǵan backup (.intil). Ashılǵan kólemi 128 MB-qa shekem; fayldı qáwipsiz jerde saqlań."
+ ],
+ "Ma’lumotlar xavfsizligi": [
+  "Безопасность данных",
+  "Data security",
+  "Maǵlıwmatlar qáwipsizligi"
+ ],
+ "Ma’lumotlar yuklanmoqda…": [
+  "Загрузка данных…",
+  "Loading data…",
+  "Maǵlıwmatlar júklenip atır…"
+ ],
+ "Ma’lumotlar o‘zgardi. Oldindan ko‘rishni yangilang.": [
+  "Данные изменились. Обновите предпросмотр.",
+  "The data has changed. Refresh the preview.",
+  "Maǵlıwmatlar ózgerdi. Aldın ala kóriwdi jańalań."
+ ],
+ "Ma’lumotlaringiz xavfsiz. Texnik ishlar tugagach mavjud login va parolingiz bilan davom etasiz.": [
+  "Ваши данные в безопасности. После завершения технических работ продолжите с текущим логином и паролем.",
+  "Your data is safe. When maintenance is over, continue with your current login and password.",
+  "Maǵlıwmatlarıńız qáwipsiz. Texnikalıq jumıslar tawsılǵannan keyin bar login hám parolıńız benen dawam etesiz."
+ ],
+ "Ma’lumotlarni saqlash": [
+  "Сохранить данные",
+  "Save details",
+  "Maǵlıwmatlardı saqlaw"
+ ],
+ "Ma’lumotlarni tahrirlash": [
+  "Редактировать данные",
+  "Edit details",
+  "Maǵlıwmatlardı ózgertiw"
+ ],
+ "Ma’lumotlarni tekshiring.": [
+  "Проверьте данные.",
+  "Check the details.",
+  "Maǵlıwmatlardı tekseriń."
+ ],
+ "Ma’muriyat": [
+  "Администрация",
+  "Management",
+  "Basqarma"
+ ],
+ "Ma’muriyat kuzatuvi": [
+  "Контроль администрации",
+  "Management oversight",
+  "Basqarma qadaǵalawı"
+ ],
+ "Ma’muriyat ko‘rib chiqqach, natija shu ro‘yxatda ko‘rinadi.": [
+  "Результат появится в этом списке после рассмотрения администрацией.",
+  "The outcome appears in this list once management has reviewed it.",
+  "Basqarma kórip shıqqannan keyin nátiyje usı dizimde kórinedi."
+ ],
+ "Ma’muriyat tasdiqlagach XP qo‘shiladi va sertifikat o‘quvchi profilida ko‘rinadi.": [
+  "После подтверждения администрацией начисляется XP, и сертификат появляется в профиле ученика.",
+  "Once management approves it, XP is added and the certificate appears in the student's profile.",
+  "Basqarma tastıyıqlaǵannan keyin XP qosıladı hám sertifikat oqıwshı profilinde kórinedi."
+ ],
+ "Ma’muriyat uchun": [
+  "Для администрации",
+  "For management",
+  "Basqarma ushın"
+ ],
+ "Ma’muriyat xodimi uchun lavozim majburiy.": [
+  "Для сотрудника администрации должность обязательна.",
+  "A position is required for a management staff member.",
+  "Basqarma xızmetkeri ushın lawazım mindetli."
+ ],
+ "Ma’muriyat yutuqlarni qo‘shgach ular shu yerda ko‘rinadi.": [
+  "Достижения появятся здесь после того, как их добавит администрация.",
+  "Achievements appear here once management adds them.",
+  "Basqarma jetiskenliklerdi qosqannan keyin olar usı jerde kórinedi."
+ ],
+ "Ma’muriyatdagi aniq lavozimi": [
+  "Точная должность в администрации",
+  "Exact position in management",
+  "Basqarmadaǵı anıq lawazımı"
+ ],
+ "Ma’naviy-ma’rifiy ishlar bo‘yicha direktor o‘rinbosari": [
+  "Заместитель директора по духовно-просветительской работе",
+  "Deputy director for moral and cultural education",
+  "Ruwxıy-aǵartıwshılıq isler boyınsha direktor orınbasarı"
+ ],
+ "Maktab bosqichi — 1-o‘rin": [
+  "Школьный этап — 1-е место",
+  "School stage — 1st place",
+  "Mektep basqıshı — 1-orın"
+ ],
+ "Maktab bosqichi — 2-o‘rin": [
+  "Школьный этап — 2-е место",
+  "School stage — 2nd place",
+  "Mektep basqıshı — 2-orın"
+ ],
+ "Maktab bosqichi — 3-o‘rin": [
+  "Школьный этап — 3-е место",
+  "School stage — 3rd place",
+  "Mektep basqıshı — 3-orın"
+ ],
+ "Maktab bo‘yicha ko‘pi bilan {CONDUCT_SCHOOL_LIMIT} ta o‘quvchi tanlanadi.": [
+  "По школе выбирается не более {CONDUCT_SCHOOL_LIMIT} учеников.",
+  "At most {CONDUCT_SCHOOL_LIMIT} students are chosen across the school.",
+  "Mektep boyınsha kóbi menen {CONDUCT_SCHOOL_LIMIT} oqıwshı tańlanadı."
+ ],
+ "Maktab bo‘yicha nominatsiyani faqat administrator tayinlagan mas’ul shaxslar belgilaydi.": [
+  "Школьную номинацию отмечают только ответственные лица, назначенные администратором.",
+  "Only people the administrator appoints mark the school-wide nomination.",
+  "Mektep boyınsha nominaciyanı tek administrator tayınlaǵan juwapker shaxslar belgileydi."
+ ],
+ "Maktab bo‘yicha TOP-{CONDUCT_SCHOOL_LIMIT}": [
+  "ТОП-{CONDUCT_SCHOOL_LIMIT} школы",
+  "School TOP-{CONDUCT_SCHOOL_LIMIT}",
+  "Mektep boyınsha TOP-{CONDUCT_SCHOOL_LIMIT}"
+ ],
+ "Maktab bo‘yicha TOP-{CONDUCT_SCHOOL_LIMIT} · {periodLabel}": [
+  "ТОП-{CONDUCT_SCHOOL_LIMIT} школы · {periodLabel}",
+  "School TOP-{CONDUCT_SCHOOL_LIMIT} · {periodLabel}",
+  "Mektep boyınsha TOP-{CONDUCT_SCHOOL_LIMIT} · {periodLabel}"
+ ],
+ "Maktab hayoti, o‘quvchilar yutuqlari, ustozlar tajribasi va oy qahramonlari haqidagi video va audio epizodlar.": [
+  "Видео- и аудиовыпуски о жизни школы, достижениях учеников, опыте учителей и героях месяца.",
+  "Video and audio episodes about school life, student achievements, teachers' experience and the heroes of the month.",
+  "Mektep turmısı, oqıwshılar jetiskenlikleri, muǵallimler tájiriybesi hám ay qaharmanları haqqındaǵı video hám audio epizodlar."
+ ],
+ "Maktab kundaligi": [
+  "Школьный дневник",
+  "School diary",
+  "Mektep kúndeligi"
+ ],
+ "Maktab ma’lumotlari": [
+  "Данные школы",
+  "School details",
+  "Mektep maǵlıwmatları"
+ ],
+ "Maktab ma’lumotlari saqlandi.": [
+  "Данные школы сохранены.",
+  "School details saved.",
+  "Mektep maǵlıwmatları saqlandı."
+ ],
+ "Maktab ma’lumotlari topilmadi.": [
+  "Данные школы не найдены.",
+  "School details not found.",
+  "Mektep maǵlıwmatları tabılmadı."
+ ],
+ "Maktab ma’lumotlari yangilandi": [
+  "Данные школы обновлены",
+  "School details updated",
+  "Mektep maǵlıwmatları jańalandı"
+ ],
+ "Maktab ma’lumotlari yuklanmadi": [
+  "Данные школы не загрузились",
+  "School details did not load",
+  "Mektep maǵlıwmatları júklenbedi"
+ ],
+ "Maktab ma’lumotlarini tekshiring.": [
+  "Проверьте данные школы.",
+  "Check the school details.",
+  "Mektep maǵlıwmatların tekseriń."
+ ],
+ "Maktab ma’muriyati": [
+  "Администрация школы",
+  "School management",
+  "Mektep basqarması"
+ ],
+ "Maktab qo‘ng‘iroqlar va katta tanaffus jadvali": [
+  "Расписание школьных звонков и большой перемены",
+  "School bell and long break schedule",
+  "Mektep qońıraqları hám úlken tánepis kestesi"
+ ],
+ "Maktab qo‘ng‘iroqlar va tanaffuslar jadvali": [
+  "Расписание школьных звонков и перемен",
+  "School bell and break schedule",
+  "Mektep qońıraqları hám tánepisler kestesi"
+ ],
+ "Maktab sozlamalarida shanba kuni dars o‘chirilgan.": [
+  "В настройках школы уроки в субботу отключены.",
+  "Saturday lessons are turned off in the school settings.",
+  "Mektep sazlamalarında shembi kúni sabaq óshirilgen."
+ ],
+ "Maktab sozlamalarida shanba kuni mashg‘ulot o‘chirilgan.": [
+  "В настройках школы занятия в субботу отключены.",
+  "Saturday sessions are turned off in the school settings.",
+  "Mektep sazlamalarında shembi kúni sabaq óshirilgen."
+ ],
+ "Maktab taraqqiyoti uchun bir maqsad yo‘lida ishlayotgan jamoamiz bilan tanishing.": [
+  "Познакомьтесь с нашей командой, работающей ради развития школы.",
+  "Meet the team working together for the school's development.",
+  "Mektep rawajlanıwı ushın bir maqset jolında islep atırǵan komandamız benen tanısıń."
+ ],
+ "Maktab to‘garaklari, olimpiada to‘garaklari va sport mashg‘ulotlarining ustozlar hamda kunlar bo‘yicha yagona jadvali.": [
+  "Единое расписание школьных кружков, олимпиадных кружков и спортивных занятий по учителям и дням.",
+  "One timetable of school clubs, olympiad clubs and sports sessions by teacher and day.",
+  "Mektep úyirmeleri, olimpiada úyirmeleri hám sport sabaqlarınıń muǵallimler hám kúnler boyınsha birden-bir kestesi."
+ ],
+ "Maktab yangiliklari va muhim e’lonlar": [
+  "Школьные новости и важные объявления",
+  "School news and important announcements",
+  "Mektep jańalıqları hám áhmiyetli daǵazalar"
+ ],
+ "Maktab yangiliklari, muhim e’lonlar, tadbirlar va o‘quvchilar yutuqlari bir joyda.": [
+  "Школьные новости, важные объявления, мероприятия и достижения учеников в одном месте.",
+  "School news, important announcements, events and student achievements in one place.",
+  "Mektep jańalıqları, áhmiyetli daǵazalar, ilajlar hám oqıwshılar jetiskenlikleri bir jerde."
+ ],
+ "Maktab, foydalanuvchilar, sinf, fan va dars jadvali ma’lumotlari arxivi.": [
+  "Архив данных школы, пользователей, классов, предметов и расписания.",
+  "Archive of school, user, class, subject and timetable data.",
+  "Mektep, paydalanıwshılar, klass, pán hám sabaq kestesi maǵlıwmatları arxivi."
+ ],
+ "Maktabning eng odobli o‘quvchilari": [
+  "Самые воспитанные ученики школы",
+  "The school's best-behaved students",
+  "Mekteptiń eń ádepli oqıwshıları"
+ ],
+ "Maktabning to‘liq nomi": [
+  "Полное название школы",
+  "Full school name",
+  "Mekteptiń tolıq atı"
+ ],
+ "Malaka oshirish kursi": [
+  "Курс повышения квалификации",
+  "Professional development course",
+  "Qánigelik jetilistiriw kursı"
+ ],
+ "Malaka toifasi (attestatsiya)": [
+  "Квалификационная категория (аттестация)",
+  "Qualification category (attestation)",
+  "Qánigelik kategoriyası (attestaciya)"
+ ],
+ "Manba": [
+  "Источник",
+  "Source",
+  "Derek"
+ ],
+ "Mantiqiy fikrlash": [
+  "Логическое мышление",
+  "Logical thinking",
+  "Logikalıq pikirlew"
+ ],
+ "Manual snapshot uchun NETLIFY_API_TOKEN sozlanmagan. Operatsion JSON eksportdan foydalaning yoki provider backup rejasini alohida yoqing.": [
+  "Для ручного снимка не настроен NETLIFY_API_TOKEN. Используйте операционный JSON-экспорт или отдельно включите план резервного копирования у провайдера.",
+  "NETLIFY_API_TOKEN is not configured for a manual snapshot. Use the operational JSON export or turn on the provider's backup plan separately.",
+  "Qolda snapshot ushın NETLIFY_API_TOKEN sazlanbaǵan. Operaciyalıq JSON eksportınan paydalanıń yamasa provayder backup rejesin bólek qosıń."
+ ],
+ "Manzil": [
+  "Адрес",
+  "Address",
+  "Mánzil"
+ ],
+ "Manzil {address} belgidan oshmasin.": [
+  "Адрес не должен превышать {address} символов.",
+  "The address must not exceed {address} characters.",
+  "Mánzil {address} belgiden aspasın."
+ ],
+ "Manzil:": [
+  "Адрес:",
+  "Address:",
+  "Mánzil:"
+ ],
+ "Maqsadga mos, aniq matn yozadi.": [
+  "Пишет чёткий текст, соответствующий цели.",
+  "Writes clear text that fits its purpose.",
+  "Maqsetke sáykes, anıq tekst jazadı."
+ ],
+ "Markaz — kuzatilmagan, tashqi chiziq — 5-daraja (namunaviy).": [
+  "Центр — не наблюдалось, внешняя линия — уровень 5 (образцовый).",
+  "Centre — not observed; outer line — level 5 (exemplary).",
+  "Oray — baqlanbaǵan, sırtqı sızıq — 5-dáreje (úlgili)."
+ ],
+ "Mas’ul ustoz ma’lumotlari o‘zgargan.": [
+  "Данные ответственного учителя изменились.",
+  "The responsible teacher's details have changed.",
+  "Juwapker muǵallim maǵlıwmatları ózgergen."
+ ],
+ "Mas’ul ustozlar (2 tagacha)": [
+  "Ответственные учителя (до 2)",
+  "Responsible teachers (up to 2)",
+  "Juwapker muǵallimler (2-ge shekem)"
+ ],
+ "Mas’ul ustozni tanlang.": [
+  "Выберите ответственного учителя.",
+  "Choose the responsible teacher.",
+  "Juwapker muǵallimdi tańlań."
+ ],
+ "Mas’ul shaxs tayinlandi.": [
+  "Ответственное лицо назначено.",
+  "Responsible person appointed.",
+  "Juwapker shaxs tayınlandı."
+ ],
+ "Mas’ul shaxs va sinfni tanlang.": [
+  "Выберите ответственное лицо и класс.",
+  "Choose the responsible person and the class.",
+  "Juwapker shaxs hám klastı tańlań."
+ ],
+ "Mas’ul shaxslar": [
+  "Ответственные лица",
+  "Responsible people",
+  "Juwapker shaxslar"
+ ],
+ "Mas’uliyat": [
+  "Ответственность",
+  "Responsibility",
+  "Juwapkershilik"
+ ],
+ "Masala yechish": [
+  "Решение задач",
+  "Problem solving",
+  "Másele sheshiw"
+ ],
+ "Masalan: 1-son. Maktab hayoti va yutuqlar": [
+  "Например: Выпуск 1. Жизнь и достижения школы",
+  "E.g. Episode 1. School life and achievements",
+  "Mısalı: 1-san. Mektep turmısı hám jetiskenlikler"
+ ],
+ "Masalan: ABDUQAHHAROV": [
+  "Например: ABDUQAHHAROV",
+  "E.g. ABDUQAHHAROV",
+  "Mısalı: ABDUQAHHAROV"
+ ],
+ "Masalan: Aziza Karimova": [
+  "Например: Азиза Каримова",
+  "E.g. Aziza Karimova",
+  "Mısalı: Aziza Karimova"
+ ],
+ "Masalan: B2, 7.5, 1-o‘rin": [
+  "Например: B2, 7.5, 1-е место",
+  "E.g. B2, 7.5, 1st place",
+  "Mısalı: B2, 7.5, 1-orın"
+ ],
+ "Masalan: British Council": [
+  "Например: British Council",
+  "E.g. British Council",
+  "Mısalı: British Council"
+ ],
+ "Masalan: C1 daraja — tavsiyadan yuqori natija": [
+  "Например: уровень C1 — результат выше рекомендации",
+  "E.g. level C1 — a result above the suggestion",
+  "Mısalı: C1 dáreje — usınıstan joqarı nátiyje"
+ ],
+ "Masalan: ELMUROD O'G'LI": [
+  "Например: ELMUROD O'G'LI",
+  "E.g. ELMUROD O'G'LI",
+  "Mısalı: ELMUROD O'G'LI"
+ ],
+ "Masalan: fan olimpiadasi viloyat bosqichi — tavsiyadan yuqori": [
+  "Например: областной этап олимпиады — выше рекомендации",
+  "E.g. regional stage of the olympiad — above the suggestion",
+  "Mısalı: pán olimpiadasınıń wálayat basqıshı — usınıstan joqarı"
+ ],
+ "Masalan: hujjat haqiqiy emasligi aniqlandi": [
+  "Например: выяснилось, что документ не подлинный",
+  "E.g. the document turned out not to be genuine",
+  "Mısalı: hújjettiń haqıyqıy emesligi anıqlandı"
+ ],
+ "Masalan: kattalarga hurmatli, sinfdoshlariga doim yordam beradi…": [
+  "Например: уважает старших, всегда помогает одноклассникам…",
+  "E.g. respectful to adults and always helps classmates…",
+  "Mısalı: úlkenlerge húrmetli, klaslaslarına udayı járdem beredi…"
+ ],
+ "Masalan: Loyiha rahbari": [
+  "Например: Руководитель проекта",
+  "E.g. Project lead",
+  "Mısalı: Joybar basshısı"
+ ],
+ "Masalan: Maktab tadbiridagi faolligi uchun": [
+  "Например: За активность на школьном мероприятии",
+  "E.g. For taking an active part in a school event",
+  "Mısalı: Mektep ilajındaǵı aktivligi ushın"
+ ],
+ "Masalan: MUHAMMADSIDDIQ": [
+  "Например: MUHAMMADSIDDIQ",
+  "E.g. MUHAMMADSIDDIQ",
+  "Mısalı: MUHAMMADSIDDIQ"
+ ],
+ "Masalan: natija bekor qilingani haqida tuman bo‘limi xati": [
+  "Например: письмо районного отдела об отмене результата",
+  "E.g. a letter from the district department cancelling the result",
+  "Mısalı: nátiyje biykar etilgeni haqqında rayon bóliminiń xatı"
+ ],
+ "Masalan: Olimpiada 1-o‘rin g‘olibi": [
+  "Например: Победитель олимпиады, 1-е место",
+  "E.g. Olympiad winner, 1st place",
+  "Mısalı: Olimpiada 1-orın jeńimpazı"
+ ],
+ "Masalan: Olimpiada, IT, Sport": [
+  "Например: Олимпиада, ИТ, Спорт",
+  "E.g. Olympiad, IT, Sport",
+  "Mısalı: Olimpiada, IT, Sport"
+ ],
+ "Masalan: Robototexnika va dasturlash": [
+  "Например: Робототехника и программирование",
+  "E.g. Robotics and programming",
+  "Mısalı: Robototexnika hám baǵdarlamalaw"
+ ],
+ "Masalan: sinf loyihasida jamoani boshqardi, vazifalarni taqsimladi va taqdimotni muddatida topshirdi.": [
+  "Например: руководил командой в классном проекте, распределил задачи и сдал презентацию вовремя.",
+  "E.g. led the team in a class project, shared out the tasks and handed in the presentation on time.",
+  "Mısalı: klass joybarında komandanı basqardı, wazıypalardı bólistirdi hám tanıstırıwdı óz waqtında tapsırdı."
+ ],
+ "Masalan: Tug‘ilgan sana noto‘g‘ri": [
+  "Например: Неверная дата рождения",
+  "E.g. Wrong date of birth",
+  "Mısalı: Tuwılǵan sáne qáte"
+ ],
+ "Masalan: Viloyat olimpiadasi": [
+  "Например: Областная олимпиада",
+  "E.g. Regional olympiad",
+  "Mısalı: Wálayat olimpiadası"
+ ],
+ "Masalan: Yangi o‘quv yili boshlandi": [
+  "Например: Начался новый учебный год",
+  "E.g. The new academic year has begun",
+  "Mısalı: Jańa oqıw jılı baslandı"
+ ],
+ "Matematika": [
+  "Математика",
+  "Mathematics",
+  "Matematika"
+ ],
+ "Mashg‘ulot va ustozlar jadvali": [
+  "Расписание занятий и учителей",
+  "Session and teacher timetable",
+  "Sabaq hám muǵallimler kestesi"
+ ],
+ "Media kontent boshqaruvi": [
+  "Управление медиаконтентом",
+  "Media content management",
+  "Media kontent basqarıwı"
+ ],
+ "Mehmon": [
+  "Гость",
+  "Guest",
+  "Miyman"
+ ],
+ "Mehmon:": [
+  "Гость:",
+  "Guest:",
+  "Miyman:"
+ ],
+ "Mehmon: {guestName}": [
+  "Гость: {guestName}",
+  "Guest: {guestName}",
+  "Miyman: {guestName}"
+ ],
+ "Men haqimda": [
+  "Обо мне",
+  "About me",
+  "Men haqqımda"
+ ],
+ "Mening darslarim": [
+  "Мои уроки",
+  "My lessons",
+  "Meniń sabaqlarım"
+ ],
+ "Mening e’tiroflarim": [
+  "Мои признания",
+  "My recognitions",
+  "Meniń tanıwlarım"
+ ],
+ "Mening ko‘nikmalarim": [
+  "Мои навыки",
+  "My skills",
+  "Meniń kónlikpelerim"
+ ],
+ "Mening sertifikatlarim": [
+  "Мои сертификаты",
+  "My certificates",
+  "Meniń sertifikatlarım"
+ ],
+ "Metodik qo‘llanma yoki ilmiy maqola": [
+  "Методическое пособие или научная статья",
+  "Teaching guide or research article",
+  "Metodikalıq qollanba yamasa ilimiy maqala"
+ ],
+ "MFA holati yuklanmadi.": [
+  "Состояние MFA не загрузилось.",
+  "MFA status did not load.",
+  "MFA jaǵdayı júklenbedi."
+ ],
+ "MFA holati o‘zgardi.": [
+  "Состояние MFA изменилось.",
+  "MFA status has changed.",
+  "MFA jaǵdayı ózgerdi."
+ ],
+ "MFA sozlanmadi.": [
+  "MFA не настроена.",
+  "MFA was not set up.",
+  "MFA sazlanbadı."
+ ],
+ "Milliy sertifikat — A/A+": [
+  "Национальный сертификат — A/A+",
+  "National certificate — A/A+",
+  "Milliy sertifikat — A/A+"
+ ],
+ "Milliy sertifikat — B": [
+  "Национальный сертификат — B",
+  "National certificate — B",
+  "Milliy sertifikat — B"
+ ],
+ "Milliy sertifikat — C": [
+  "Национальный сертификат — C",
+  "National certificate — C",
+  "Milliy sertifikat — C"
+ ],
+ "Milliy sertifikat (fan)": [
+  "Национальный сертификат (предмет)",
+  "National certificate (subject)",
+  "Milliy sertifikat (pán)"
+ ],
+ "Milliy sertifikat (til)": [
+  "Национальный сертификат (язык)",
+  "National certificate (language)",
+  "Milliy sertifikat (til)"
+ ],
+ "Mos to‘garak yoki ustoz topilmadi": [
+  "Подходящий кружок или учитель не найден",
+  "No matching club or teacher",
+  "Sáykes úyirme yamasa muǵallim tabılmadı"
+ ],
+ "Mos o‘quvchi topilmadi.": [
+  "Подходящий ученик не найден.",
+  "No matching student.",
+  "Sáykes oqıwshı tabılmadı."
+ ],
+ "Muddati tugagan": [
+  "Срок истёк",
+  "Expired",
+  "Múddeti ótken"
+ ],
+ "Muddati tugayapti": [
+  "Срок истекает",
+  "Expiring",
+  "Múddeti tawsılıp atır"
+ ],
+ "Muddati tugayotgan sertifikatlar": [
+  "Сертификаты с истекающим сроком",
+  "Certificates expiring soon",
+  "Múddeti tawsılıp atırǵan sertifikatlar"
+ ],
+ "Muddati yaqin": [
+  "Скоро истекает",
+  "Expiring soon",
+  "Múddeti jaqın"
+ ],
+ "Muddati: {date}": [
+  "Срок: {date}",
+  "Expires: {date}",
+  "Múddeti: {date}"
+ ],
+ "Muddatsiz": [
+  "Бессрочно",
+  "No expiry",
+  "Múddetsiz"
+ ],
+ "Muhim": [
+  "Важно",
+  "Important",
+  "Áhmiyetli"
+ ],
+ "Muhim ogohlantirish yo‘q": [
+  "Важных предупреждений нет",
+  "No important warnings",
+  "Áhmiyetli eskertiw joq"
+ ],
+ "Muhim yangilik": [
+  "Важная новость",
+  "Important news",
+  "Áhmiyetli jańalıq"
+ ],
+ "Mukofot turi": [
+  "Тип награды",
+  "Reward type",
+  "Sıylıq túri"
+ ],
+ "Mukofot XP berish": [
+  "Начислить наградные XP",
+  "Give reward XP",
+  "Sıylıq XP beriw"
+ ],
+ "Muloqot": [
+  "Общение",
+  "Communication",
+  "Baylanıs"
+ ],
+ "Munozara": [
+  "Дебаты",
+  "Debate",
+  "Pikirtalas"
+ ],
+ "Muqova preview": [
+  "Предпросмотр обложки",
+  "Cover preview",
+  "Muqaba preview"
+ ],
+ "Muqova rasmi": [
+  "Изображение обложки",
+  "Cover image",
+  "Muqaba súwreti"
+ ],
+ "Muqova rasmi (Kompyuteringizdan yuklang)": [
+  "Изображение обложки (загрузите с компьютера)",
+  "Cover image (upload from your computer)",
+  "Muqaba súwreti (kompyuterińizden júkleń)"
+ ],
+ "Muqova rasmi formati noto‘g‘ri.": [
+  "Неверный формат изображения обложки.",
+  "Invalid cover image format.",
+  "Muqaba súwreti formatı qáte."
+ ],
+ "Murakkab, notanish vazifalarda qo‘llaydi va boshqalarga tushuntira oladi.": [
+  "Применяет в сложных и незнакомых задачах и может объяснить другим.",
+  "Uses it in complex, unfamiliar tasks and can explain it to others.",
+  "Quramalı, tanıs emes wazıypalarda qollanadı hám basqalarǵa túsindire aladı."
+ ],
+ "Murojaat dalili": [
+  "Доказательство обращения",
+  "Request evidence",
+  "Múráját dálili"
+ ],
+ "Murojaat turi": [
+  "Тип обращения",
+  "Request type",
+  "Múráját túri"
+ ],
+ "Murojaatlar": [
+  "Обращения",
+  "Requests",
+  "Múrájátlar"
+ ],
+ "Musobaqa yoki tanlov": [
+  "Соревнование или конкурс",
+  "Competition or contest",
+  "Jarıs yamasa tańlaw"
+ ],
+ "Musobaqalarda qatnashadi va natija ko‘rsatadi.": [
+  "Участвует в соревнованиях и показывает результаты.",
+  "Takes part in competitions and gets results.",
+  "Jarıslarda qatnasadı hám nátiyje kórsetedi."
+ ],
+ "Muvaffaqiyatli": [
+  "Успешно",
+  "Successful",
+  "Tabıslı"
+ ],
+ "Natija sanasi": [
+  "Дата результата",
+  "Result date",
+  "Nátiyje sánesi"
+ ],
+ "Natija yoki daraja": [
+  "Результат или уровень",
+  "Result or level",
+  "Nátiyje yamasa dáreje"
+ ],
+ "Natija:": [
+  "Результат:",
+  "Result:",
+  "Nátiyje:"
+ ],
+ "Natijani aniq va asosli bayon qiladi.": [
+  "Излагает результат чётко и обоснованно.",
+  "States the result clearly and with reasons.",
+  "Nátiyjeni anıq hám tiykarlı bayan etedi."
+ ],
+ "Nazorat va arxiv": [
+  "Контроль и архив",
+  "Oversight and archive",
+  "Qadaǵalaw hám arxiv"
+ ],
+ "Nashr yoki jurnal nomi": [
+  "Название издания или журнала",
+  "Publication or journal name",
+  "Baspa yamasa jurnal atı"
+ ],
+ "Netlify Database avtomatik snapshotlari yoqilgan.": [
+  "Автоматические снимки Netlify Database включены.",
+  "Netlify Database automatic snapshots are on.",
+  "Netlify Database avtomat snapshotları qosılǵan."
+ ],
+ "Nima uchun?": [
+  "За что?",
+  "What for?",
+  "Ne ushın?"
+ ],
+ "Nofaol": [
+  "Неактивный",
+  "Inactive",
+  "Aktiv emes"
+ ],
+ "Nofaol akkaunt": [
+  "Неактивная учётная запись",
+  "Inactive account",
+  "Aktiv emes akkaunt"
+ ],
+ "Nofaol ustoz": [
+  "Неактивный учитель",
+  "Inactive teacher",
+  "Aktiv emes muǵallim"
+ ],
+ "Noma’lum qurilma": [
+  "Неизвестное устройство",
+  "Unknown device",
+  "Belgisiz qurılma"
+ ],
+ "noma’lum tizim": [
+  "неизвестная система",
+  "unknown system",
+  "belgisiz sistema"
+ ],
+ "Nomi": [
+  "Название",
+  "Name",
+  "Atı"
+ ],
+ "Nominatsiya": [
+  "Номинация",
+  "Nomination",
+  "Nominaciya"
+ ],
+ "Nominatsiya davri": [
+  "Период номинации",
+  "Nomination period",
+  "Nominaciya dáwiri"
+ ],
+ "Nominatsiya ma’lumotlarini tekshiring.": [
+  "Проверьте данные номинации.",
+  "Check the nomination details.",
+  "Nominaciya maǵlıwmatların tekseriń."
+ ],
+ "Nominatsiya nomi, fan va berilgan oy bilan doimiy tarix": [
+  "Постоянная история с названием номинации, предметом и месяцем",
+  "A permanent history with the nomination name, subject and month",
+  "Nominaciya atı, pán hám berilgen ay menen turaqlı tariyx"
+ ],
+ "Nominatsiya saqlandi.": [
+  "Номинация сохранена.",
+  "Nomination saved.",
+  "Nominaciya saqlandı."
+ ],
+ "Nominatsiya saqlanmadi.": [
+  "Номинация не сохранена.",
+  "The nomination was not saved.",
+  "Nominaciya saqlanbadı."
+ ],
+ "Nominatsiya yuklanmadi": [
+  "Номинация не загрузилась",
+  "The nomination did not load",
+  "Nominaciya júklenbedi"
+ ],
+ "Nominatsiyani belgilash huquqi berilgan xodimlar. Tayinlashni administrator boshqaradi.": [
+  "Сотрудники с правом отмечать номинацию. Назначением управляет администратор.",
+  "Staff allowed to mark the nomination. The administrator manages the appointments.",
+  "Nominaciyanı belgilew huqıǵı berilgen xızmetkerler. Tayınlawdı administrator basqaradı."
+ ],
+ "Nostandart masalaga yechim yo‘lini topadi.": [
+  "Находит путь решения нестандартной задачи.",
+  "Finds a way to solve a non-standard problem.",
+  "Standart emes máselege sheshim jolın tabadı."
+ ],
+ "Nusxa": [
+  "Копия",
+  "Copy",
+  "Nusqa"
+ ],
+ "Nusxa yuklanmadi.": [
+  "Копия не загрузилась.",
+  "The copy did not load.",
+  "Nusqa júklenbedi."
+ ],
+ "Nusxa yuklanmoqda…": [
+  "Загрузка копии…",
+  "Loading the copy…",
+  "Nusqa júklenip atır…"
+ ],
+ "Nusxalandi.": [
+  "Скопировано.",
+  "Copied.",
+  "Kóshirildi."
+ ],
+ "Nusxalash": [
+  "Скопировать",
+  "Copy",
+  "Kóshiriw"
+ ],
+ "Nusxasi (rasm)": [
+  "Копия (изображение)",
+  "Copy (image)",
+  "Nusqası (súwret)"
+ ],
+ "Nutq va taqdimot": [
+  "Речь и презентация",
+  "Speaking and presenting",
+  "Sóylew hám tanıstırıw"
+ ],
+ "Nutq, taqdimot, munozara va yozma muloqot.": [
+  "Речь, презентация, дебаты и письменное общение.",
+  "Speaking, presenting, debate and written communication.",
+  "Sóylew, tanıstırıw, pikirtalas hám jazba baylanıs."
+ ]
+}

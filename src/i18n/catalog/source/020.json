@@ -1,0 +1,3 @@
+{
+ "Linux serverda uni /etc/intilschool/env fayliga yozib, xizmatni qayta ishga tushiring (Netlify’da — Environment Variables ichiga kiritib, qayta deploy qiling).": ["На Linux-сервере добавьте его в файл /etc/intilschool/env и перезапустите службу (на Netlify — в Environment Variables и заново разверните сайт).", "On a Linux server, add it to /etc/intilschool/env and restart the service (on Netlify, add it under Environment Variables and redeploy).", "Linux serverde onı /etc/intilschool/env faylına jazıp, xızmetti qayta iske túsiriń (Netlify’de — Environment Variables ishine kiritip, qayta deploy etiń)."]
+}

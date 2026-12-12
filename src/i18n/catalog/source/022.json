@@ -1,0 +1,17 @@
+{
+ "Admin kiritgan sertifikat darhol tasdiqlanadi.": [
+  "Сертификат, внесённый администратором, подтверждается сразу.",
+  "A certificate entered by an admin is approved immediately.",
+  "Admin kirgizgen sertifikat birden tastıyıqlanadı."
+ ],
+ "Admin nusxani tekshirib tasdiqlagach, sertifikat profilingizda ko‘rinadi.": [
+  "После проверки и подтверждения администратором сертификат появится в вашем профиле.",
+  "Once an admin checks and approves the copy, the certificate appears on your profile.",
+  "Admin nusqanı tekserip tastıyıqlaǵannan keyin, sertifikat profilińizde kórinedi."
+ ],
+ "Sertifikat tekshiruvga yuborildi.": [
+  "Сертификат отправлен на проверку.",
+  "The certificate has been submitted for review.",
+  "Sertifikat tekseriwge jiberildi."
+ ]
+}

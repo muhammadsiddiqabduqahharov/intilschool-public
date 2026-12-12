@@ -1,0 +1,67 @@
+{
+ "400–1600, 10 ga karrali son kiriting.": [
+  "Введите число от 400 до 1600, кратное 10.",
+  "Enter a number from 400 to 1600, a multiple of 10.",
+  "400–1600 aralıǵında, 10 ǵa eselik san kiritiń."
+ ],
+ "Bu daraja uchun XP berilmaydi.": [
+  "За этот уровень XP не начисляется.",
+  "This level earns no XP.",
+  "Bul dáreje ushın XP berilmeydi."
+ ],
+ "darajaga qarab": [
+  "по уровню",
+  "by level",
+  "dárejege qarap"
+ ],
+ "Darajani ro‘yxatdan tanlang.": [
+  "Выберите уровень из списка.",
+  "Choose the level from the list.",
+  "Dárejeni dizimnen tańlań."
+ ],
+ "Darajani tanlang…": [
+  "Выберите уровень…",
+  "Choose the level…",
+  "Dárejeni tańlań…"
+ ],
+ "Fanni tanlang…": [
+  "Выберите предмет…",
+  "Choose the subject…",
+  "Pándi tańlań…"
+ ],
+ "IELTS natijasini 1.0–9.0 oralig‘ida, 0.5 qadam bilan kiriting (masalan: 6.5).": [
+  "Введите результат IELTS от 1.0 до 9.0 с шагом 0.5 (например: 6.5).",
+  "Enter the IELTS result from 1.0 to 9.0 in steps of 0.5 (for example: 6.5).",
+  "IELTS nátiyjesin 1.0–9.0 aralıǵında, 0.5 qádem menen kiritiń (mısalı: 6.5)."
+ ],
+ "Milliy sertifikat qaysi fandan ekanini tanlang.": [
+  "Выберите, по какому предмету национальный сертификат.",
+  "Choose the subject of the national certificate.",
+  "Milliy sertifikat qaysı pánnen ekenin tańlań."
+ ],
+ "Natija yoki darajani ro‘yxatdan tanlang.": [
+  "Выберите результат или уровень из списка.",
+  "Choose the result or level from the list.",
+  "Nátiyje yamasa dárejeni dizimnen tańlań."
+ ],
+ "SAT bali (400–1600)": [
+  "Балл SAT (400–1600)",
+  "SAT score (400–1600)",
+  "SAT ballı (400–1600)"
+ ],
+ "SAT natijasini 400–1600 oralig‘ida, 10 ga karrali qilib kiriting (masalan: 1450).": [
+  "Введите результат SAT от 400 до 1600, кратный 10 (например: 1450).",
+  "Enter the SAT score from 400 to 1600, a multiple of 10 (for example: 1450).",
+  "SAT nátiyjesin 400–1600 aralıǵında, 10 ǵa eselik etip kiritiń (mısalı: 1450)."
+ ],
+ "XP jadvali:": [
+  "Шкала XP:",
+  "XP scale:",
+  "XP kestesi:"
+ ],
+ "Shu daraja uchun: +{xp} XP": [
+  "За этот уровень: +{xp} XP",
+  "For this level: +{xp} XP",
+  "Usı dáreje ushın: +{xp} XP"
+ ]
+}

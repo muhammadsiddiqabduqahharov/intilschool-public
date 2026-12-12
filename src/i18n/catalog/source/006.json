@@ -1,0 +1,1002 @@
+{
+ "Oddiy vazifalarda mustaqil, murakkabida yo‘l-yo‘riq kerak.": [
+  "В простых задачах самостоятелен, в сложных нужна помощь.",
+  "Independent in simple tasks; needs guidance in harder ones.",
+  "Ápiwayı wazıypalarda óz betinshe, quramalısında jol-joba kerek."
+ ],
+ "Oldingi": [
+  "Назад",
+  "Previous",
+  "Aldınǵı"
+ ],
+ "Oldingi oy fani topilmadi; unga g‘olib biriktirib bo‘lmaydi.": [
+  "Предмет прошлого месяца не найден; к нему нельзя привязать победителя.",
+  "Last month's subject was not found; a winner cannot be attached to it.",
+  "Aldınǵı ay páni tabılmadı; oǵan jeńimpaz biriktirip bolmaydı."
+ ],
+ "Oldingi oy uchun faol o‘quvchi tanlang.": [
+  "Выберите активного ученика за прошлый месяц.",
+  "Choose an active student for last month.",
+  "Aldınǵı ay ushın aktiv oqıwshı tańlań."
+ ],
+ "Oldingi oy g‘olibi va yangi oy fani e’lon qilindi.": [
+  "Объявлены победитель прошлого месяца и предмет нового месяца.",
+  "Last month's winner and the new month's subject were announced.",
+  "Aldınǵı ay jeńimpazı hám jańa ay páni járiyalandı."
+ ],
+ "Oldingi sana natijasi uchun mas’ul ustozni aniq tanlang.": [
+  "Для результата за прошлую дату явно укажите ответственного учителя.",
+  "For a result on a past date, choose the responsible teacher explicitly.",
+  "Aldınǵı sáne nátiyjesi ushın juwapker muǵallimdi anıq tańlań."
+ ],
+ "Oldingi sana uchun aynan o‘sha paytda shu fandan dars bergan ustozni tasdiqlang. Hozirgi jadval tarixdagi ustozni aniqlamaydi.": [
+  "Для прошлой даты подтвердите учителя, который вёл этот предмет именно тогда. Текущее расписание не определяет учителя в прошлом.",
+  "For a past date, confirm the teacher who taught this subject at that time. The current timetable does not identify past teachers.",
+  "Aldınǵı sáne ushın dál sol waqıtta usı pánnen sabaq bergen muǵallimdi tastıyıqlań. Házirgi keste tariyxtaǵı muǵallimdi anıqlamaydı."
+ ],
+ "Oldingi tizimdan": [
+  "Из прежней системы",
+  "From the previous system",
+  "Aldınǵı sistemadan"
+ ],
+ "Oldingi o‘chirishda login o‘zgartirilgan. Avval administrator bilan identifikatsiyani tiklash kerak.": [
+  "При прежнем удалении логин был изменён. Сначала нужно восстановить идентификацию с администратором.",
+  "The login was changed at the earlier deletion. The identity must first be restored with the administrator.",
+  "Aldınǵı óshiriwde login ózgertilgen. Aldın administrator menen identifikaciyanı tiklew kerek."
+ ],
+ "Olib tashlash": [
+  "Убрать",
+  "Remove",
+  "Alıp taslaw"
+ ],
+ "Olimpiada": [
+  "Олимпиада",
+  "Olympiad",
+  "Olimpiada"
+ ],
+ "Olimpiada diplomi": [
+  "Диплом олимпиады",
+  "Olympiad diploma",
+  "Olimpiada diplomı"
+ ],
+ "Olimpiada diplomlari": [
+  "Дипломы олимпиад",
+  "Olympiad diplomas",
+  "Olimpiada diplomları"
+ ],
+ "Oliy, birinchi, ikkinchi toifa": [
+  "Высшая, первая, вторая категория",
+  "Highest, first or second category",
+  "Joqarı, birinshi, ekinshi kategoriya"
+ ],
+ "Ommaviy profil": [
+  "Публичный профиль",
+  "Public profile",
+  "Ashıq profil"
+ ],
+ "Ona tili": [
+  "Родной язык",
+  "Native language",
+  "Ana tili"
+ ],
+ "Ona tili va chet tillarida erkin muloqot.": [
+  "Свободное общение на родном и иностранных языках.",
+  "Fluent communication in the native and foreign languages.",
+  "Ana tilinde hám shet tillerinde erkin baylanıs."
+ ],
+ "Operatsion eksport yuklandi.": [
+  "Операционный экспорт скачан.",
+  "Operational export downloaded.",
+  "Operaciyalıq eksport júklendi."
+ ],
+ "Operatsion JSON eksport": [
+  "Операционный экспорт JSON",
+  "Operational JSON export",
+  "Operaciyalıq JSON eksport"
+ ],
+ "Otasining ismi": [
+  "Отчество",
+  "Patronymic",
+  "Ákesiniń atı"
+ ],
+ "Otasining ismi {name} belgidan oshmasin.": [
+  "Отчество не должно превышать {name} символов.",
+  "The patronymic must not exceed {name} characters.",
+  "Ákesiniń atı {name} belgiden aspasın."
+ ],
+ "Oxirgi 24 soatdagi login urinishlarini kuzatib boring.": [
+  "Отслеживайте попытки входа за последние 24 часа.",
+  "Keep track of sign-in attempts in the last 24 hours.",
+  "Sońǵı 24 saattaǵı login urınıwların qadaǵalap barıń."
+ ],
+ "Oxirgi 24 soatdagi tekshiruvni tanlang": [
+  "Выберите проверку за последние 24 часа",
+  "Choose a check from the last 24 hours",
+  "Sońǵı 24 saattaǵı tekseriwdi tańlań"
+ ],
+ "Oxirgi 30 kun kuzatuvlari": [
+  "Наблюдения за 30 дней",
+  "Observations in the last 30 days",
+  "Sońǵı 30 kún baqlawları"
+ ],
+ "Oxirgi admin amallari": [
+  "Последние действия администраторов",
+  "Recent admin actions",
+  "Sońǵı admin ámelleri"
+ ],
+ "Oxirgi faol administratorni o‘chirib yoki rolini pasaytirib bo‘lmaydi.": [
+  "Нельзя удалить последнего активного администратора или понизить его роль.",
+  "The last active administrator cannot be deleted or demoted.",
+  "Sońǵı aktiv administratordı óshirip yamasa rolin tómenletip bolmaydı."
+ ],
+ "Oxirgi kuzatuv": [
+  "Последнее наблюдение",
+  "Last observation",
+  "Sońǵı baqlaw"
+ ],
+ "Oxirgi kuzatuv: {date}": [
+  "Последнее наблюдение: {date}",
+  "Last observation: {date}",
+  "Sońǵı baqlaw: {date}"
+ ],
+ "Oy": [
+  "Месяц",
+  "Month",
+  "Ay"
+ ],
+ "Oy fani va oldingi oy g‘olibi ma’lumotlarini tekshiring.": [
+  "Проверьте данные предмета месяца и победителя прошлого месяца.",
+  "Check the subject of the month and last month's winner.",
+  "Ay páni hám aldınǵı ay jeńimpazı maǵlıwmatların tekseriń."
+ ],
+ "Oy fani g‘olibi tanlanganda nominatsiya shu yerda saqlanadi.": [
+  "Когда будет выбран победитель предмета месяца, номинация сохранится здесь.",
+  "Once a subject-of-the-month winner is chosen, the nomination is kept here.",
+  "Ay páni jeńimpazı tańlanǵanda nominaciya usı jerde saqlanadı."
+ ],
+ "Oy fanini e’lon qilish": [
+  "Объявить предмет месяца",
+  "Announce the subject of the month",
+  "Ay pánin járiyalaw"
+ ],
+ "Oy formati YYYY-MM bo‘lishi kerak.": [
+  "Формат месяца должен быть YYYY-MM.",
+  "The month must be in YYYY-MM format.",
+  "Ay formatı YYYY-MM bolıwı kerek."
+ ],
+ "Oy tanlanmagan": [
+  "Месяц не выбран",
+  "No month chosen",
+  "Ay tańlanbaǵan"
+ ],
+ "Oy va yilning eng yaxshi ustozi unvonlari": [
+  "Звания лучшего учителя месяца и года",
+  "Teacher of the month and year titles",
+  "Ay hám jıldıń eń jaqsı muǵallimi ataqları"
+ ],
+ "Oy va yilning eng yaxshi ustozlari": [
+  "Лучшие учителя месяца и года",
+  "Best teachers of the month and year",
+  "Ay hám jıldıń eń jaqsı muǵallimleri"
+ ],
+ "Oylik": [
+  "Ежемесячно",
+  "Monthly",
+  "Aylıq"
+ ],
+ "Oylik ko‘rsatkichlar qo‘lda kiritilgan deb saqlandi; kunlik davomat uni o‘zgartirmaydi.": [
+  "Месячные показатели сохранены как внесённые вручную; ежедневная посещаемость их не изменит.",
+  "Monthly figures were saved as entered manually; daily attendance will not change them.",
+  "Aylıq kórsetkishler qolda kirgizilgen dep saqlandı; kúndelikli qatnasıw onı ózgertpeydi."
+ ],
+ "Oylik XP dinamikasi ({value})": [
+  "Динамика XP по месяцам ({value})",
+  "Monthly XP trend ({value})",
+  "Aylıq XP dinamikası ({value})"
+ ],
+ "Oylik yoki yillik g‘olibni belgilang. Shu davrda oldin g‘olib bo‘lsa, yozuv yangilanadi.": [
+  "Отметьте победителя месяца или года. Если победитель за этот период уже есть, запись обновится.",
+  "Mark the monthly or yearly winner. If there is already a winner for this period, the record is updated.",
+  "Aylıq yamasa jıllıq jeńimpazdı belgileń. Usı dáwirde aldın jeńimpaz bolsa, jazıw jańalanadı."
+ ],
+ "Oyning eng yaxshi ustozi": [
+  "Лучший учитель месяца",
+  "Teacher of the month",
+  "Aydıń eń jaqsı muǵallimi"
+ ],
+ "Og‘zaki va yozma muloqot.": [
+  "Устное и письменное общение.",
+  "Spoken and written communication.",
+  "Awızeki hám jazba baylanıs."
+ ],
+ "Oshxona va dam olish vaqtlarining qulayligi uchun 5–8 va 9–11-sinflarda katta tanaffuslar navbatma-navbat tashkil etilgan.": [
+  "Для удобства столовой и отдыха большие перемены в 5–8 и 9–11 классах чередуются.",
+  "Long breaks for grades 5–8 and 9–11 take turns so the canteen and rest time work well.",
+  "Asxana hám dem alıw waqıtlarınıń qolaylılıǵı ushın 5–8 hám 9–11-klaslarda úlken tánepisler gezekpe-gezek shólkemlestirilgen."
+ ],
+ "Ochiq sessiya yo‘q edi.": [
+  "Открытых сеансов не было.",
+  "There were no open sessions.",
+  "Ashıq seans joq edi."
+ ],
+ "Ochiq sessiyalar": [
+  "Открытые сеансы",
+  "Open sessions",
+  "Ashıq seanslar"
+ ],
+ "Parol almashtirildi": [
+  "Пароль изменён",
+  "Password changed",
+  "Parol almastırıldı"
+ ],
+ "Parol faqat hozir ko‘rsatiladi. Uni foydalanuvchiga xavfsiz yuboring.": [
+  "Пароль показывается только сейчас. Безопасно передайте его пользователю.",
+  "The password is shown only now. Give it to the user securely.",
+  "Parol tek házir kórsetiledi. Onı paydalanıwshıǵa qáwipsiz jiberiń."
+ ],
+ "Parol hashlar, sessiyalar va xavfsizlik tokenlari eksportga kiritilmagan.": [
+  "Хеши паролей, сеансы и токены безопасности в экспорт не включены.",
+  "Password hashes, sessions and security tokens are not included in the export.",
+  "Parol hashları, seanslar hám qáwipsizlik tokenleri eksportqa kirgizilmegen."
+ ],
+ "Parol kamida 12 belgidan iborat bo‘lib, katta-kichik harf, raqam va maxsus belgi saqlashi kerak.": [
+  "Пароль должен содержать не менее 12 символов, заглавные и строчные буквы, цифру и спецсимвол.",
+  "The password must be at least 12 characters with upper- and lower-case letters, a digit and a symbol.",
+  "Parol keminde 12 belgiden ibarat bolıp, úlken-kishi hárip, san hám arnawlı belgi saqlawı kerek."
+ ],
+ "Parol tiklanmadi.": [
+  "Пароль не сброшен.",
+  "The password was not reset.",
+  "Parol tiklenbedi."
+ ],
+ "Parol yangilandi. Yangi parol bilan qayta kiring.": [
+  "Пароль обновлён. Войдите снова с новым паролем.",
+  "Password updated. Sign in again with the new password.",
+  "Parol jańalandı. Jańa parol menen qayta kiriń."
+ ],
+ "Parol yangilanmadi.": [
+  "Пароль не обновлён.",
+  "The password was not updated.",
+  "Parol jańalanbadı."
+ ],
+ "Parol yoki sessiya o‘zgargan.": [
+  "Пароль или сеанс изменились.",
+  "The password or session has changed.",
+  "Parol yamasa seans ózgergen."
+ ],
+ "Parol yoki sessiya o‘zgargan. Qayta kiring.": [
+  "Пароль или сеанс изменились. Войдите снова.",
+  "The password or session has changed. Sign in again.",
+  "Parol yamasa seans ózgergen. Qayta kiriń."
+ ],
+ "Parol yoki sessiya o‘zgargan. Qayta tizimga kiring.": [
+  "Пароль или сеанс изменились. Войдите в систему снова.",
+  "The password or session has changed. Sign in to the system again.",
+  "Parol yamasa seans ózgergen. Sistemaǵa qayta kiriń."
+ ],
+ "Parol:": [
+  "Пароль:",
+  "Password:",
+  "Parol:"
+ ],
+ "Parollar bir xil emas.": [
+  "Пароли не совпадают.",
+  "The passwords do not match.",
+  "Paroller birdey emes."
+ ],
+ "Parolni almashtirish": [
+  "Сменить пароль",
+  "Change password",
+  "Paroldi almastırıw"
+ ],
+ "Parolni ko‘rsatish": [
+  "Показать пароль",
+  "Show password",
+  "Paroldi kórsetiw"
+ ],
+ "Parolni saqlash": [
+  "Сохранить пароль",
+  "Save password",
+  "Paroldi saqlaw"
+ ],
+ "Parolni takrorlang": [
+  "Повторите пароль",
+  "Repeat the password",
+  "Paroldi qaytalań"
+ ],
+ "Parolni yashirish": [
+  "Скрыть пароль",
+  "Hide password",
+  "Paroldi jasırıw"
+ ],
+ "Payshanba": [
+  "Четверг",
+  "Thursday",
+  "Piyshembi"
+ ],
+ "Pedagogik tanlov yoki mukofot": [
+  "Педагогический конкурс или награда",
+  "Teaching competition or award",
+  "Pedagogikalıq tańlaw yamasa sıylıq"
+ ],
+ "PINFL (14 raqam)": [
+  "ПИНФЛ (14 цифр)",
+  "PINFL (14 digits)",
+  "PINFL (14 san)"
+ ],
+ "PINFL / JShShIR (ixtiyoriy)": [
+  "ПИНФЛ (необязательно)",
+  "PINFL (optional)",
+  "PINFL / JShShIR (mindetli emes)"
+ ],
+ "Platforma barcha faol foydalanuvchilar uchun qayta ishga tushirildi.": [
+  "Платформа снова запущена для всех активных пользователей.",
+  "The platform is running again for all active users.",
+  "Platforma barlıq aktiv paydalanıwshılar ushın qayta iske túsirildi."
+ ],
+ "Platforma foydalanuvchilar uchun ochiq": [
+  "Платформа открыта для пользователей",
+  "The platform is open to users",
+  "Platforma paydalanıwshılar ushın ashıq"
+ ],
+ "Platforma qayta ishga tushirildi": [
+  "Платформа снова запущена",
+  "The platform is running again",
+  "Platforma qayta iske túsirildi"
+ ],
+ "Platforma texnik ishlar rejimiga o‘tkazildi. Administrator kirishi ochiq qoldi.": [
+  "Платформа переведена в режим технических работ. Вход администратора остался открытым.",
+  "The platform is in maintenance mode. Administrator sign-in stays open.",
+  "Platforma texnikalıq jumıslar rejimine ótkizildi. Administrator kiriwi ashıq qaldı."
+ ],
+ "Platforma vaqtincha to‘xtatilgan": [
+  "Платформа временно остановлена",
+  "The platform is temporarily paused",
+  "Platforma waqıtsha toqtatılǵan"
+ ],
+ "Platformada rejalashtirilgan texnik ishlar olib borilmoqda. Iltimos, birozdan keyin qayta urinib ko‘ring.": [
+  "На платформе ведутся плановые технические работы. Пожалуйста, попробуйте чуть позже.",
+  "Planned maintenance is in progress. Please try again a little later.",
+  "Platformada rejelestirilgen texnikalıq jumıslar alıp barılmaqta. Iltimas, azǵana keyin qayta urınıp kóriń."
+ ],
+ "Platformada texnik ishlar olib borilmoqda.": [
+  "На платформе ведутся технические работы.",
+  "Maintenance is in progress on the platform.",
+  "Platformada texnikalıq jumıslar alıp barılmaqta."
+ ],
+ "Platformada texnik ishlar olib borilmoqda. Iltimos, birozdan keyin qayta urinib ko‘ring.": [
+  "На платформе ведутся технические работы. Пожалуйста, попробуйте чуть позже.",
+  "Maintenance is in progress. Please try again a little later.",
+  "Platformada texnikalıq jumıslar alıp barılmaqta. Iltimas, azǵana keyin qayta urınıp kóriń."
+ ],
+ "Platformani vaqtincha to‘xtatish": [
+  "Временно остановить платформу",
+  "Pause the platform",
+  "Platformanı waqıtsha toqtatıw"
+ ],
+ "Podcast haqida qisqacha ma’lumot...": [
+  "Кратко о подкасте...",
+  "A short description of the podcast...",
+  "Podcast haqqında qısqasha maǵlıwmat..."
+ ],
+ "Podcast havolasi (YouTube / video)": [
+  "Ссылка на подкаст (YouTube / видео)",
+  "Podcast link (YouTube / video)",
+  "Podcast siltemesi (YouTube / video)"
+ ],
+ "Podcast ma’lumotlarini tekshiring.": [
+  "Проверьте данные подкаста.",
+  "Check the podcast details.",
+  "Podcast maǵlıwmatların tekseriń."
+ ],
+ "PODCAST MARKAZI": [
+  "ПОДКАСТ-ЦЕНТР",
+  "PODCAST CENTRE",
+  "PODCAST ORAYI"
+ ],
+ "Podcast muvaffaqiyatli saqlandi.": [
+  "Подкаст сохранён.",
+  "Podcast saved.",
+  "Podcast tabıslı saqlandı."
+ ],
+ "Podcast muvaffaqiyatli o‘chirildi.": [
+  "Подкаст удалён.",
+  "Podcast deleted.",
+  "Podcast tabıslı óshirildi."
+ ],
+ "Podcast qo‘shish": [
+  "Добавить подкаст",
+  "Add podcast",
+  "Podcast qosıw"
+ ],
+ "Podcast saqlanmadi.": [
+  "Подкаст не сохранён.",
+  "The podcast was not saved.",
+  "Podcast saqlanbadı."
+ ],
+ "Podcast sarlavhasi…": [
+  "Заголовок подкаста…",
+  "Podcast title…",
+  "Podcast atı…"
+ ],
+ "Podcast topilmadi.": [
+  "Подкаст не найден.",
+  "Podcast not found.",
+  "Podcast tabılmadı."
+ ],
+ "Podcast yangilandi": [
+  "Подкаст обновлён",
+  "Podcast updated",
+  "Podcast jańalandı"
+ ],
+ "Podcast yangilandi.": [
+  "Подкаст обновлён.",
+  "Podcast updated.",
+  "Podcast jańalandı."
+ ],
+ "Podcast yaratildi": [
+  "Подкаст создан",
+  "Podcast created",
+  "Podcast jaratıldı"
+ ],
+ "Podcast o‘chirildi.": [
+  "Подкаст удалён.",
+  "Podcast deleted.",
+  "Podcast óshirildi."
+ ],
+ "Podcast o‘chirilmadi.": [
+  "Подкаст не удалён.",
+  "The podcast was not deleted.",
+  "Podcast óshirilmedi."
+ ],
+ "podcastini o‘chirmoqchimisiz? Ushbu amalni ortga qaytarib bo‘lmaydi.": [
+  "— удалить этот подкаст? Это действие нельзя отменить.",
+  "— delete this podcast? This cannot be undone.",
+  "podcastın óshirmekshisiz be? Bul ámeldi keri qaytarıp bolmaydı."
+ ],
+ "Podcastlar": [
+  "Подкасты",
+  "Podcasts",
+  "Podcastlar"
+ ],
+ "Podcastlar topilmadi": [
+  "Подкасты не найдены",
+  "No podcasts found",
+  "Podcastlar tabılmadı"
+ ],
+ "Podcastlar yuklanmadi": [
+  "Подкасты не загрузились",
+  "Podcasts did not load",
+  "Podcastlar júklenbedi"
+ ],
+ "Podcastni bazaga yozishda xatolik yuz berdi.": [
+  "Ошибка при записи подкаста в базу.",
+  "An error occurred while saving the podcast.",
+  "Podcasttı bazaǵa jazıwda qátelik júz berdi."
+ ],
+ "Podcastni tahrirlash": [
+  "Редактировать подкаст",
+  "Edit podcast",
+  "Podcasttı ózgertiw"
+ ],
+ "Podcastni yangilashda xatolik yuz berdi.": [
+  "Ошибка при обновлении подкаста.",
+  "An error occurred while updating the podcast.",
+  "Podcasttı jańalawda qátelik júz berdi."
+ ],
+ "Podcastni o‘chirish": [
+  "Удалить подкаст",
+  "Delete podcast",
+  "Podcasttı óshiriw"
+ ],
+ "Portfolio ko‘rish uchun yuqoridagi ro‘yxatdan o‘quvchini tanlang.": [
+  "Чтобы посмотреть портфолио, выберите ученика в списке выше.",
+  "Choose a student in the list above to view their portfolio.",
+  "Portfolio kóriw ushın joqarıdaǵı dizimnen oqıwshını tańlań."
+ ],
+ "Portfolio ma’lumotlarini saqlash": [
+  "Сохранить данные портфолио",
+  "Save portfolio details",
+  "Portfolio maǵlıwmatların saqlaw"
+ ],
+ "Portfolio ma’lumotlarini tekshiring.": [
+  "Проверьте данные портфолио.",
+  "Check the portfolio details.",
+  "Portfolio maǵlıwmatların tekseriń."
+ ],
+ "Portfolio ochilmadi": [
+  "Портфолио не открылось",
+  "The portfolio did not open",
+  "Portfolio ashılmadı"
+ ],
+ "Portfolio yangilandi.": [
+  "Портфолио обновлено.",
+  "Portfolio updated.",
+  "Portfolio jańalandı."
+ ],
+ "Portfolio yutuqlari statistikasi": [
+  "Статистика достижений портфолио",
+  "Portfolio achievement statistics",
+  "Portfolio jetiskenlikleri statistikası"
+ ],
+ "Portfolioni ochish": [
+  "Открыть портфолио",
+  "Open portfolio",
+  "Portfolionı ashıw"
+ ],
+ "Pozitsiyani dalil bilan himoya qiladi.": [
+  "Отстаивает позицию с доказательствами.",
+  "Defends a position with evidence.",
+  "Poziciyanı dálil menen qorǵaydı."
+ ],
+ "Preview": [
+  "Предпросмотр",
+  "Preview",
+  "Preview"
+ ],
+ "Professional portfolio": [
+  "Профессиональное портфолио",
+  "Professional portfolio",
+  "Professional portfolio"
+ ],
+ "Professional yutuqlar yuklanmadi": [
+  "Профессиональные достижения не загрузились",
+  "Professional achievements did not load",
+  "Professional jetiskenlikler júklenbedi"
+ ],
+ "Profil ma’lumotlari muvaffaqiyatli saqlandi.": [
+  "Данные профиля сохранены.",
+  "Profile details saved.",
+  "Profil maǵlıwmatları tabıslı saqlandı."
+ ],
+ "Profil ma’lumotlarini faqat administrator o‘zgartira oladi.": [
+  "Данные профиля может менять только администратор.",
+  "Only the administrator can change profile details.",
+  "Profil maǵlıwmatların tek administrator ózgerte aladı."
+ ],
+ "Profil ma’lumotlarini to‘g‘ri kiriting.": [
+  "Правильно заполните данные профиля.",
+  "Fill in the profile details correctly.",
+  "Profil maǵlıwmatların durıs kirgiziń."
+ ],
+ "Profil tuzatish so‘rovini faqat admin yopadi.": [
+  "Запрос на исправление профиля закрывает только администратор.",
+  "Only the administrator closes a profile correction request.",
+  "Profil dúzetiw sorawın tek admin jabadı."
+ ],
+ "Profil va loginni tahrirlash": [
+  "Редактировать профиль и логин",
+  "Edit profile and login",
+  "Profil hám logindi ózgertiw"
+ ],
+ "Profil va yangi parol saqlandi.": [
+  "Профиль и новый пароль сохранены.",
+  "Profile and new password saved.",
+  "Profil hám jańa parol saqlandı."
+ ],
+ "Profil yangilandi": [
+  "Профиль обновлён",
+  "Profile updated",
+  "Profil jańalandı"
+ ],
+ "Profil yuklanmadi": [
+  "Профиль не загрузился",
+  "The profile did not load",
+  "Profil júklenbedi"
+ ],
+ "Profil, login, sinf va aloqa ma’lumotlarini shu yerdan boshqaring.": [
+  "Управляйте здесь профилем, логином, классом и контактами.",
+  "Manage the profile, login, class and contact details here.",
+  "Profil, login, klass hám baylanıs maǵlıwmatların usı jerden basqarıń."
+ ],
+ "Profilni tahrirlash": [
+  "Редактировать профиль",
+  "Edit profile",
+  "Profildi ózgertiw"
+ ],
+ "Profilni tuzatish": [
+  "Исправить профиль",
+  "Correct the profile",
+  "Profildi dúzetiw"
+ ],
+ "Provider snapshoti sozlanmagan; operatsion eksportdan foydalaning.": [
+  "Снимки провайдера не настроены; используйте операционный экспорт.",
+  "Provider snapshots are not configured; use the operational export.",
+  "Provayder snapshotı sazlanbaǵan; operaciyalıq eksportınan paydalanıń."
+ ],
+ "Psixolog": [
+  "Психолог",
+  "Psychologist",
+  "Psixolog"
+ ],
+ "Qamrovi": [
+  "Охват",
+  "Coverage",
+  "Qamtıwı"
+ ],
+ "Qaror": [
+  "Решение",
+  "Decision",
+  "Sheshim"
+ ],
+ "Qaror izohi": [
+  "Комментарий к решению",
+  "Decision comment",
+  "Sheshim túsindirmesi"
+ ],
+ "Qaror saqlandi.": [
+  "Решение сохранено.",
+  "Decision saved.",
+  "Sheshim saqlandı."
+ ],
+ "Qaror saqlanmadi.": [
+  "Решение не сохранено.",
+  "The decision was not saved.",
+  "Sheshim saqlanbadı."
+ ],
+ "Qaror va izohni tekshiring.": [
+  "Проверьте решение и комментарий.",
+  "Check the decision and the comment.",
+  "Sheshim hám túsindirmeni tekseriń."
+ ],
+ "Qaror va XP miqdorini belgilang; rad etishda sababini kamida 5 belgida yozing.": [
+  "Укажите решение и количество XP; при отказе напишите причину не менее чем в 5 символах.",
+  "Choose the decision and the XP amount; when rejecting, write a reason of at least 5 characters.",
+  "Sheshim hám XP muǵdarın belgileń; biykarlawda sebebin keminde 5 belgide jazıń."
+ ],
+ "Qaror:": [
+  "Решение:",
+  "Decision:",
+  "Sheshim:"
+ ],
+ "Qatnashdi": [
+  "Присутствовал",
+  "Present",
+  "Qatnastı"
+ ],
+ "Qatnashgan kun": [
+  "Дней присутствия",
+  "Days present",
+  "Qatnasqan kún"
+ ],
+ "Qaysi sinf uchun": [
+  "Для какого класса",
+  "For which class",
+  "Qaysı klass ushın"
+ ],
+ "Qayta tekshirish": [
+  "Проверить снова",
+  "Check again",
+  "Qayta tekseriw"
+ ],
+ "Qayta urinib ko‘ring.": [
+  "Попробуйте снова.",
+  "Please try again.",
+  "Qayta urınıp kóriń."
+ ],
+ "Qayta urinish": [
+  "Повторить",
+  "Try again",
+  "Qayta urınıw"
+ ],
+ "Qaytarib bo‘lmaydigan amal: 11-sinflar bitiradi, qolganlar keyingi sinfga o‘tadi.": [
+  "Необратимое действие: 11-е классы выпускаются, остальные переходят в следующий класс.",
+  "This cannot be undone: grade 11 graduates and everyone else moves up a grade.",
+  "Qaytarıp bolmaytuǵın ámel: 11-klaslar pitkeredi, qalǵanlar keyingi klasqa ótedi."
+ ],
+ "Qaytarib olgan: {value}{value2} — {value3}": [
+  "Отозвал: {value}{value2} — {value3}",
+  "Revoked by: {value}{value2} — {value3}",
+  "Qaytarıp alǵan: {value}{value2} — {value3}"
+ ],
+ "Qidiruv so‘zini o‘zgartiring yoki filtrlarni tozalang.": [
+  "Измените запрос поиска или сбросьте фильтры.",
+  "Change the search term or clear the filters.",
+  "Izlew sózin ózgertiń yamasa filtrlerdi tazalań."
+ ],
+ "Qidiruvni o‘zgartiring yoki yangi akkaunt yarating.": [
+  "Измените поиск или создайте новую учётную запись.",
+  "Change the search or create a new account.",
+  "Izlewdi ózgertiń yamasa jańa akkaunt jaratıń."
+ ],
+ "Qisqa kod": [
+  "Краткий код",
+  "Short code",
+  "Qısqa kod"
+ ],
+ "Qisqa mazmun": [
+  "Краткое содержание",
+  "Summary",
+  "Qısqa mazmun"
+ ],
+ "Qisqa nomi": [
+  "Краткое название",
+  "Short name",
+  "Qısqa atı"
+ ],
+ "Qisqa tavsif": [
+  "Краткое описание",
+  "Short description",
+  "Qısqa táriyp"
+ ],
+ "Qiziqishlaringiz va kuchli tomonlaringiz…": [
+  "Ваши интересы и сильные стороны…",
+  "Your interests and strengths…",
+  "Qızıǵıwshılıqlarıńız hám kúshli tárepleriñiz…"
+ ],
+ "Qoralama": [
+  "Черновик",
+  "Draft",
+  "Qaralama"
+ ],
+ "Qoralamani saqlash": [
+  "Сохранить черновик",
+  "Save draft",
+  "Qaralamanı saqlaw"
+ ],
+ "Qorong‘i rejim": [
+  "Тёмный режим",
+  "Dark mode",
+  "Qarańǵı rejim"
+ ],
+ "Qorong‘i rejimni yoqish": [
+  "Включить тёмный режим",
+  "Turn on dark mode",
+  "Qarańǵı rejimdi qosıw"
+ ],
+ "Qo‘lda backup so‘ralmagan": [
+  "Ручная резервная копия не запрашивалась",
+  "No manual backup requested",
+  "Qolda backup soralmaǵan"
+ ],
+ "Qo‘lda kiritilgan deb belgilansin.": [
+  "Отметить как внесённое вручную.",
+  "Mark as entered manually.",
+  "Qolda kirgizilgen dep belgilensin."
+ ],
+ "Qo‘ng‘iroqlar tartibi": [
+  "Расписание звонков",
+  "Bell schedule",
+  "Qońıraqlar tártibi"
+ ],
+ "Qo‘shilmagan": [
+  "Не добавлено",
+  "Not added",
+  "Qosılmaǵan"
+ ],
+ "Qo‘shimcha mezonlar": [
+  "Дополнительные критерии",
+  "Additional criteria",
+  "Qosımsha kriteriyler"
+ ],
+ "Qo‘shimcha yutuq": [
+  "Дополнительное достижение",
+  "Additional achievement",
+  "Qosımsha jetiskenlik"
+ ],
+ "Qo‘shish": [
+  "Добавить",
+  "Add",
+  "Qosıw"
+ ],
+ "Rad etgan:": [
+  "Отклонил:",
+  "Rejected by:",
+  "Biykarlaǵan:"
+ ],
+ "Rad etildi": [
+  "Отклонено",
+  "Rejected",
+  "Biykarlandı"
+ ],
+ "Rad etilgan": [
+  "Отклонён",
+  "Rejected",
+  "Biykarlanǵan"
+ ],
+ "Rad etish": [
+  "Отклонить",
+  "Reject",
+  "Biykarlaw"
+ ],
+ "Rad etish sababini kamida 5 belgida yozing.": [
+  "Напишите причину отказа не менее чем в 5 символах.",
+  "Write the reason for rejecting in at least 5 characters.",
+  "Biykarlaw sebebin keminde 5 belgide jazıń."
+ ],
+ "Rang": [
+  "Цвет",
+  "Colour",
+  "Reń"
+ ],
+ "Raqamli savodxonlik": [
+  "Цифровая грамотность",
+  "Digital literacy",
+  "Cifrlıq sawatlılıq"
+ ],
+ "Raqamli va IT": [
+  "Цифровые технологии и ИТ",
+  "Digital and IT",
+  "Cifrlıq hám IT"
+ ],
+ "Raqamli vositalar": [
+  "Цифровые инструменты",
+  "Digital tools",
+  "Cifrlıq qurallar"
+ ],
+ "Rasm": [
+  "Изображение",
+  "Image",
+  "Súwret"
+ ],
+ "Rasm buzilgan yoki JPEG, PNG, WebP formatida emas.": [
+  "Изображение повреждено или не в формате JPEG, PNG, WebP.",
+  "The image is damaged or not JPEG, PNG or WebP.",
+  "Súwret buzılǵan yamasa JPEG, PNG, WebP formatında emes."
+ ],
+ "Rasm formati noto‘g‘ri.": [
+  "Неверный формат изображения.",
+  "Invalid image format.",
+  "Súwret formatı qáte."
+ ],
+ "Rasm hajmi 10 MB dan oshmasligi kerak.": [
+  "Размер изображения не должен превышать 10 МБ.",
+  "The image must not exceed 10 MB.",
+  "Súwret kólemi 10 MB-tan aspawı kerek."
+ ],
+ "Rasm JPEG, PNG yoki WebP bo‘lsin; hajmi 1.3 MB dan oshmasin.": [
+  "Изображение должно быть JPEG, PNG или WebP размером не более 1,3 МБ.",
+  "The image must be JPEG, PNG or WebP, no larger than 1.3 MB.",
+  "Súwret JPEG, PNG yamasa WebP bolsın; kólemi 1.3 MB-tan aspasın."
+ ],
+ "Rasm JPEG, PNG yoki WebP bo‘lsin.": [
+  "Изображение должно быть JPEG, PNG или WebP.",
+  "The image must be JPEG, PNG or WebP.",
+  "Súwret JPEG, PNG yamasa WebP bolsın."
+ ],
+ "Rasm ko‘rinishi": [
+  "Вид изображения",
+  "Image preview",
+  "Súwret kórinisi"
+ ],
+ "Rasm natijasini o‘qib bo‘lmadi.": [
+  "Не удалось прочитать результат изображения.",
+  "The image result could not be read.",
+  "Súwret nátiyjesin oqıp bolmadı."
+ ],
+ "Rasm ochilmadi.": [
+  "Изображение не открылось.",
+  "The image did not open.",
+  "Súwret ashılmadı."
+ ],
+ "Rasm qo‘shildi": [
+  "Изображение добавлено",
+  "Image added",
+  "Súwret qosıldı"
+ ],
+ "Rasm siqilgandan keyin ham katta. Kichikroq rasm tanlang.": [
+  "Изображение слишком большое даже после сжатия. Выберите изображение поменьше.",
+  "The image is still too large after compression. Choose a smaller one.",
+  "Súwret qısılǵannan keyin de úlken. Kishirek súwret tańlań."
+ ],
+ "Rasm tanlash (Local fayl)": [
+  "Выбрать изображение (локальный файл)",
+  "Choose an image (local file)",
+  "Súwret tańlaw (Lokal fayl)"
+ ],
+ "Rasm tayyorlandi.": [
+  "Изображение готово.",
+  "Image ready.",
+  "Súwret tayarlandı."
+ ],
+ "Rasm tayyorlanmoqda…": [
+  "Подготовка изображения…",
+  "Preparing the image…",
+  "Súwret tayarlanıp atır…"
+ ],
+ "Rasm topilmadi.": [
+  "Изображение не найдено.",
+  "Image not found.",
+  "Súwret tabılmadı."
+ ],
+ "Rasm yuklandi.": [
+  "Изображение загружено.",
+  "Image uploaded.",
+  "Súwret júklendi."
+ ],
+ "Rasm yuklanmadi.": [
+  "Изображение не загрузилось.",
+  "The image did not upload.",
+  "Súwret júklenbedi."
+ ],
+ "Rasm yuklash": [
+  "Загрузить изображение",
+  "Upload image",
+  "Súwret júklew"
+ ],
+ "Rasmiy rekvizitlar va aloqa kontaktlari.": [
+  "Официальные реквизиты и контакты.",
+  "Official details and contacts.",
+  "Rásmiy rekvizitler hám baylanıs kontaktları."
+ ],
+ "Rasmni olib tashlash": [
+  "Убрать изображение",
+  "Remove image",
+  "Súwretti alıp taslaw"
+ ],
+ "Rasmni siqib bo‘lmadi.": [
+  "Не удалось сжать изображение.",
+  "The image could not be compressed.",
+  "Súwretti qısıp bolmadı."
+ ],
+ "Razryad, unvon yoki o‘rin": [
+  "Разряд, звание или место",
+  "Rank, title or place",
+  "Razryad, ataq yamasa orın"
+ ],
+ "Reja & Yozuvdagi qoralamalar ({draftsCount})": [
+  "Черновики в плане и записи ({draftsCount})",
+  "Drafts planned or recording ({draftsCount})",
+  "Reje hám jazıwdaǵı qaralamalar ({draftsCount})"
+ ],
+ "Reja tuzadi, muddatga yetkazadi.": [
+  "Составляет план и укладывается в срок.",
+  "Plans and meets deadlines.",
+  "Reje dúzedi, múddetke jetkeredi."
+ ],
+ "Rejada": [
+  "Запланирован",
+  "Planned",
+  "Rejede"
+ ],
+ "Respublika bosqichi — 1-o‘rin": [
+  "Республиканский этап — 1-е место",
+  "National stage — 1st place",
+  "Respublika basqıshı — 1-orın"
+ ],
+ "Respublika bosqichi — 2-o‘rin": [
+  "Республиканский этап — 2-е место",
+  "National stage — 2nd place",
+  "Respublika basqıshı — 2-orın"
+ ],
+ "Respublika bosqichi — 3-o‘rin": [
+  "Республиканский этап — 3-е место",
+  "National stage — 3rd place",
+  "Respublika basqıshı — 3-orın"
+ ],
+ "Rol": [
+  "Роль",
+  "Role",
+  "Rol"
+ ],
+ "Rol bo‘yicha": [
+  "По роли",
+  "By role",
+  "Rol boyınsha"
+ ],
+ "Rollar kesimi": [
+  "По ролям",
+  "By role",
+  "Roller kesimi"
+ ],
+ "Rolni bajaradi, boshqalar bilan kelishadi.": [
+  "Выполняет свою роль, договаривается с другими.",
+  "Plays their role and agrees with others.",
+  "Roldi orınlaydı, basqalar menen kelisedi."
+ ],
+ "Rostdan ham": [
+  "Действительно",
+  "Really",
+  "Shınında da"
+ ],
+ "Rus tili": [
+  "Русский язык",
+  "Russian",
+  "Orıs tili"
+ ],
+ "Ro‘yxat tozalandi.": [
+  "Список очищен.",
+  "The list was cleared.",
+  "Dizim tazalandı."
+ ]
+}

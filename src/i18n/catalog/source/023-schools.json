@@ -1,0 +1,77 @@
+{
+  "Barcha maktablarni ishga tushirish": [
+    "Запустить все школы",
+    "Enable all schools",
+    "Barlıq mekteplerdi iske túsiriw"
+  ],
+  "Barcha maktablarni to‘xtatish": [
+    "Приостановить все школы",
+    "Pause all schools",
+    "Barlıq mekteplerdi toqtatıw"
+  ],
+  "Bosh sahifaga qaytish": [
+    "Вернуться на главную",
+    "Return to main school",
+    "Bas betke qaytıw"
+  ],
+  "Maktab": [
+    "Школа",
+    "School",
+    "Mektep"
+  ],
+  "Maktab nomi": [
+    "Название школы",
+    "School name",
+    "Mektep atı"
+  ],
+  "Maktab topilmadi.": [
+    "Школа не найдена.",
+    "School not found.",
+    "Mektep tabılmadı."
+  ],
+  "Maktablar va super adminlar": [
+    "Школы и суперадминистраторы",
+    "Schools and super admins",
+    "Mektepler hám super adminler"
+  ],
+  "Parol": [
+    "Пароль",
+    "Password",
+    "Parol"
+  ],
+  "Platformada rejalashtirilgan texnik ishlar olib borilmoqda.": [
+    "На платформе проводятся плановые технические работы.",
+    "The platform is undergoing scheduled maintenance.",
+    "Platformada josparlastırılǵan texnikalıq jumıslar alıp barılmaqta."
+  ],
+  "Super admin yaratish": [
+    "Создать суперадминистратора",
+    "Create super admin",
+    "Super admin jaratıw"
+  ],
+  "To‘liq ism": [
+    "Полное имя",
+    "Full name",
+    "Tolıq atı"
+  ],
+  "XP faqat o‘quvchilar uchun.": [
+    "XP доступен только ученикам.",
+    "XP is only for students.",
+    "XP tek oqıwshılar ushın."
+  ],
+  "Super admin": [
+    "Суперадминистратор",
+    "Super admin",
+    "Super admin"
+  ],
+  "Ko‘p maktab rejimi uchun PostgreSQL ulanishi kerak. Lokal baza maktablarni xavfsiz ajrata olmaydi.": [
+    "Для работы с несколькими школами требуется подключение PostgreSQL. Локальная база не может безопасно изолировать школы.",
+    "Multiple schools require a PostgreSQL connection. The local database cannot safely isolate schools.",
+    "Birneshe mektep rejimi ushın PostgreSQL baylanısı kerek. Lokal baza mekteplerdi qáwipsiz ajırata almaydı."
+  ],
+  "Bu login band. Boshqa login tanlang.": [
+    "Этот логин занят. Выберите другой.",
+    "This username is taken. Choose another.",
+    "Bul login bánt. Basqa login tańlań."
+  ]
+}

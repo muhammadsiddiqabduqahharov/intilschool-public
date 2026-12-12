@@ -1,0 +1,82 @@
+{
+ "{name} sinfi — login va parollar": [
+  "Класс {name} — логины и пароли",
+  "Class {name} — logins and passwords",
+  "{name} klası — loginler hám paroller"
+ ],
+ "{name} sinfi uchun login va parollar": [
+  "Логины и пароли для класса {name}",
+  "Logins and passwords for class {name}",
+  "{name} klası ushın loginler hám paroller"
+ ],
+ "Bu sinfda faol o‘quvchi yo‘q.": [
+  "В этом классе нет активных учеников.",
+  "This class has no active pupils.",
+  "Bul klasta aktiv oqıwshı joq."
+ ],
+ "Har bir o‘quvchi birinchi kirishda parolini almashtiradi. Ro‘yxatni tarqatib bo‘lgach yo‘q qiling.": [
+  "Каждый ученик меняет пароль при первом входе. После раздачи список уничтожьте.",
+  "Every pupil changes the password at first sign-in. Destroy the list once it is handed out.",
+  "Hár bir oqıwshı birinshi kiriwde parolın almastıradı. Dizimdi tarqatqannan keyin joq etiń."
+ ],
+ "Har bir o‘quvchi birinchi kirishda o‘z parolini almashtiradi.": [
+  "Каждый ученик меняет свой пароль при первом входе.",
+  "Every pupil changes their password at first sign-in.",
+  "Hár bir oqıwshı birinshi kiriwde óz parolın almastıradı."
+ ],
+ "Login va parollar tayyorlanmadi.": [
+  "Логины и пароли не подготовлены.",
+  "The logins and passwords could not be prepared.",
+  "Loginler hám paroller tayarlanbadı."
+ ],
+ "Login/parol": [
+  "Логин/пароль",
+  "Login/password",
+  "Login/parol"
+ ],
+ "Ro‘yxatni tarqatib bo‘lgach, qog‘ozni saqlab qo‘ymang.": [
+  "После раздачи не храните распечатку.",
+  "Do not keep the printout after handing it out.",
+  "Dizimdi tarqatqannan keyin qaǵazdı saqlap qoymań."
+ ],
+ "Ro‘yxatni chop eting yoki PDF sifatida saqlang: chop etish oynasida «PDF sifatida saqlash»ni tanlang.": [
+  "Распечатайте список или сохраните как PDF: в окне печати выберите «Сохранить как PDF».",
+  "Print the list or save it as PDF: choose “Save as PDF” in the print dialog.",
+  "Dizimdi baspaǵa beriń yamasa PDF túrinde saqlań: basıp shıǵarıw aynasında «PDF túrinde saqlaw»dı saylań."
+ ],
+ "Saqlangan parollarni hech kim o‘qiy olmaydi, shuning uchun ro‘yxat yangi vaqtinchalik parollar bilan tayyorlanadi.": [
+  "Сохранённые пароли прочитать невозможно, поэтому список готовится с новыми временными паролями.",
+  "Stored passwords cannot be read back, so the list is prepared with new temporary passwords.",
+  "Saqlanǵan parollerdi hesh kim oqıy almaydı, sonlıqtan dizim jańa waqıtsha paroller menen tayarlanadı."
+ ],
+ "Sinfdagi {count} o‘quvchining eski paroli shu zahoti ishlamay qoladi.": [
+  "Старые пароли {count} учеников класса перестанут работать немедленно.",
+  "The old passwords of the class's {count} pupils stop working immediately.",
+  "Klastaǵı {count} oqıwshınıń eski paroli sol waqıttıń ózinde islemeydi."
+ ],
+ "Tayyorlangan sana: {date}": [
+  "Подготовлено: {date}",
+  "Prepared: {date}",
+  "Tayarlanǵan sáne: {date}"
+ ],
+ "Vaqtinchalik parol": [
+  "Временный пароль",
+  "Temporary password",
+  "Waqıtsha parol"
+ ],
+ "Yangi parollar yaratish": [
+  "Создать новые пароли",
+  "Create new passwords",
+  "Jańa paroller jaratıw"
+ ],
+ "Chop etish / PDF": [
+  "Печать / PDF",
+  "Print / PDF",
+  "Baspa / PDF"
+ ],
+ "Sinf uchun login va parollar berildi": [
+  "Выданы логины и пароли для класса",
+  "Class logins and passwords issued",
+  "Klas ushın loginler hám paroller berildi"
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "3-soatdan keyin 50 daqiqalik katta tanaffus (10:25 – 11:15)": [
+  "Большая перемена 50 минут после 3-го урока (10:25 – 11:15)",
+  "A 50-minute long break after period 3 (10:25 – 11:15)",
+  "3-sabaqtan keyin 50 minutlıq úlken tanapis (10:25 – 11:15)"
+ ],
+ "Sinflarni qo‘shish, tahrirlash va ularning yo‘nalishini (aniq/tabiiy fanlar) belgilash.": [
+  "Добавление и изменение классов, выбор направления (точные/естественные науки).",
+  "Add and edit classes and set their stream (exact or natural sciences).",
+  "Klasslardı qosıw, ózgertiw hám baǵdarın (anıq/tábiyiy pánler) belgilew."
+ ],
+ "Yo‘nalish": [
+  "Направление",
+  "Stream",
+  "Baǵdar"
+ ],
+ "({minutes} min tanaffus)": [
+  " ({minutes} мин перемена)",
+  " ({minutes} min break)",
+  " ({minutes} min tanapis)"
+ ],
+ "Katta tanaffus · {minutes} daqiqa": [
+  "Большая перемена · {minutes} минут",
+  "Long break · {minutes} minutes",
+  "Úlken tanapis · {minutes} minut"
+ ]
+}

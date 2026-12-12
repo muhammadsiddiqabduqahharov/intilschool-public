@@ -1,0 +1,52 @@
+{
+ "{length} ta": [
+  "{length} шт.",
+  "{length}",
+  "{length} dana"
+ ],
+ "{period}-soat": [
+  "{period}-й урок",
+  "Period {period}",
+  "{period}-saat"
+ ],
+ "1-soat": [
+  "1-й урок",
+  "Period 1",
+  "1-saat"
+ ],
+ "2-soat": [
+  "2-й урок",
+  "Period 2",
+  "2-saat"
+ ],
+ "3-soat": [
+  "3-й урок",
+  "Period 3",
+  "3-saat"
+ ],
+ "4-soat": [
+  "4-й урок",
+  "Period 4",
+  "4-saat"
+ ],
+ "5-soat": [
+  "5-й урок",
+  "Period 5",
+  "5-saat"
+ ],
+ "6-soat": [
+  "6-й урок",
+  "Period 6",
+  "6-saat"
+ ],
+ "7-soat": [
+  "7-й урок",
+  "Period 7",
+  "7-saat"
+ ],
+ "8-soat": [
+  "8-й урок",
+  "Period 8",
+  "8-saat"
+ ]
+}

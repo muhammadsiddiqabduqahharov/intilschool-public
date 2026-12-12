@@ -1,0 +1,4 @@
+Contact: mailto:info@intilschool.uz
+Preferred-Languages: uz, ru, en
+Canonical: https://intilschool.uz/.well-known/security.txt
+Policy: https://intilschool.uz/

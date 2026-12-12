@@ -1,0 +1,8 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "ignorePatterns": ["**/node_modules/**", "dist/**", "build/**", "coverage/**", ".netlify/**", "scratch/**", "scripts/archive/**"],
+  "rules": {
+    "react/only-export-components": "off",
+    "react/set-state-in-effect": "off"
+  }
+}

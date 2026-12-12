@@ -1,0 +1,7 @@
+{
+  "{from}–{to} → {xp} XP": [
+    "От {from} до {to}: {xp} XP",
+    "From {from} to {to}: {xp} XP",
+    "{from}–{to} aralıǵı: {xp} XP"
+  ]
+}

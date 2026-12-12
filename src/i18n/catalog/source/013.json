@@ -1,0 +1,6 @@
+{
+ "{className} sinf": ["{className} класс", "Class {className}", "{className} klass"],
+ "{minutes} daqiqa": ["{minutes} мин", "{minutes} min", "{minutes} minut"],
+ "{count} dars": ["Уроков: {count}", "{count} lessons", "{count} sabaq"],
+ "{year}-yil": ["{year} год", "{year}", "{year}-jıl"]
+}

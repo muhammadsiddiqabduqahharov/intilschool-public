@@ -1,0 +1,992 @@
+{
+ "Tasdiqlash (+{value} XP)": [
+  "Подтвердить (+{value} XP)",
+  "Approve (+{value} XP)",
+  "Tastıyıqlaw (+{value} XP)"
+ ],
+ "Tasdiqlash huquqi yo‘q.": [
+  "Нет права на подтверждение.",
+  "No permission to approve.",
+  "Tastıyıqlaw huqıǵı joq."
+ ],
+ "Tasdiqlash kodi noto‘g‘ri yoki ishlatilgan.": [
+  "Код подтверждения неверен или уже использован.",
+  "The confirmation code is wrong or already used.",
+  "Tastıyıqlaw kodı qáte yamasa qollanılǵan."
+ ],
+ "Tasdiqlash uchun": [
+  "На подтверждение",
+  "To approve",
+  "Tastıyıqlaw ushın"
+ ],
+ "Tasdiqlash va {xpValue} XP berish": [
+  "Подтвердить и начислить {xpValue} XP",
+  "Approve and give {xpValue} XP",
+  "Tastıyıqlaw hám {xpValue} XP beriw"
+ ],
+ "Tasdiqlash va yuklash": [
+  "Подтвердить и загрузить",
+  "Confirm and download",
+  "Tastıyıqlaw hám júklew"
+ ],
+ "Tasdiqlash: YILNI YAKUNLASH": [
+  "Подтверждение: YILNI YAKUNLASH",
+  "Confirmation: YILNI YAKUNLASH",
+  "Tastıyıq: YILNI YAKUNLASH"
+ ],
+ "tasini «Qatnashdi»": [
+  "— «Присутствовал»",
+  "— \"Present\"",
+  "tasın «Qatnastı»"
+ ],
+ "Tavsif kiritilmagan…": [
+  "Описание не добавлено…",
+  "No description…",
+  "Táriyp kirgizilmegen…"
+ ],
+ "tavsiya etilgan {0} XP o‘rniga {1} XP — {2}": [
+  "вместо рекомендованных {0} XP — {1} XP — {2}",
+  "{1} XP instead of the suggested {0} XP — {2}",
+  "usınılǵan {0} XP ornına {1} XP — {2}"
+ ],
+ "Tavsiya etilgan {0} XP o‘zgartirilsa, sababini kamida {1} belgida yozing.": [
+  "Если меняете рекомендованные {0} XP, напишите причину не менее чем в {1} символах.",
+  "If you change the suggested {0} XP, write the reason in at least {1} characters.",
+  "Usınılǵan {0} XP ózgertilse, sebebin keminde {1} belgide jazıń."
+ ],
+ "Tavsiya etilgan {suggested} XP o‘zgartirildi — sababini yozing.": [
+  "Рекомендованные {suggested} XP изменены — укажите причину.",
+  "The suggested {suggested} XP was changed — write the reason.",
+  "Usınılǵan {suggested} XP ózgertildi — sebebin jazıń."
+ ],
+ "Tavsiya etilgan {suggestedXp} XP o‘zgartirildi — sababini yozing.": [
+  "Рекомендованные {suggestedXp} XP изменены — укажите причину.",
+  "The suggested {suggestedXp} XP was changed — write the reason.",
+  "Usınılǵan {suggestedXp} XP ózgertildi — sebebin jazıń."
+ ],
+ "Tavsiya etilgan XP:": [
+  "Рекомендуемые XP:",
+  "Suggested XP:",
+  "Usınılǵan XP:"
+ ],
+ "Tavsiya: {suggested}": [
+  "Рекомендация: {suggested}",
+  "Suggested: {suggested}",
+  "Usınıs: {suggested}"
+ ],
+ "Tayinlanmagan — maktab TOP-5 ni administrator belgilaydi.": [
+  "Не назначен — школьный ТОП-5 отмечает администратор.",
+  "Not appointed — the administrator marks the school TOP-5.",
+  "Tayınlanbaǵan — mektep TOP-5 ti administrator belgileydi."
+ ],
+ "Tayinlash": [
+  "Назначить",
+  "Appoint",
+  "Tayınlaw"
+ ],
+ "Tayinlov topilmadi.": [
+  "Назначение не найдено.",
+  "Appointment not found.",
+  "Tayınlaw tabılmadı."
+ ],
+ "Tayyor": [
+  "Готово",
+  "Ready",
+  "Tayar"
+ ],
+ "Tayyor yutuq qoidasi": [
+  "Готовое правило достижения",
+  "Preset achievement rule",
+  "Tayar jetiskenlik qaǵıydası"
+ ],
+ "Tayyorlanmoqda…": [
+  "Подготовка…",
+  "Preparing…",
+  "Tayarlanıp atır…"
+ ],
+ "Tashabbus va yetakchilik": [
+  "Инициатива и лидерство",
+  "Initiative and leadership",
+  "Baslama hám liderlik"
+ ],
+ "Tashabbus, jamoada ishlash va loyiha yuritish.": [
+  "Инициатива, работа в команде и управление проектами.",
+  "Initiative, teamwork and project management.",
+  "Baslama, komandada islew hám joybar júrgiziw."
+ ],
+ "Tashkiliy tuzilma": [
+  "Организационная структура",
+  "Organisational structure",
+  "Shólkemlik dúzilis"
+ ],
+ "Tashqi e’tirofi bor (musobaqa, sertifikat, loyiha) va boshqalarga namuna.": [
+  "Имеет внешнее признание (соревнование, сертификат, проект) и служит примером для других.",
+  "Has outside recognition (a competition, certificate or project) and sets an example for others.",
+  "Sırtqı tanıwı bar (jarıs, sertifikat, joybar) hám basqalarǵa úlgi."
+ ],
+ "Tashqi havolani ochish": [
+  "Открыть внешнюю ссылку",
+  "Open external link",
+  "Sırtqı siltemeni ashıw"
+ ],
+ "Tashqi platforma havolasi biriktirilgan.": [
+  "Прикреплена ссылка на внешнюю платформу.",
+  "A link to an external platform is attached.",
+  "Sırtqı platforma siltemesi biriktirilgen."
+ ],
+ "Teacher’s Choice": [
+  "Teacher’s Choice",
+  "Teacher’s Choice",
+  "Teacher’s Choice"
+ ],
+ "Teacher’s Choice XP qoidasi faol emas. Admin sozlamalarni tekshirsin.": [
+  "Правило XP «Teacher’s Choice» неактивно. Администратору следует проверить настройки.",
+  "The Teacher's Choice XP rule is inactive. The administrator should check the settings.",
+  "Teacher’s Choice XP qaǵıydası aktiv emes. Admin sazlamalardı tekserip shıqsın."
+ ],
+ "Tekshirilgan backup": [
+  "Проверенная резервная копия",
+  "Checked backup",
+  "Tekserilgen backup"
+ ],
+ "Tekshirilgan mezonlarda muammo topilmadi.": [
+  "По проверенным критериям проблем не найдено.",
+  "No problems found in the checked criteria.",
+  "Tekserilgen kriteriylerde mashqala tabılmadı."
+ ],
+ "Tekshirilmoqda...": [
+  "Проверка...",
+  "Checking...",
+  "Tekserilip atır..."
+ ],
+ "Tekshiruv natijalari": [
+  "Результаты проверки",
+  "Check results",
+  "Tekseriw nátiyjeleri"
+ ],
+ "Tekshiruvda": [
+  "На проверке",
+  "Under review",
+  "Tekseriwde"
+ ],
+ "Tekshiruvga yuborish": [
+  "Отправить на проверку",
+  "Send for review",
+  "Tekseriwge jiberiw"
+ ],
+ "Telefon": [
+  "Телефон",
+  "Phone",
+  "Telefon"
+ ],
+ "Telefon raqam": [
+  "Номер телефона",
+  "Phone number",
+  "Telefon nomeri"
+ ],
+ "Telefon raqam {phone} belgidan oshmasin.": [
+  "Номер телефона не должен превышать {phone} символов.",
+  "The phone number must not exceed {phone} characters.",
+  "Telefon nomeri {phone} belgiden aspasın."
+ ],
+ "Telefon:": [
+  "Телефон:",
+  "Phone:",
+  "Telefon:"
+ ],
+ "Texnik ishlar izohi 10–300 belgi bo‘lishi kerak.": [
+  "Пояснение о технических работах должно содержать 10–300 символов.",
+  "The maintenance note must be 10–300 characters.",
+  "Texnikalıq jumıslar túsindirmesi 10–300 belgi bolıwı kerek."
+ ],
+ "Texnik ishlar rejimi yoqildi": [
+  "Режим технических работ включён",
+  "Maintenance mode is on",
+  "Texnikalıq jumıslar rejimi qosıldı"
+ ],
+ "Texnik rejim": [
+  "Технический режим",
+  "Maintenance mode",
+  "Texnikalıq rejim"
+ ],
+ "Texnik rejim sabab kirish bloklandi": [
+  "Вход заблокирован из-за технического режима",
+  "Sign-in blocked by maintenance mode",
+  "Texnikalıq rejim sebepli kiriw bloklandı"
+ ],
+ "Texnik rejimni o‘zgartirib bo‘lmadi.": [
+  "Не удалось изменить технический режим.",
+  "Could not change maintenance mode.",
+  "Texnikalıq rejimdi ózgertip bolmadı."
+ ],
+ "Texnik xizmat rejimi": [
+  "Режим технического обслуживания",
+  "Maintenance mode",
+  "Texnikalıq xızmet rejimi"
+ ],
+ "Tiklanmoqda…": [
+  "Восстановление…",
+  "Restoring…",
+  "Tiklenip atır…"
+ ],
+ "Tiklash backupi": [
+  "Резервная копия для восстановления",
+  "Recovery backup",
+  "Tiklew backupı"
+ ],
+ "Tiklash backupi hali yaratilmagan": [
+  "Резервная копия для восстановления ещё не создана",
+  "No recovery backup has been made yet",
+  "Tiklew backupı ele jaratılmaǵan"
+ ],
+ "Tiklash backupi yuklandi": [
+  "Резервная копия для восстановления скачана",
+  "Recovery backup downloaded",
+  "Tiklew backupı júklendi"
+ ],
+ "Tiklash backupi yuklandi. Uni xavfsiz joyda saqlang.": [
+  "Резервная копия для восстановления скачана. Храните её в надёжном месте.",
+  "Recovery backup downloaded. Keep it somewhere safe.",
+  "Tiklew backupı júklendi. Onı qáwipsiz jerde saqlań."
+ ],
+ "Tiklash backupi yuklanmadi.": [
+  "Резервная копия для восстановления не скачалась.",
+  "The recovery backup did not download.",
+  "Tiklew backupı júklenbedi."
+ ],
+ "Tiklash backupini yuklash": [
+  "Скачать резервную копию для восстановления",
+  "Download the recovery backup",
+  "Tiklew backupın júklew"
+ ],
+ "Tiklash fayli va login hashlariga faqat administrator kira oladi.": [
+  "Доступ к файлу восстановления и хешам логинов есть только у администратора.",
+  "Only the administrator can access the recovery file and login hashes.",
+  "Tiklew faylına hám login hashlarına tek administrator kire aladı."
+ ],
+ "Tiklash kodlarini hozir xavfsiz joyga saqlang — ular qayta ko‘rsatilmaydi va har biri bir marta ishlaydi.": [
+  "Сохраните коды восстановления в надёжном месте сейчас — они больше не будут показаны, и каждый работает один раз.",
+  "Save the recovery codes somewhere safe now — they will not be shown again and each works once.",
+  "Tiklew kodların házir qáwipsiz jerge saqlań — olar qayta kórsetilmeydi hám hár biri bir ret isleydi."
+ ],
+ "Tiklashni tasdiqlang.": [
+  "Подтвердите восстановление.",
+  "Confirm the restore.",
+  "Tiklewdi tastıyıqlań."
+ ],
+ "Til sertifikatlari": [
+  "Языковые сертификаты",
+  "Language certificates",
+  "Til sertifikatları"
+ ],
+ "Tillar": [
+  "Языки",
+  "Languages",
+  "Tiller"
+ ],
+ "Tillar va adabiyot": [
+  "Языки и литература",
+  "Languages and literature",
+  "Tiller hám ádebiyat"
+ ],
+ "Tizim ishlamoqda, tavsiyalar bor": [
+  "Система работает, есть рекомендации",
+  "The system is running, with recommendations",
+  "Sistema islep tur, usınıslar bar"
+ ],
+ "Tizim salomatligi": [
+  "Состояние системы",
+  "System health",
+  "Sistema salamatlıǵı"
+ ],
+ "Tizimda faqat bitta faol admin bor. Favqulodda holat uchun yana bir admin yarating.": [
+  "В системе только один активный администратор. Создайте ещё одного на случай чрезвычайной ситуации.",
+  "There is only one active administrator. Create another for emergencies.",
+  "Sistemada tek bir aktiv admin bar. Tosattan bolatuǵın jaǵday ushın jáne bir admin jaratıń."
+ ],
+ "Tizimdagi oxirgi faol administratorni o‘chirib bo‘lmaydi.": [
+  "Нельзя удалить последнего активного администратора системы.",
+  "The last active administrator cannot be deleted.",
+  "Sistemadaǵı sońǵı aktiv administratordı óshirip bolmaydı."
+ ],
+ "Tizimdan chiqildi": [
+  "Вы вышли из системы",
+  "Signed out",
+  "Sistemadan shıǵıldı"
+ ],
+ "Tizimdan chiqish tasdiqlanmadi. Internetni tekshirib, qayta urinib ko‘ring; sessiyangiz hali ochiq bo‘lishi mumkin.": [
+  "Выход не подтверждён. Проверьте интернет и попробуйте снова; ваш сеанс может быть ещё открыт.",
+  "Sign-out was not confirmed. Check your internet and try again; your session may still be open.",
+  "Sistemadan shıǵıw tastıyıqlanbadı. Internetti tekserip, qayta urınıp kóriń; seansıńız ele ashıq bolıwı múmkin."
+ ],
+ "Tizimga kirildi": [
+  "Вы вошли в систему",
+  "Signed in",
+  "Sistemaǵa kirildi"
+ ],
+ "Tizimga qayta kiring.": [
+  "Войдите в систему снова.",
+  "Sign in again.",
+  "Sistemaǵa qayta kiriń."
+ ],
+ "TOEFL iBT": [
+  "TOEFL iBT",
+  "TOEFL iBT",
+  "TOEFL iBT"
+ ],
+ "Tomosha qilish": [
+  "Смотреть",
+  "Watch",
+  "Tamasha etiw"
+ ],
+ "TOP-5 ni belgilash": [
+  "Отметить ТОП-5",
+  "Mark the TOP-5",
+  "TOP-5 ti belgilew"
+ ],
+ "TOPIK (koreys tili)": [
+  "TOPIK (корейский язык)",
+  "TOPIK (Korean)",
+  "TOPIK (koreya tili)"
+ ],
+ "TORFL (rus tili)": [
+  "ТРКИ (русский язык)",
+  "TORFL (Russian)",
+  "TORFL (orıs tili)"
+ ],
+ "Toshkent shahri": [
+  "город Ташкент",
+  "Tashkent city",
+  "Tashkent qalası"
+ ],
+ "Tugash vaqti": [
+  "Время окончания",
+  "End time",
+  "Tawsılıw waqtı"
+ ],
+ "Tugash vaqti *": [
+  "Время окончания *",
+  "End time *",
+  "Tawsılıw waqtı *"
+ ],
+ "Tugash vaqti boshlanish vaqtidan keyin bo‘lishi kerak.": [
+  "Время окончания должно быть позже времени начала.",
+  "The end time must be after the start time.",
+  "Tawsılıw waqtı baslanıw waqtınan keyin bolıwı kerek."
+ ],
+ "Tuman": [
+  "Район",
+  "District",
+  "Rayon"
+ ],
+ "Tuman → xalqaro, 1–3-o‘rin": [
+  "Район → международный, 1–3-е место",
+  "District → international, 1st–3rd place",
+  "Rayon → xalıqaralıq, 1–3-orın"
+ ],
+ "Tuman bosqichi — 1-o‘rin": [
+  "Районный этап — 1-е место",
+  "District stage — 1st place",
+  "Rayon basqıshı — 1-orın"
+ ],
+ "Tuman bosqichi — 2-o‘rin": [
+  "Районный этап — 2-е место",
+  "District stage — 2nd place",
+  "Rayon basqıshı — 2-orın"
+ ],
+ "Tuman bosqichi — 3-o‘rin": [
+  "Районный этап — 3-е место",
+  "District stage — 3rd place",
+  "Rayon basqıshı — 3-orın"
+ ],
+ "Turi": [
+  "Тип",
+  "Type",
+  "Túri"
+ ],
+ "Turli vaziyatlarda o‘zi to‘g‘ri va barqaror qo‘llaydi.": [
+  "Сам правильно и уверенно применяет в разных ситуациях.",
+  "Applies it correctly and consistently in different situations on their own.",
+  "Hár qıylı jaǵdaylarda óz betinshe durıs hám turaqlı qollanadı."
+ ],
+ "Tuzatish so‘rovi faqat o‘z profilingiz uchun.": [
+  "Запрос на исправление — только для вашего профиля.",
+  "A correction request is only for your own profile.",
+  "Dúzetiw sorawı tek óz profilińiz ushın."
+ ],
+ "Tug‘ilgan sana": [
+  "Дата рождения",
+  "Date of birth",
+  "Tuwılǵan sáne"
+ ],
+ "Tug‘ilgan sana noto‘g‘ri yoki kelajakdagi sana kiritilgan.": [
+  "Неверная дата рождения или указана дата в будущем.",
+  "The date of birth is invalid or in the future.",
+  "Tuwılǵan sáne qáte yamasa keleshektegi sáne kirgizilgen."
+ ],
+ "Tushlik": [
+  "Обед",
+  "Lunch",
+  "Túski awqat"
+ ],
+ "Tushlik va dam olish vaqti": [
+  "Время обеда и отдыха",
+  "Lunch and rest time",
+  "Túski awqat hám dem alıw waqtı"
+ ],
+ "to‘garagini jadvaldan o‘chirmoqchimisiz?": [
+  "— удалить этот кружок из расписания?",
+  "— remove this club from the timetable?",
+  "úyirmesin kesteden óshirmekshisiz be?"
+ ],
+ "To‘garak belgilanmagan": [
+  "Кружок не указан",
+  "No club set",
+  "Úyirme belgilenbegen"
+ ],
+ "To‘garak haqida qo‘shimcha ma’lumot": [
+  "Дополнительная информация о кружке",
+  "More about the club",
+  "Úyirme haqqında qosımsha maǵlıwmat"
+ ],
+ "To‘garak jadvaldan o‘chirildi.": [
+  "Кружок удалён из расписания.",
+  "The club was removed from the timetable.",
+  "Úyirme kesteden óshirildi."
+ ],
+ "To‘garak jadvalga qo‘shildi.": [
+  "Кружок добавлен в расписание.",
+  "The club was added to the timetable.",
+  "Úyirme kestege qosıldı."
+ ],
+ "To‘garak jadvali": [
+  "Расписание кружков",
+  "Club timetable",
+  "Úyirme kestesi"
+ ],
+ "To‘garak jadvali hali kiritilmagan": [
+  "Расписание кружков ещё не внесено",
+  "The club timetable has not been entered yet",
+  "Úyirme kestesi ele kirgizilmegen"
+ ],
+ "To‘garak jadvali ma’lumotlarini tekshiring.": [
+  "Проверьте данные расписания кружков.",
+  "Check the club timetable details.",
+  "Úyirme kestesi maǵlıwmatların tekseriń."
+ ],
+ "To‘garak jadvali yangilandi.": [
+  "Расписание кружков обновлено.",
+  "The club timetable was updated.",
+  "Úyirme kestesi jańalandı."
+ ],
+ "To‘garak jadvali yuklanmadi": [
+  "Расписание кружков не загрузилось",
+  "The club timetable did not load",
+  "Úyirme kestesi júklenbedi"
+ ],
+ "To‘garak nomi *": [
+  "Название кружка *",
+  "Club name *",
+  "Úyirme atı *"
+ ],
+ "To‘garak nomi, rahbari, haftaning kuni va vaqt oralig‘ini belgilang.": [
+  "Укажите название кружка, руководителя, день недели и время.",
+  "Set the club name, leader, weekday and time.",
+  "Úyirme atın, basshısın, hápte kúnin hám waqıt aralıǵın belgileń."
+ ],
+ "To‘garak qo‘shildi": [
+  "Кружок добавлен",
+  "Club added",
+  "Úyirme qosıldı"
+ ],
+ "To‘garak qo‘shish": [
+  "Добавить кружок",
+  "Add club",
+  "Úyirme qosıw"
+ ],
+ "To‘garak rahbari (Ustoz) *": [
+  "Руководитель кружка (учитель) *",
+  "Club leader (teacher) *",
+  "Úyirme basshısı (Muǵallim) *"
+ ],
+ "To‘garak saqlanmadi.": [
+  "Кружок не сохранён.",
+  "The club was not saved.",
+  "Úyirme saqlanbadı."
+ ],
+ "To‘garak topilmadi.": [
+  "Кружок не найден.",
+  "Club not found.",
+  "Úyirme tabılmadı."
+ ],
+ "To‘garak yangilandi": [
+  "Кружок обновлён",
+  "Club updated",
+  "Úyirme jańalandı"
+ ],
+ "To‘garak o‘chirildi": [
+  "Кружок удалён",
+  "Club deleted",
+  "Úyirme óshirildi"
+ ],
+ "To‘garak o‘chirilmadi.": [
+  "Кружок не удалён.",
+  "The club was not deleted.",
+  "Úyirme óshirilmedi."
+ ],
+ "To‘garaklar": [
+  "Кружки",
+  "Clubs",
+  "Úyirmeler"
+ ],
+ "To‘garaklar e’lon qilingach shu yerda ko‘rinadi.": [
+  "Кружки появятся здесь после публикации.",
+  "Clubs appear here once published.",
+  "Úyirmeler járiyalanǵannan keyin usı jerde kórinedi."
+ ],
+ "To‘garaklar jadvali": [
+  "Расписание кружков",
+  "Club timetable",
+  "Úyirmeler kestesi"
+ ],
+ "To‘garaklar:": [
+  "Кружки:",
+  "Clubs:",
+  "Úyirmeler:"
+ ],
+ "To‘garakni tahrirlash": [
+  "Редактировать кружок",
+  "Edit club",
+  "Úyirmeni ózgertiw"
+ ],
+ "To‘garakni o‘chirish": [
+  "Удалить кружок",
+  "Delete club",
+  "Úyirmeni óshiriw"
+ ],
+ "To‘garakning maqsadi, talablari yoki rejasi haqida qisqacha…": [
+  "Кратко о цели, требованиях или плане кружка…",
+  "Briefly: the club's aim, requirements or plan…",
+  "Úyirmeniń maqseti, talapları yamasa rejesi haqqında qısqasha…"
+ ],
+ "To‘liq manzil": [
+  "Полный адрес",
+  "Full address",
+  "Tolıq mánzil"
+ ],
+ "To‘liq matn": [
+  "Полный текст",
+  "Full text",
+  "Tolıq tekst"
+ ],
+ "To‘liq yutuqlar arxivi": [
+  "Полный архив достижений",
+  "Full achievement archive",
+  "Tolıq jetiskenlikler arxivi"
+ ],
+ "To‘xtatilmoqda...": [
+  "Остановка...",
+  "Stopping...",
+  "Toqtatılıp atır..."
+ ],
+ "Umumiy tahlil": [
+  "Общая аналитика",
+  "Overview",
+  "Ulıwma talqılaw"
+ ],
+ "Umumiy to‘garaklar": [
+  "Общие кружки",
+  "General clubs",
+  "Ulıwma úyirmeler"
+ ],
+ "Umumiy XP": [
+  "Всего XP",
+  "Total XP",
+  "Ulıwma XP"
+ ],
+ "Uni Netlify Environment Variables ichida Functions scope bilan kiriting va saytni qayta deploy qiling.": [
+  "Добавьте его в Netlify Environment Variables с областью Functions и заново разверните сайт.",
+  "Add it in Netlify Environment Variables with the Functions scope and redeploy the site.",
+  "Onı Netlify Environment Variables ishinde Functions scope penen kirgiziń hám saytti qayta deploy etiń."
+ ],
+ "Urinishlar limiti tugadi. 15 daqiqadan keyin qayta urinib ko‘ring.": [
+  "Лимит попыток исчерпан. Попробуйте снова через 15 минут.",
+  "The attempt limit was reached. Try again in 15 minutes.",
+  "Urınıwlar limiti tawsıldı. 15 minuttan keyin qayta urınıp kóriń."
+ ],
+ "useAccessibility AccessibilityProvider ichida ishlatilishi kerak.": [
+  "useAccessibility должен использоваться внутри AccessibilityProvider.",
+  "useAccessibility must be used inside AccessibilityProvider.",
+  "useAccessibility AccessibilityProvider ishinde qollanılıwı kerek."
+ ],
+ "useAuth must be used inside AuthProvider": [
+  "useAuth должен использоваться внутри AuthProvider",
+  "useAuth must be used inside AuthProvider",
+  "useAuth AuthProvider ishinde qollanılıwı kerek"
+ ],
+ "useTheme ThemeProvider ichida ishlatilishi kerak.": [
+  "useTheme должен использоваться внутри ThemeProvider.",
+  "useTheme must be used inside ThemeProvider.",
+  "useTheme ThemeProvider ishinde qollanılıwı kerek."
+ ],
+ "Ustoz": [
+  "Учитель",
+  "Teacher",
+  "Muǵallim"
+ ],
+ "Ustoz e’tirofi": [
+  "Признание учителя",
+  "Teacher recognition",
+  "Muǵallim tanıwı"
+ ],
+ "Ustoz e’tirofi yangilandi": [
+  "Признание учителя обновлено",
+  "Teacher recognition updated",
+  "Muǵallim tanıwı jańalandı"
+ ],
+ "Ustoz F.I.Sh. / Fan": [
+  "Ф.И.О. учителя / предмет",
+  "Teacher's full name / subject",
+  "Muǵallim F.A.Á. / Pán"
+ ],
+ "Ustoz mehnati — maktab yutug‘i": [
+  "Труд учителя — достижение школы",
+  "A teacher's work is the school's achievement",
+  "Muǵallim miyneti — mektep jetiskenligi"
+ ],
+ "Ustoz rasmiy taqdirlandi.": [
+  "Учитель официально награждён.",
+  "The teacher has been officially awarded.",
+  "Muǵallim rásmiy sıylıqlandı."
+ ],
+ "Ustoz sertifikatini faqat admin tasdiqlaydi.": [
+  "Сертификат учителя подтверждает только администратор.",
+  "Only the administrator approves a teacher's certificate.",
+  "Muǵallim sertifikatın tek admin tastıyıqlaydı."
+ ],
+ "Ustoz sertifikatini ustozning o‘zi yoki admin kiritadi.": [
+  "Сертификат учителя вносит сам учитель или администратор.",
+  "A teacher's certificate is entered by the teacher or the administrator.",
+  "Muǵallim sertifikatın muǵallimniń ózi yamasa admin kirgizedi."
+ ],
+ "Ustoz taqdirlandi": [
+  "Учитель награждён",
+  "Teacher awarded",
+  "Muǵallim sıylıqlandı"
+ ],
+ "Ustoz va fan mos emas.": [
+  "Учитель и предмет не совпадают.",
+  "The teacher and subject do not match.",
+  "Muǵallim hám pán sáykes emes."
+ ],
+ "Ustoz shu vaqtda boshqa mashg‘ulotda band.": [
+  "Учитель в это время занят на другом занятии.",
+  "The teacher is busy with another session at this time.",
+  "Muǵallim usı waqıtta basqa sabaqta bánt."
+ ],
+ "Ustoz, fan yoki to‘garak qidirish…": [
+  "Поиск учителя, предмета или кружка…",
+  "Search for a teacher, subject or club…",
+  "Muǵallim, pán yamasa úyirme izlew…"
+ ],
+ "Ustozlar": [
+  "Учителя",
+  "Teachers",
+  "Muǵallimler"
+ ],
+ "Ustozlar e’tirofi": [
+  "Признание учителей",
+  "Teacher recognition",
+  "Muǵallimler tanıwı"
+ ],
+ "Ustozlar e’tirofi yuklanmadi": [
+  "Признание учителей не загрузилось",
+  "Teacher recognition did not load",
+  "Muǵallimler tanıwı júklenbedi"
+ ],
+ "Ustozlar yuklanmadi. Sahifani yangilang.": [
+  "Учителя не загрузились. Обновите страницу.",
+  "Teachers did not load. Refresh the page.",
+  "Muǵallimler júklenbedi. Betti jańalań."
+ ],
+ "Ustozni tanlang": [
+  "Выберите учителя",
+  "Choose a teacher",
+  "Muǵallimdi tańlań"
+ ],
+ "Ustozni tanlang.": [
+  "Выберите учителя.",
+  "Choose a teacher.",
+  "Muǵallimdi tańlań."
+ ],
+ "Ustozni taqdirlash": [
+  "Наградить учителя",
+  "Award a teacher",
+  "Muǵallimdi sıylıqlaw"
+ ],
+ "Ustozning natijasi va taqdirlash sababi…": [
+  "Результат учителя и причина награды…",
+  "The teacher's result and the reason for the award…",
+  "Muǵallimniń nátiyjesi hám sıylıqlaw sebebi…"
+ ],
+ "Ustozning yutuqlari": [
+  "Достижения учителя",
+  "The teacher's achievements",
+  "Muǵallimniń jetiskenlikleri"
+ ],
+ "Ushbu podcast epizodi tafsilotlari.": [
+  "Подробности этого выпуска подкаста.",
+  "Details of this podcast episode.",
+  "Usı podcast epizodınıń tolıq maǵlıwmatı."
+ ],
+ "uchun yangi parolni admin belgilaydi. Saqlangach foydalanuvchining eski sessiyalari yopiladi.": [
+  "— новый пароль задаёт администратор. После сохранения прежние сеансы пользователя закрываются.",
+  "— the administrator sets the new password. Once saved, the user's old sessions are closed.",
+  "ushın jańa paroldi admin belgileydi. Saqlanǵannan keyin paydalanıwshınıń eski seansları jabıladı."
+ ],
+ "Va’dasini bajaradi, qoidaga amal qiladi.": [
+  "Выполняет обещания и соблюдает правила.",
+  "Keeps promises and follows the rules.",
+  "Wádesin orınlaydı, qaǵıydaǵa ámel etedi."
+ ],
+ "Vaqt": [
+  "Время",
+  "Time",
+  "Waqıt"
+ ],
+ "Vaqtinchalik parol (bo‘sh qoldirilsa avtomatik yaratiladi)": [
+  "Временный пароль (если оставить пустым, создаётся автоматически)",
+  "Temporary password (created automatically if left empty)",
+  "Waqıtsha parol (bos qaldırılsa avtomat jaratıladı)"
+ ],
+ "Vaqtinchalik parol filtrini olib tashlash": [
+  "Снять фильтр временных паролей",
+  "Remove the temporary password filter",
+  "Waqıtsha parol filtrin alıp taslaw"
+ ],
+ "Vaqtinchalik parolni almashtiring": [
+  "Смените временный пароль",
+  "Change the temporary password",
+  "Waqıtsha paroldi almastırıń"
+ ],
+ "Vaqtinchalik to‘xtatish": [
+  "Временно остановить",
+  "Pause",
+  "Waqıtsha toqtatıw"
+ ],
+ "Video": [
+  "Видео",
+  "Video",
+  "Video"
+ ],
+ "Video preview": [
+  "Предпросмотр видео",
+  "Video preview",
+  "Video preview"
+ ],
+ "Viloyat": [
+  "Область",
+  "Region",
+  "Wálayat"
+ ],
+ "Viloyat / Shahar": [
+  "Область / город",
+  "Region / city",
+  "Wálayat / Qala"
+ ],
+ "Viloyat bosqichi — 1-o‘rin": [
+  "Областной этап — 1-е место",
+  "Regional stage — 1st place",
+  "Wálayat basqıshı — 1-orın"
+ ],
+ "Viloyat bosqichi — 2-o‘rin": [
+  "Областной этап — 2-е место",
+  "Regional stage — 2nd place",
+  "Wálayat basqıshı — 2-orın"
+ ],
+ "Viloyat bosqichi — 3-o‘rin": [
+  "Областной этап — 3-е место",
+  "Regional stage — 3rd place",
+  "Wálayat basqıshı — 3-orın"
+ ],
+ "Volontyorlik": [
+  "Волонтёрство",
+  "Volunteering",
+  "Volontyorlıq"
+ ],
+ "Volontyorlik, mas’uliyat va jamiyatga foyda.": [
+  "Волонтёрство, ответственность и польза обществу.",
+  "Volunteering, responsibility and service to the community.",
+  "Volontyorlıq, juwapkershilik hám jámiyetke payda."
+ ],
+ "Xato": [
+  "Ошибка",
+  "Error",
+  "Qáte"
+ ],
+ "Xatolik": [
+  "Ошибка",
+  "Error",
+  "Qátelik"
+ ],
+ "Xavfsiz internet madaniyati": [
+  "Культура безопасного интернета",
+  "Safe internet habits",
+  "Qáwipsiz internet mádeniyatı"
+ ],
+ "Xavfsiz snapshot yaratildi.": [
+  "Безопасный снимок создан.",
+  "Safe snapshot created.",
+  "Qáwipsiz snapshot jaratıldı."
+ ],
+ "Xavfsizlik tokeni olinmadi. Sahifani yangilang.": [
+  "Не удалось получить токен безопасности. Обновите страницу.",
+  "Could not get a security token. Refresh the page.",
+  "Qáwipsizlik tokeni alınbadı. Betti jańalań."
+ ],
+ "Xavfsizlik uchun barcha faol sessiyalar yopiladi. Tiklangach backup yaratilgan vaqtdagi admin login bilan qayta kirasiz.": [
+  "В целях безопасности все активные сеансы будут закрыты. После восстановления войдите с логином администратора на момент создания резервной копии.",
+  "For security, all active sessions are closed. After the restore, sign in with the admin login from when the backup was made.",
+  "Qáwipsizlik ushın barlıq aktiv seanslar jabıladı. Tiklengennen keyin backup jaratılǵan waqıttaǵı admin login menen qayta kiresiz."
+ ],
+ "Xodim": [
+  "Сотрудник",
+  "Staff member",
+  "Xızmetker"
+ ],
+ "Xona": [
+  "Кабинет",
+  "Room",
+  "Xana"
+ ],
+ "Xona / Joy": [
+  "Кабинет / место",
+  "Room / place",
+  "Xana / Orın"
+ ],
+ "Xona belgilanmagan": [
+  "Кабинет не указан",
+  "No room set",
+  "Xana belgilenbegen"
+ ],
+ "XP 0 dan {MAX_CERTIFICATE_XP} gacha bo‘lsin.": [
+  "XP должно быть от 0 до {MAX_CERTIFICATE_XP}.",
+  "XP must be between 0 and {MAX_CERTIFICATE_XP}.",
+  "XP 0-den {MAX_CERTIFICATE_XP}-ǵa shekem bolsın."
+ ],
+ "XP bekor qilindi": [
+  "XP отменены",
+  "XP revoked",
+  "XP biykar etildi"
+ ],
+ "XP bekor qilinmadi.": [
+  "XP не отменены.",
+  "The XP was not revoked.",
+  "XP biykar etilmedi."
+ ],
+ "XP berildi": [
+  "XP начислены",
+  "XP given",
+  "XP berildi"
+ ],
+ "XP berilgach oylik va yillik natijalar avtomatik hisoblanadi.": [
+  "После начисления XP месячные и годовые результаты рассчитываются автоматически.",
+  "Once XP is given, monthly and yearly results are calculated automatically.",
+  "XP berilgennen keyin aylıq hám jıllıq nátiyjeler avtomat esaplanadı."
+ ],
+ "XP berish": [
+  "Начислить XP",
+  "Give XP",
+  "XP beriw"
+ ],
+ "XP boshqarish": [
+  "Управление XP",
+  "Manage XP",
+  "XP basqarıw"
+ ],
+ "XP foydalanuvchiga qo‘shildi.": [
+  "XP добавлены пользователю.",
+  "XP added to the user.",
+  "XP paydalanıwshıǵa qosıldı."
+ ],
+ "XP izohi": [
+  "Комментарий к XP",
+  "XP note",
+  "XP túsindirmesi"
+ ],
+ "XP kimga beriladi?": [
+  "Кому начисляются XP?",
+  "Who gets the XP?",
+  "XP kimge beriledi?"
+ ],
+ "XP ma’lumotlari yuklanmadi": [
+  "Данные XP не загрузились",
+  "XP data did not load",
+  "XP maǵlıwmatları júklenbedi"
+ ],
+ "XP mezoni": [
+  "Критерий XP",
+  "XP criterion",
+  "XP kriteriyi"
+ ],
+ "XP mezoni o‘zgargan. Sahifani yangilang.": [
+  "Критерий XP изменился. Обновите страницу.",
+  "The XP criterion has changed. Refresh the page.",
+  "XP kriteriyi ózgergen. Betti jańalań."
+ ],
+ "XP miqdori": [
+  "Количество XP",
+  "XP amount",
+  "XP muǵdarı"
+ ],
+ "XP miqdorini tasdiqlovchi belgilaydi.": [
+  "Количество XP определяет подтверждающий.",
+  "The approver sets the XP amount.",
+  "XP muǵdarın tastıyıqlawshı belgileydi."
+ ],
+ "XP qaytarib olindi. Yozuv sababi bilan tarixda saqlanadi.": [
+  "XP отозваны. Запись с причиной сохраняется в истории.",
+  "The XP was taken back. The record is kept in the history with its reason.",
+  "XP qaytarıp alındı. Jazıw sebebi menen tariyxta saqlanadı."
+ ],
+ "XP qoidasi": [
+  "Правило XP",
+  "XP rule",
+  "XP qaǵıydası"
+ ],
+ "XP saqlanmadi.": [
+  "XP не сохранены.",
+  "The XP was not saved.",
+  "XP saqlanbadı."
+ ],
+ "XP tarixi": [
+  "История XP",
+  "XP history",
+  "XP tariyxı"
+ ],
+ "XP o‘quvchiga va {length} nafar fan ustoziga qo‘shildi.": [
+  "XP добавлены ученику и учителям предмета: {length}.",
+  "XP added to the student and {length} subject teachers.",
+  "XP oqıwshıǵa hám {length} pán muǵallimine qosıldı."
+ ],
+ "XP: tavsiya {xpSuggested} → berilgan {xpAwarded}{value}": [
+  "XP: рекомендовано {xpSuggested} → начислено {xpAwarded}{value}",
+  "XP: suggested {xpSuggested} → given {xpAwarded}{value}",
+  "XP: usınıs {xpSuggested} → berilgen {xpAwarded}{value}"
+ ],
+ "XP’ni qaytarib olish": [
+  "Отозвать XP",
+  "Take back XP",
+  "XP-dı qaytarıp alıw"
+ ],
+ "XP’ni qaytarib olish sababini kamida {0} belgida yozing.": [
+  "Напишите причину отзыва XP не менее чем в {0} символах.",
+  "Write the reason for taking back the XP in at least {0} characters.",
+  "XP-dı qaytarıp alıw sebebin keminde {0} belgide jazıń."
+ ],
+ "Xulq-atvor": [
+  "Поведение",
+  "Behaviour",
+  "Minez-qulıq"
+ ]
+}

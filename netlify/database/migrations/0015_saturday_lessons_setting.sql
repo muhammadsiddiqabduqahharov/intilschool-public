@@ -1,0 +1,2 @@
+ALTER TABLE schools
+  ADD COLUMN IF NOT EXISTS saturday_lessons_enabled BOOLEAN NOT NULL DEFAULT FALSE;

@@ -1,0 +1,637 @@
+{
+  "“{title}” (+{xp} XP) yozuvi bazadan butunlay o‘chiriladi (audit jurnalida saqlanadi).": [
+    "Запись «{title}» (+{xp} XP) будет полностью удалена из базы данных (сохранится в журнале аудита).",
+    "Record \"{title}\" (+{xp} XP) will be permanently deleted from the database (kept in audit log).",
+    "“{title}” (+{xp} XP) jazıwı bazadan pútkilley óshiriledi (audit jurnalında saqlanadı)."
+  ],
+  "«{title}» ta’tilini o‘chirishni tasdiqlaysizmi?": [
+    "Подтвердить удаление каникул «{title}»?",
+    "Confirm deleting the break \"{title}\"?",
+    "«{title}» kanikulın óshiriwdi tastıyıqlaysız ba?"
+  ],
+  "{count} kun": [
+    "{count} дн.",
+    "{count} days",
+    "{count} kún"
+  ],
+  "{holderName} · {title}. {value}Sertifikat yozuvi bazadan butunlay o‘chiriladi (audit jurnalida saqlanadi).": [
+    "{holderName} · {title}. {value}Запись сертификата будет полностью удалена (сохранится в журнале аудита).",
+    "{holderName} · {title}. {value}The certificate record will be permanently deleted (kept in audit log).",
+    "{holderName} · {title}. {value}Sertifikat jazıwı bazadan pútkilley óshiriledi (audit jurnalında saqlanadı)."
+  ],
+  "{holderName} sertifikati ma’lumotlarini yangilang; bog‘liq XP va sana shu zahoti yangilanadi.": [
+    "Обновите данные сертификата ({holderName}); связанные XP и дата обновятся сразу.",
+    "Update certificate details for {holderName}; linked XP and date will update immediately.",
+    "{holderName} sertifikatı maǵlıwmatların jańalań; baylanıslı XP hám sáne dárhal jańalanadı."
+  ],
+  "{value} uchun yutuq ma’lumotlarini yangilang.": [
+    "Обновите данные достижения для {value}.",
+    "Update achievement details for {value}.",
+    "{value} ushın jetiskenlik maǵlıwmatların jańalań."
+  ],
+  "🏖️ Ta’til davri · Darslar to‘xtatilgan": [
+    "🏖️ Период каникул · Занятия приостановлены",
+    "🏖️ School break · Lessons suspended",
+    "🏖️ Kanikul dáwiri · Sabaqlar toqtatılǵan"
+  ],
+  "Administrator yaratildi": [
+    "Администратор создан",
+    "Administrator created",
+    "Administrator jaratıldı"
+  ],
+  "Bekor qilingan sertifikatni tahrirlab bo‘lmaydi.": [
+    "Нельзя редактировать аннулированный сертификат.",
+    "A revoked certificate cannot be edited.",
+    "Biykar etilgen sertifikattı redaktorlaw múmkin emes."
+  ],
+  "Bekor qilish sababi": [
+    "Причина аннулирования",
+    "Revocation reason",
+    "Biykar etiw sebebi"
+  ],
+  "Berilgan {xpAwarded} XP ham olib tashlanadi.": [
+    "Начисленные {xpAwarded} XP также будут удалены.",
+    "Awarded {xpAwarded} XP will also be removed.",
+    "Berilgen {xpAwarded} XP da alıp taslanadı."
+  ],
+  "Beruvchi tashkilot": [
+    "Выдавшая организация",
+    "Issuing organization",
+    "Bergen shólkem"
+  ],
+  "Birinchi ta’tilni qo‘shish": [
+    "Добавить первые каникулы",
+    "Add first break",
+    "Birinshi kanikuldı qosıw"
+  ],
+  "Boshlanish sanasi": [
+    "Дата начала",
+    "Start date",
+    "Baslanıw sánesi"
+  ],
+  "Boshlanish va tugash sanalarini to‘liq tanlang.": [
+    "Укажите обе даты: начала и окончания.",
+    "Select both start and end dates.",
+    "Baslanıw hám tamamlanıw sánelerin tolıq tańlań."
+  ],
+  "Bu admin yoki koordinator akkaunti uchun amal ruxsat etilmagan. Administrator va koordinatorlarni faqat bosh admin boshqaradi.": [
+    "Действие для этого администратора или координатора запрещено. Администраторами и координаторами управляет только главный администратор.",
+    "Action not permitted for this admin or coordinator account. Only the chief administrator manages administrators and coordinators.",
+    "Bul admin yamasa koordinator akkauntı ushın ámel ruxsat etilmegen. Administrator hám koordinatorlardı tek bas admin basqaradı."
+  ],
+  "Bu tur va fan bo‘yicha sertifikat allaqachon mavjud.": [
+    "Сертификат по этому типу и предмету уже существует.",
+    "A certificate for this type and subject already exists.",
+    "Bul túr hám pán boyınsha sertifikat álleqashan bar."
+  ],
+  "Bu voqea uchun boshqa yozuv mavjud.": [
+    "Для этого события уже есть другая запись.",
+    "Another entry already exists for this event.",
+    "Bul waqıya ushın basqa jazıw bar."
+  ],
+  "Bu yutuq sertifikatga bog‘langan. Uni o‘chirish uchun avval sertifikatni «Sertifikatlar» bo‘limidan o‘chiring.": [
+    "Это достижение связано с сертификатом. Чтобы удалить его, сначала удалите сертификат в разделе «Сертификаты».",
+    "This achievement is linked to a certificate. Delete the certificate in the Certificates section first.",
+    "Bul jetiskenlik sertifikatqa baylanıslı. Onı óshiriw ushın aldın sertifikattı «Sertifikatlar» bóliminen óshiriń."
+  ],
+  "CSV eksport": [
+    "Экспорт CSV",
+    "Export CSV",
+    "CSV eksport"
+  ],
+  "Davr scope=month yoki scope=year bo‘lishi kerak.": [
+    "Параметр scope должен быть month или year.",
+    "Scope must be month or year.",
+    "Dáwir scope=month yamasa scope=year bolıwı kerek."
+  ],
+  "Eksport formati csv yoki json bo‘lishi kerak.": [
+    "Формат экспорта должен быть csv или json.",
+    "Export format must be csv or json.",
+    "Eksport formatı csv yamasa json bolıwı kerek."
+  ],
+  "Fan / Sinf": [
+    "Предмет / Класс",
+    "Subject / Class",
+    "Pán / Klas"
+  ],
+  "Faqat faol yutuqni tahrirlash mumkin.": [
+    "Редактировать можно только активное достижение.",
+    "Only an active achievement can be edited.",
+    "Tek aktiv jetiskenlikti redaktorlaw múmkin."
+  ],
+  "Faqat o‘z yutuqlaringizni yuklab olishingiz mumkin.": [
+    "Вы можете скачивать только свои достижения.",
+    "You can only download your own achievements.",
+    "Tek óz jetiskenliklerińizdi júklep alıwıńız múmkin."
+  ],
+  "Foydalanuvchi noto‘g‘ri.": [
+    "Некорректный пользователь.",
+    "Invalid user.",
+    "Paydalanıwshı nadurıs."
+  ],
+  "Ha, o‘chirish": [
+    "Да, удалить",
+    "Yes, delete",
+    "Awa, óshiriw"
+  ],
+  "Holatni o‘zgartirib bo‘lmadi.": [
+    "Не удалось изменить статус.",
+    "Could not update status.",
+    "Jaǵdaydı ózgertip bolmadı."
+  ],
+  "Hozir davom etmoqda": [
+    "Идёт сейчас",
+    "Active now",
+    "Házir dawam etpekte"
+  ],
+  "Hozir maktabda ta’til davom etmoqda:": [
+    "Сейчас в школе каникулы:",
+    "School is currently on break:",
+    "Házir mektepte kanikul dáwiri:"
+  ],
+  "Hozir maktabda ta’til:": [
+    "Сейчас каникулы:",
+    "Current break:",
+    "Házir kanikul:"
+  ],
+  "Hozircha ta’tillar belgilanmagan": [
+    "Каникулы пока не добавлены",
+    "No breaks scheduled yet",
+    "Házirshe kanikullar belgilenbegen"
+  ],
+  "Izoh yoki e’lon (ixtiyoriy)": [
+    "Примечание или объявление (необязательно)",
+    "Note or announcement (optional)",
+    "Túsindirme yamasa daǵaza (ıqtıyarlı)"
+  ],
+  "JSON": [
+    "JSON",
+    "JSON",
+    "JSON"
+  ],
+  "Kiritgan": [
+    "Добавил",
+    "Entered by",
+    "Kirgizgen"
+  ],
+  "Kiritilgan sertifikat darhol tasdiqlanadi va belgilangan XP qo‘shiladi.": [
+    "Внесённый сертификат подтверждается сразу, а указанный XP начисляется немедленно.",
+    "The entered certificate is verified immediately and the specified XP is added.",
+    "Kirgizilgen sertifikat dárhal tastıyıqlanadı hám belgilengen XP qosıladı."
+  ],
+  "Kiritilgan sertifikat darhol tasdiqlanadi.": [
+    "Внесённый сертификат подтверждается сразу.",
+    "The entered certificate is verified immediately.",
+    "Kirgizilgen sertifikat dárhal tastıyıqlanadı."
+  ],
+  "Koordinator akkauntini faqat bosh admin tahrirlashi mumkin.": [
+    "Аккаунт координатора может редактировать только главный администратор.",
+    "Only the chief administrator can edit a coordinator account.",
+    "Koordinator akkauntın tek bas admin redaktorlay aladı."
+  ],
+  "Koordinator lavozimi (ixtiyoriy)": [
+    "Должность координатора (необязательно)",
+    "Coordinator title (optional)",
+    "Koordinator lawazımı (ıqtıyarlı)"
+  ],
+  "Koordinator tomonidan kiritildi va tasdiqlandi.": [
+    "Внесено и подтверждено координатором.",
+    "Entered and verified by coordinator.",
+    "Koordinator tárepinen kirgizildi hám tastıyıqlandı."
+  ],
+  "Koordinatorlar": [
+    "Координаторы",
+    "Coordinators",
+    "Koordinatorlar"
+  ],
+  "Kuzgi, qishki, bahorgi yoki yozgi kanikullarni qo‘shib, darslarni to‘xtatishingiz mumkin.": [
+    "Добавляйте осенние, зимние, весенние или летние каникулы, чтобы приостановить уроки.",
+    "Add autumn, winter, spring, or summer breaks to pause lessons.",
+    "Gúzgi, qısqı, báhárgi yamasa jazǵı kanikullardı qosıp, sabaqlardı toqtatıwıńız múmkin."
+  ],
+  "Liga reytingi eksport qilindi": [
+    "Рейтинг лиги экспортирован",
+    "League standings exported",
+    "Liga reytingi eksport etildi"
+  ],
+  "Liga reytingi yuklab olindi.": [
+    "Рейтинг лиги скачан.",
+    "League standings downloaded.",
+    "Liga reytingi júklep alındı."
+  ],
+  "Maktab CSV": [
+    "CSV школы",
+    "School CSV",
+    "Mektep CSV"
+  ],
+  "Maktab ma’muriyati tomonidan ta’til faollashtirilgan. Shu kunlarda darslar to‘xtatiladi va davomat olinmaydi.": [
+    "Администрация школы активировала каникулы. В эти дни уроки и учёт посещаемости приостановлены.",
+    "School break activated by administration. Lessons and attendance are paused during these days.",
+    "Mektep basqarması tárepinen kanikul qosılǵan. Usı kúnlerde sabaqlar toqtatıladı hám qatnasıq alınbaydı."
+  ],
+  "Masalan: Kuzgi ta’til, Qishki ta’til, Navro‘z ta’tili": [
+    "Например: Осенние каникулы, Зимние каникулы, Навруз",
+    "For example: Autumn break, Winter break, Navruz break",
+    "Mısalı: Gúzgi kanikul, Qısqı kanikul, Nawrız kanikulı"
+  ],
+  "Mavjud nusxa saqlanadi (almashtirish uchun tanlang)": [
+    "Текущая копия сохранится (выберите файл для замены)",
+    "Current image will be kept (choose a file to replace)",
+    "Bar nusqa saqlanadı (almastırıw ushın tańlań)"
+  ],
+  "Mavjud rasmni olib tashlash": [
+    "Удалить текущее изображение",
+    "Remove current image",
+    "Bar súwretti alıp taslaw"
+  ],
+  "Portfolio eksport qilindi": [
+    "Портфолио экспортировано",
+    "Portfolio exported",
+    "Portfolio eksport etildi"
+  ],
+  "Portfolio yuklab olindi.": [
+    "Портфолио скачано.",
+    "Portfolio downloaded.",
+    "Portfolio júklep alındı."
+  ],
+  "Qaytarib olinganlarni ko‘rsatish ({count})": [
+    "Показать отменённые ({count})",
+    "Show revoked ({count})",
+    "Biykar etilgenlerdi kórsetiw ({count})"
+  ],
+  "Sana / Oy": [
+    "Дата / Месяц",
+    "Date / Month",
+    "Sáne / Ay"
+  ],
+  "Saqlashda xatolik yuz berdi.": [
+    "Ошибка при сохранении.",
+    "Error while saving.",
+    "Saqlawda qátelik júz berdi."
+  ],
+  "SERTIFIKAT": [
+    "СЕРТИФИКАТ",
+    "CERTIFICATE",
+    "SERTIFIKAT"
+  ],
+  "Sertifikat ma’lumotlari va berilgan sanasini to‘g‘ri kiriting.": [
+    "Введите корректные данные сертификата и дату выдачи.",
+    "Enter valid certificate details and issue date.",
+    "Sertifikat maǵlıwmatları hám berilgen sánesin durıs kiritiń."
+  ],
+  "Sertifikat ma’lumotlari yangilandi.": [
+    "Данные сертификата обновлены.",
+    "Certificate updated.",
+    "Sertifikat maǵlıwmatları jańalandı."
+  ],
+  "Sertifikat tahrirlandi": [
+    "Сертификат изменён",
+    "Certificate updated",
+    "Sertifikat redaktorlandı"
+  ],
+  "Sertifikat va bog‘liq yozuvlar o‘chirildi.": [
+    "Сертификат и связанные записи удалены.",
+    "Certificate and linked records deleted.",
+    "Sertifikat hám baylanıslı jazıwlar óshirildi."
+  ],
+  "Sertifikat o‘chirildi": [
+    "Сертификат удалён",
+    "Certificate deleted",
+    "Sertifikat óshirildi"
+  ],
+  "Sertifikat o‘chirilmadi.": [
+    "Не удалось удалить сертификат.",
+    "Could not delete certificate.",
+    "Sertifikat óshirilmedi."
+  ],
+  "Sertifikatga bog‘langan yutuqni «Sertifikatlar» bo‘limidan tahrirlang.": [
+    "Достижение, связанное с сертификатом, редактируется в разделе «Сертификаты».",
+    "Edit the certificate-linked achievement from the Certificates section.",
+    "Sertifikatqa baylanıslı jetiskenlikti «Sertifikatlar» bóliminen redaktorlań."
+  ],
+  "Sertifikatlar eksport qilindi": [
+    "Сертификаты экспортированы",
+    "Certificates exported",
+    "Sertifikatlar eksport etildi"
+  ],
+  "Sertifikatlar ro‘yxati yuklab olindi.": [
+    "Список сертификатов скачан.",
+    "Certificates list downloaded.",
+    "Sertifikatlar dizimi júklep alındı."
+  ],
+  "sertifikatlar-{0}.csv": [
+    "sertifikatlar-{0}.csv",
+    "sertifikatlar-{0}.csv",
+    "sertifikatlar-{0}.csv"
+  ],
+  "sertifikatlar-{0}.json": [
+    "sertifikatlar-{0}.json",
+    "sertifikatlar-{0}.json",
+    "sertifikatlar-{0}.json"
+  ],
+  "Sertifikatni faqat sinf rahbari, koordinator yoki admin kiritadi.": [
+    "Сертификат вносит только классный руководитель, координатор или администратор.",
+    "Only a homeroom teacher, coordinator, or admin can enter a certificate.",
+    "Sertifikattı tek klas basshısı, koordinator yamasa admin kirgizedi."
+  ],
+  "Sertifikatni tahrirlash": [
+    "Редактировать сертификат",
+    "Edit certificate",
+    "Sertifikattı redaktorlaw"
+  ],
+  "Sertifikatni o‘chirish": [
+    "Удалить сертификат",
+    "Delete certificate",
+    "Sertifikattı óshiriw"
+  ],
+  "Ta’til davrida darslar o‘tilmaydi va davomat olinmaydi.": [
+    "Во время каникул уроки не проводятся и посещаемость не отмечается.",
+    "No lessons or attendance tracking during break.",
+    "Kanikul dáwirinde sabaqlar ótilmeydi hám qatnasıq alınbaydı."
+  ],
+  "Ta’til e’lon qilingan:": [
+    "Каникулы объявлены:",
+    "Break announced:",
+    "Kanikul járiyalanǵan:"
+  ],
+  "Ta’til faol:": [
+    "Каникулы активны:",
+    "Break active:",
+    "Kanikul aktiv:"
+  ],
+  "Ta’til holati yangilandi.": [
+    "Статус каникул обновлён.",
+    "Break status updated.",
+    "Kanikul jaǵdayı jańalandı."
+  ],
+  "Ta’til kuniga o‘rinbosar ustoz tayinlab bo‘lmaydi.": [
+    "Нельзя назначить замену на каникулярный день.",
+    "Cannot assign a substitute teacher on a break day.",
+    "Kanikul kúnine orınbasar muǵallim tayınlap bolmaydı."
+  ],
+  "Ta’til ma’lumotlari yangilandi.": [
+    "Данные каникул обновлены.",
+    "Break details updated.",
+    "Kanikul maǵlıwmatları jańalandı."
+  ],
+  "Ta’til ma’lumotlarini tekshiring.": [
+    "Проверьте данные каникул.",
+    "Check the break details.",
+    "Kanikul maǵlıwmatların tekseriń."
+  ],
+  "Ta’til muvaffaqiyatli qo‘shildi.": [
+    "Каникулы успешно добавлены.",
+    "Break added successfully.",
+    "Kanikul tabıslı qosıldı."
+  ],
+  "Ta’til nomi": [
+    "Название каникул",
+    "Break title",
+    "Kanikul ataması"
+  ],
+  "Ta’til nomini kiriting.": [
+    "Введите название каникул.",
+    "Enter the break title.",
+    "Kanikul atamasın kiritiń."
+  ],
+  "Ta’til tafsilotlari yoki maktab ma’muriyati ko‘rsatmalari…": [
+    "Подробности каникул или указания администрации…",
+    "Break details or administration instructions…",
+    "Kanikul tolıq maǵlıwmatları yamasa mektep basqarması kórsetpeleri…"
+  ],
+  "Ta’til topilmadi.": [
+    "Каникулы не найдены.",
+    "Break not found.",
+    "Kanikul tabılmadı."
+  ],
+  "Ta’til vaqtida tizim dars jadvalini to‘xtatadi va davomat olishni talab qilmaydi.": [
+    "Во время каникул система приостанавливает расписание и не требует отметки посещаемости.",
+    "During breaks, the system pauses the timetable and attendance tracking.",
+    "Kanikul waqtında sistema sabaq kestesin toqtatadı hám qatnasıq alıwdı talap etpeydi."
+  ],
+  "Ta’til yangilandi": [
+    "Каникулы обновлены",
+    "Break updated",
+    "Kanikul jańalandı"
+  ],
+  "Ta’til yaratildi": [
+    "Каникулы созданы",
+    "Break created",
+    "Kanikul jaratıldı"
+  ],
+  "Ta’til yoqilgan davrda barcha darslar to‘xtatiladi va davomat olinmaydi.": [
+    "При активных каникулах все занятия и посещаемость приостанавливаются.",
+    "While a break is active, all lessons and attendance are suspended.",
+    "Kanikul qosılǵan dáwirde barlıq sabaqlar toqtatıladı hám qatnasıq alınbaydı."
+  ],
+  "Ta’til o‘chirildi": [
+    "Каникулы удалены",
+    "Break deleted",
+    "Kanikul óshirildi"
+  ],
+  "Ta’til o‘chirildi.": [
+    "Каникулы удалены.",
+    "Break deleted.",
+    "Kanikul óshirildi."
+  ],
+  "Ta’tillar va kanikullar": [
+    "Каникулы и перерывы",
+    "School breaks and holidays",
+    "Kanikullar hám dem alıs kúnleri"
+  ],
+  "Ta’tilni faollashtirish": [
+    "Активировать каникулы",
+    "Activate break",
+    "Kanikuldı aktivlestiriw"
+  ],
+  "Ta’tilni tahrirlash": [
+    "Редактировать каникулы",
+    "Edit break",
+    "Kanikuldı redaktorlaw"
+  ],
+  "Tanlangan filtr bo‘yicha sertifikat yo‘q. Sertifikatlarni sinf rahbarlari, koordinator va admin kiritadi.": [
+    "По выбранному фильтру сертификатов нет. Сертификаты вносят классные руководители, координатор и администратор.",
+    "No certificates match the filter. Class teachers, coordinators, and admins enter certificates.",
+    "Tańlanǵan filtr boyınsha sertifikat joq. Sertifikatlardı klas basshıları, koordinator hám admin kirgizedi."
+  ],
+  "Tasdiqlagan": [
+    "Подтвердил",
+    "Verified by",
+    "Tastıyıqlaǵan"
+  ],
+  "Tavsiya XP": [
+    "Реком. XP",
+    "Suggested XP",
+    "Usınıs XP"
+  ],
+  "Tozalash": [
+    "Очистить",
+    "Clear",
+    "Tazalaw"
+  ],
+  "Tugash sanasi": [
+    "Дата окончания",
+    "End date",
+    "Tamamlanıw sánesi"
+  ],
+  "Tugash sanasi boshlanish sanasidan oldin bo‘lishi mumkin emas.": [
+    "Дата окончания не может быть раньше даты начала.",
+    "End date cannot be before start date.",
+    "Tamamlanıw sánesi baslanıw sánesinen aldın bolıwı múmkin emes."
+  ],
+  "Ustoz sertifikatini faqat admin yoki koordinator tasdiqlaydi.": [
+    "Сертификат преподавателя подтверждает только администратор или координатор.",
+    "Only an admin or coordinator verifies teacher certificates.",
+    "Muǵallim sertifikatın tek admin yamasa koordinator tastıyıqlaydı."
+  ],
+  "Yakunlangan": [
+    "Завершено",
+    "Ended",
+    "Tamamlanǵan"
+  ],
+  "Yangi rasm bilan almashtirish": [
+    "Заменить новым изображением",
+    "Replace with new image",
+    "Jańa súwret penen almastırıw"
+  ],
+  "Yangi ta’til qo‘shildi.": [
+    "Новые каникулы добавлены.",
+    "New break added.",
+    "Jańa kanikul qosıldı."
+  ],
+  "Yangi ta’til qo‘shish": [
+    "Добавить каникулы",
+    "Add break",
+    "Jańa kanikul qosıw"
+  ],
+  "Yaqinlashmoqda": [
+    "Скоро",
+    "Upcoming",
+    "Jaqınlaspaqta"
+  ],
+  "Yoqilgan bo‘lsa shu kunlarda darslar bo‘lmaydi.": [
+    "Если включено, в эти дни уроков не будет.",
+    "When enabled, no lessons are scheduled on these dates.",
+    "Qosılǵan bolsa usı kúnlerde sabaqlar bolmaydı."
+  ],
+  "Yutuq ma’lumotlari yangilandi.": [
+    "Данные достижения обновлены.",
+    "Achievement updated.",
+    "Jetiskenlik maǵlıwmatları jańalandı."
+  ],
+  "Yutuq saqlanmadi.": [
+    "Не удалось сохранить достижение.",
+    "Could not save achievement.",
+    "Jetiskenlik saqlanbadı."
+  ],
+  "Yutuq tahrirlandi": [
+    "Достижение изменено",
+    "Achievement updated",
+    "Jetiskenlik redaktorlandı"
+  ],
+  "Yutuq va sertifikat koordinatori": [
+    "Координатор достижений и сертификатов",
+    "Achievements and Certificates Coordinator",
+    "Jetiskenlik hám sertifikat koordinatorı"
+  ],
+  "Yutuq yozuvi o‘chirildi.": [
+    "Запись достижения удалена.",
+    "Achievement record deleted.",
+    "Jetiskenlik jazıwı óshirildi."
+  ],
+  "Yutuq yozuvini o‘chirish": [
+    "Удалить достижение",
+    "Delete achievement",
+    "Jetiskenlik jazıwın óshiriw"
+  ],
+  "Yutuq o‘chirildi": [
+    "Достижение удалено",
+    "Achievement deleted",
+    "Jetiskenlik óshirildi"
+  ],
+  "Yutuq o‘chirilmadi.": [
+    "Не удалось удалить достижение.",
+    "Could not delete achievement.",
+    "Jetiskenlik óshirilmedi."
+  ],
+  "Yutuqlar eksport qilindi": [
+    "Достижения экспортированы",
+    "Achievements exported",
+    "Jetiskenlikler eksport etildi"
+  ],
+  "Yutuqlar koordinatori": [
+    "Координатор достижений",
+    "Achievements Coordinator",
+    "Jetiskenlikler koordinatorı"
+  ],
+  "Yutuqlar koordinatorini faqat super admin tayinlay oladi.": [
+    "Назначить координатора достижений может только суперадмин.",
+    "Only a super admin can assign an achievements coordinator.",
+    "Jetiskenlikler koordinatorın tek super admin tayınlay aladı."
+  ],
+  "Yutuqlar koordinatorini faqat super admin yarata oladi.": [
+    "Создать координатора достижений может только суперадмин.",
+    "Only a super admin can create an achievements coordinator.",
+    "Jetiskenlikler koordinatorın tek super admin jarata aladı."
+  ],
+  "Yutuqlar ro‘yxati yuklab olindi.": [
+    "Список достижений скачан.",
+    "Achievements list downloaded.",
+    "Jetiskenlikler dizimi júklep alındı."
+  ],
+  "Yutuqni tahrirlash": [
+    "Редактировать достижение",
+    "Edit achievement",
+    "Jetiskenlikti redaktorlaw"
+  ],
+  "Yutuqni o‘chirish": [
+    "Удалить достижение",
+    "Delete achievement",
+    "Jetiskenlikti óshiriw"
+  ],
+  "O‘qilgan kitoblar": [
+    "Прочитано книг",
+    "Books read",
+    "Oqılǵan kitaplar"
+  ],
+  "O‘qituvchi mukofotini alohida tahrirlab bo‘lmaydi.": [
+    "Награду преподавателя нельзя редактировать отдельно.",
+    "A teacher reward cannot be edited separately.",
+    "Muǵallim sıylıǵın bólek redaktorlaw múmkin emes."
+  ],
+  "O‘qituvchi mukofotini alohida o‘chirib bo‘lmaydi.": [
+    "Награду преподавателя нельзя удалить отдельно.",
+    "A teacher reward cannot be deleted separately.",
+    "Muǵallim sıylıǵın bólek óshiriw múmkin emes."
+  ],
+  "O‘quv yili noto‘g‘ri.": [
+    "Некорректный учебный год.",
+    "Invalid academic year.",
+    "Oqıw jılı nadurıs."
+  ],
+  "O‘quvchi, o‘qituvchi, maktab ma’muriyati, koordinator va administrator akkauntlarini boshqaring.": [
+    "Управляйте учётными записями учеников, учителей, администрации, координаторов и администраторов.",
+    "Manage student, teacher, school administration, coordinator, and administrator accounts.",
+    "Oqıwshı, muǵallim, mektep basqarması, koordinator hám administrator akkauntların basqarıń."
+  ],
+  "O‘zgarishlarni saqlash": [
+    "Сохранить изменения",
+    "Save changes",
+    "Ózgerislerdi saqlaw"
+  ],
+  "O‘chirilgan": [
+    "Отключено",
+    "Disabled",
+    "Óshirilgen"
+  ],
+  "O‘chirilgan (Darslar bo‘ladi)": [
+    "Отключено (занятия идут)",
+    "Disabled (lessons active)",
+    "Óshirilgen (Sabaqlar boladı)"
+  ],
+  "O‘chirishda xatolik yuz berdi.": [
+    "Ошибка при удалении.",
+    "Error while deleting.",
+    "Óshiriwde qátelik júz berdi."
+  ]
+}

@@ -1,0 +1,737 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource-variable/geist";
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+ * INTILSCHOOL davlat portali dizayn tizimi.
+ * Tamoyillar: sokin va rasmiy palitra, yuqori kontrast (WCAG 2.1 AA),
+ * aniq ierarxiya, bezaksiz yuzalar, klaviatura bilan to‘liq boshqaruv.
+ */
+:root {
+  font-family: "Geist Variable", ui-sans-serif, system-ui, sans-serif;
+  color: #0e1a2b;
+  background: #f2f4f7;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+
+  --background: #f2f4f7;
+  --foreground: #0e1a2b;
+  --card: #ffffff;
+  --card-foreground: #0e1a2b;
+  --popover: #ffffff;
+  --popover-foreground: #0e1a2b;
+  --primary: #0b3a78;
+  --primary-foreground: #ffffff;
+  --primary-hover: #082d5e;
+  --secondary: #e6ecf4;
+  --secondary-foreground: #0b3a78;
+  --muted: #eef2f7;
+  --muted-foreground: #526073;
+  --accent: #e7effa;
+  --accent-foreground: #0b3a78;
+  --destructive: #b42318;
+  --success: #17773a;
+  --success-soft: #e5f4ea;
+  --warning: #9a5b00;
+  --warning-soft: #fdf1dc;
+  --info: #1d5fbf;
+  --info-soft: #e6eefb;
+  --border: #d5dce6;
+  --input: #bfc9d6;
+  --ring: #1d62c7;
+  --radius: 0.625rem;
+  --surface-hover: #f5f7fa;
+  --field: #ffffff;
+  --hero-accent: #0b3a78;
+  --ease-smooth: cubic-bezier(0.2, 0, 0, 1);
+  --brand-blue: #1d5fbf;
+  --surface-raised: #ffffff;
+  --shadow-card: 0 1px 3px 0 rgb(14 26 43 / 0.06), 0 1px 2px -1px rgb(14 26 43 / 0.04);
+  --shadow-float: 0 14px 36px rgb(14 26 43 / 0.14), 0 4px 12px rgb(14 26 43 / 0.08);
+
+  /* Davlat identifikatori: bayroq ranglari va rasmiy to‘q ko‘k. */
+  --gov-navy: #06244d;
+  --gov-navy-soft: #0b3264;
+  --gov-navy-foreground: #dbe6f5;
+  --flag-blue: #0099b5;
+  --flag-white: #ffffff;
+  --flag-green: #1eb53a;
+  --flag-red: #ce1126;
+  --header-height: 4rem;
+
+  --sidebar: #ffffff;
+  --sidebar-foreground: #283548;
+  --sidebar-primary: #0b3a78;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #eaf1fa;
+  --sidebar-accent-foreground: #0b3a78;
+  --sidebar-border: #d5dce6;
+  --sidebar-ring: #1d62c7;
+  color-scheme: light;
+}
+
+/*
+ * Qorong‘i rejim — uzoq o‘qish uchun sozlangan:
+ * - sirtlar pog‘onama-pog‘ona yorug‘lashadi (fon → sidebar → karta → popover),
+ *   karta fonidan aniq ajraladi, chegaralar ko‘rinadi;
+ * - asosiy matn sof oq emas (≈13:1) — qora fonda "nur tarqalishi" va ko‘z
+ *   charchashini kamaytiradi; ikkinchi darajali matn ≥7:1 (AAA);
+ * - kiritish maydonlari chegarasi ≥3:1 (WCAG 1.4.11);
+ * - holat ranglari (xato, ogohlantirish, muvaffaqiyat) ≥7:1, sokin tonlarda.
+ */
+:root.dark {
+  --background: #090d13;
+  --foreground: #dde3eb;
+  --card: #161e29;
+  --card-foreground: #dde3eb;
+  --popover: #1c2533;
+  --popover-foreground: #dde3eb;
+  --primary: #8db1ea;
+  --primary-foreground: #0a1320;
+  --primary-hover: #a6c3f0;
+  /* Filled controls (buttons, active tabs) use a solid institutional blue with
+     white text (4.6:1) instead of the pastel text colour above. */
+  --action: #3f74c9;
+  --action-foreground: #ffffff;
+  --action-hover: #3567b5;
+  --secondary: #1f2936;
+  --secondary-foreground: #d6dfeb;
+  --muted: #1a2230;
+  --muted-foreground: #a5b0bd;
+  --accent: #1f2b3c;
+  --accent-foreground: #e0e8f4;
+  --destructive: #f09a91;
+  --success: #6fcb98;
+  --success-soft: #13291d;
+  --warning: #e0b261;
+  --warning-soft: #2a2114;
+  --info: #93b6ea;
+  --info-soft: #172436;
+  --border: #313c4a;
+  --input: #5d6b7e;
+  --ring: #8db1ea;
+  --radius: 0.625rem;
+  --surface-hover: #1d2632;
+  /* Kiritish maydoni kartadan biroz chuqurroq: chegarasi bilan aniq ko‘rinadi. */
+  --field: #10161f;
+  /* Navy gradient banners: stays deep so white text keeps ≥7:1. */
+  --hero-accent: #1d3d6b;
+  --brand-blue: #9dbcec;
+  --surface-raised: #1c2533;
+  --shadow-card: 0 1px 3px 0 rgb(0 0 0 / 0.4), 0 0 0 1px rgb(255 255 255 / 0.05);
+  --shadow-float: 0 18px 44px rgb(0 0 0 / 0.6), 0 4px 12px rgb(0 0 0 / 0.3);
+  --gov-navy: #0b111a;
+  --gov-navy-soft: #111925;
+  --gov-navy-foreground: #b6c0cd;
+  --sidebar: #0e141c;
+  --sidebar-foreground: #c6cfda;
+  --sidebar-primary: #8db1ea;
+  --sidebar-primary-foreground: #0a1320;
+  --sidebar-accent: #1c2634;
+  --sidebar-accent-foreground: #eaf0f7;
+  --sidebar-border: #232d39;
+  --sidebar-ring: #8db1ea;
+  color-scheme: dark;
+}
+:root.dark .gov-utility { border-bottom: 1px solid #1f2833; }
+/*
+ * Bazadan keladigan fan ranglari (masalan #7c3aed) yorug‘ fon uchun tanlangan.
+ * Qorong‘i rejimda matn sifatida ular ~3:1 bo‘lib qoladi — shu sababli rang
+ * oq bilan aralashtirilib ≥4.5:1 ga ko‘tariladi, tusi esa saqlanadi.
+ */
+.subject-text { color: var(--subject-color); }
+:root.dark .subject-text { color: color-mix(in oklab, var(--subject-color) 50%, #ffffff); }
+/* Dark theme: filled primary surfaces (buttons, active tabs, badges) take the solid
+   --action blue with white text; primary-coloured text keeps the readable pastel. */
+:root.dark .bg-primary { background-color: var(--action); }
+:root.dark .bg-primary.text-primary-foreground,
+:root.dark .bg-primary .text-primary-foreground,
+:root.dark [data-slot="button"].bg-primary { color: var(--action-foreground); }
+:root.dark .hover\:bg-primary\/90:hover,
+:root.dark .hover\:bg-primary-hover:hover,
+:root.dark [data-slot="button"].bg-primary:hover { background-color: var(--action-hover); }
+:root.dark .pill-tab-active,
+:root.dark .pill-tab-active:hover { background: var(--action); color: var(--action-foreground); }
+:root.dark ::selection { background: rgb(141 177 234 / 0.3); color: #ffffff; }
+
+/* Maxsus imkoniyatlar: yuqori kontrast rejimi. */
+:root.a11y-contrast {
+  --background: #ffffff;
+  --foreground: #000000;
+  --card: #ffffff;
+  --card-foreground: #000000;
+  --muted: #f2f2f2;
+  --muted-foreground: #1a1a1a;
+  --border: #000000;
+  --input: #000000;
+  --primary: #002a66;
+  --ring: #000000;
+  --secondary-foreground: #002a66;
+  --accent-foreground: #002a66;
+  --sidebar-foreground: #000000;
+  --sidebar-border: #000000;
+}
+:root.dark.a11y-contrast {
+  --background: #000000;
+  --foreground: #ffffff;
+  --card: #000000;
+  --card-foreground: #ffffff;
+  --muted: #0d0d0d;
+  --muted-foreground: #f2f2f2;
+  --border: #ffffff;
+  --input: #ffffff;
+  --primary: #ffe066;
+  --primary-foreground: #000000;
+  --ring: #ffe066;
+  --secondary-foreground: #ffe066;
+  --accent-foreground: #ffe066;
+  --sidebar: #000000;
+  --sidebar-foreground: #ffffff;
+  --sidebar-border: #ffffff;
+}
+
+@theme inline {
+  --font-heading: "Geist Variable", sans-serif;
+  --font-sans: "Geist Variable", sans-serif;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-hover: var(--primary-hover);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-info: var(--info);
+  --color-info-soft: var(--info-soft);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-field: var(--field);
+  --color-hero-accent: var(--hero-accent);
+  --color-surface-hover: var(--surface-hover);
+  --color-ring: var(--ring);
+  --color-gov-navy: var(--gov-navy);
+  --color-gov-navy-soft: var(--gov-navy-soft);
+  --color-gov-navy-foreground: var(--gov-navy-foreground);
+  --color-flag-blue: var(--flag-blue);
+  --color-flag-green: var(--flag-green);
+  --color-flag-red: var(--flag-red);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.25);
+  --radius-2xl: calc(var(--radius) * 1.5);
+  --radius-3xl: calc(var(--radius) * 2);
+}
+
+@layer base {
+  * { @apply border-border outline-ring/50; }
+  html { @apply font-sans; background: var(--background); scroll-padding-top: calc(var(--header-height) + 1rem); }
+  body { @apply m-0 min-w-80 overflow-x-hidden bg-background text-foreground; }
+  h1, h2, h3, h4 { text-wrap: balance; }
+  img, video, iframe { max-width: 100%; }
+  ::selection { background: rgb(29 98 199 / 0.22); color: var(--foreground); }
+  :focus-visible { outline: 3px solid var(--ring); outline-offset: 2px; }
+  button:not(:disabled), [role="button"]:not(:disabled) { cursor: pointer; }
+
+  ::-webkit-scrollbar { width: 8px; height: 8px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: #b7c2d0; border-radius: 9999px; border: 2px solid transparent; background-clip: padding-box; }
+  ::-webkit-scrollbar-thumb:hover { background: #8d9aab; background-clip: padding-box; }
+}
+
+/* ---------- Maxsus imkoniyatlar ---------- */
+:root.a11y-grayscale { filter: grayscale(1); }
+:root.a11y-underline a { text-decoration: underline !important; text-underline-offset: 3px; }
+/* WCAG 1.4.12 matn oralig‘i: satr 1.7, harf 0.02em, so‘z 0.08em, xatboshi keyin 1.5em — uzoq o‘qishda, ayniqsa qorong‘i fonda. */
+:root.a11y-spacing body { line-height: 1.7; letter-spacing: 0.02em; word-spacing: 0.08em; }
+:root.a11y-spacing :where(p, li, td, dd) { line-height: 1.7 !important; }
+:root.a11y-spacing :where(main p + p) { margin-top: 0.75em; }
+:root.a11y-contrast :focus-visible { outline-width: 4px; }
+:root.a11y-reduce-motion *,
+:root.a11y-reduce-motion *::before,
+:root.a11y-reduce-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+
+.skip-link {
+  position: fixed;
+  left: 1rem;
+  top: -4rem;
+  z-index: 100;
+  border-radius: var(--radius);
+  background: var(--primary);
+  color: var(--primary-foreground);
+  padding: 0.75rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  transition: top 0.15s ease;
+}
+.skip-link:focus { top: 1rem; }
+
+/* ---------- Davlat identifikatori ---------- */
+.gov-stripe {
+  height: 6px;
+  background: linear-gradient(
+    to bottom,
+    var(--flag-blue) 0 33.333%,
+    var(--flag-red) 33.333% 36.5%,
+    var(--flag-white) 36.5% 63.5%,
+    var(--flag-red) 63.5% 66.666%,
+    var(--flag-green) 66.666% 100%
+  );
+}
+
+.gov-utility {
+  background: var(--gov-navy);
+  color: var(--gov-navy-foreground);
+}
+
+.gov-utility-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  min-height: 2rem;
+  border-radius: calc(var(--radius) * 0.6);
+  padding: 0 0.625rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--gov-navy-foreground);
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+.gov-utility-button:hover,
+.gov-utility-button[aria-expanded="true"],
+.gov-utility-button[data-state="open"] { background: rgb(255 255 255 / 0.1); color: #ffffff; }
+.gov-utility-button:focus-visible { outline-color: #ffffff; }
+
+.site-header {
+  height: var(--header-height);
+  background: color-mix(in srgb, var(--card) 96%, transparent);
+  backdrop-filter: saturate(1.4) blur(10px);
+}
+
+/* ---------- Navigatsiya ---------- */
+.nav-category {
+  color: var(--muted-foreground);
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.875rem 0.75rem 0.375rem;
+}
+
+.nav-item {
+  position: relative;
+  display: flex;
+  width: 100%;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 2.5rem;
+  border-radius: calc(var(--radius) * 0.8);
+  padding: 0.5rem 0.75rem;
+  color: var(--sidebar-foreground);
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: color 0.15s ease, background-color 0.15s ease;
+}
+.nav-item svg { color: var(--muted-foreground); transition: color 0.15s ease; }
+.nav-item:hover { background: var(--muted); color: var(--foreground); }
+.nav-item:hover svg { color: var(--primary); }
+.nav-item-active,
+.nav-item-active:hover {
+  background: var(--sidebar-accent);
+  color: var(--sidebar-accent-foreground);
+  font-weight: 650;
+}
+.nav-item-active svg { color: var(--sidebar-primary); }
+.nav-item-active::before {
+  content: "";
+  position: absolute;
+  left: -0.75rem;
+  top: 0.375rem;
+  bottom: 0.375rem;
+  width: 3px;
+  border-radius: 0 3px 3px 0;
+  background: var(--sidebar-primary);
+}
+
+.breadcrumbs a { color: var(--muted-foreground); text-underline-offset: 3px; }
+.breadcrumbs a:hover { color: var(--primary); text-decoration: underline; }
+
+/* ---------- Sahifa elementlari ---------- */
+.app-main { isolation: isolate; }
+
+/* A short fade only: no sliding, bouncing or scaling anywhere in the portal. */
+@keyframes page-enter {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.app-main > div > * { animation: page-enter 0.12s ease-out both; }
+
+.app-page-header {
+  padding: 0.75rem 0 1.25rem;
+  border: 0;
+  border-bottom: 1px solid var(--border);
+  border-radius: 0;
+}
+.app-page-header h1, #guest-main h1, .school-section-title {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 500;
+  letter-spacing: -0.035em;
+  overflow-wrap: anywhere;
+}
+.app-page-header h1 { font-size: clamp(1.75rem, 3vw, 2.6rem); line-height: 1.14; }
+.school-name { font-size: clamp(2.5rem, 5.5vw, 5rem); line-height: 1.03; }
+.school-section-title { font-size: clamp(1.6rem, 3vw, 2.25rem); line-height: 1.2; }
+#main-content table, #guest-main table { font-variant-numeric: tabular-nums; }
+.section-kicker {
+  color: var(--brand-blue);
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+/* A call to action on the navy hero gradient. The gradient is navy in both
+   themes, so the button stays white in both; it is deliberately not repainted. */
+.navy-cta {
+  background: #ffffff;
+  color: #06244d;
+}
+.navy-cta:hover {
+  background: #e6ecf4;
+}
+/* Light accent text on the same navy gradient (both themes). */
+.navy-accent {
+  color: #8ec5ff;
+}
+
+.metric-card {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--card);
+  box-shadow: var(--shadow-card);
+  transition: border-color 0.15s ease;
+}
+.metric-card:hover { border-color: color-mix(in srgb, var(--primary) 35%, var(--border)); }
+.metric-icon {
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  flex-shrink: 0;
+  border-radius: calc(var(--radius) * 0.8);
+}
+.metric-blue { background: var(--info-soft); color: var(--primary); }
+.metric-indigo { background: var(--accent); color: var(--accent-foreground); }
+.metric-cyan { background: var(--info-soft); color: var(--info); }
+.metric-amber { background: var(--warning-soft); color: var(--warning); }
+.metric-green { background: var(--success-soft); color: var(--success); }
+
+.lesson-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.875rem 1.25rem;
+  transition: background 0.15s ease;
+}
+.lesson-row:hover { background: var(--muted); }
+.time-pill {
+  display: inline-flex;
+  min-width: 4.75rem;
+  align-items: center;
+  gap: 0.375rem;
+  color: var(--muted-foreground);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+/* Segmentli tugmalar: rasmiy portallardagi filtr tablari. */
+.pill-tabs {
+  display: inline-flex;
+  flex-wrap: wrap;
+  border: 1px solid var(--border);
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: 3px;
+  gap: 2px;
+}
+.pill-tab {
+  min-height: 2rem;
+  padding: 0.375rem 0.875rem;
+  border-radius: calc(var(--radius) * 0.7);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--muted-foreground);
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+.pill-tab:hover { color: var(--foreground); background: var(--muted); }
+.pill-tab-active,
+.pill-tab-active:hover { background: var(--primary); color: var(--primary-foreground); }
+
+.piima-banner {
+  background: var(--gov-navy);
+  border-radius: var(--radius);
+  color: #ffffff;
+  overflow: hidden;
+}
+
+.service-tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--card);
+  box-shadow: var(--shadow-card);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.service-tile:hover,
+.service-tile:focus-within {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 1px var(--primary), var(--shadow-card);
+}
+.service-tile a:focus-visible { outline: none; }
+
+/* ---------- Rasmiy interaktiv elementlar: sokin hover, sakrashsiz ---------- */
+.section-title {
+  margin-bottom: 0.75rem;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: var(--foreground);
+}
+
+.text-link { color: var(--primary); text-underline-offset: 3px; transition: color 0.16s var(--ease-smooth); }
+.text-link:hover { color: var(--primary-hover); text-decoration: underline; }
+
+.quick-tile {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 2.75rem;
+  height: 100%;
+  padding: 0.45rem 0.25rem;
+  border-bottom: 1px solid var(--border);
+  color: var(--foreground);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+.quick-tile-icon, .quick-tile-arrow { flex-shrink: 0; color: var(--primary); }
+.quick-tile:hover, .quick-tile:focus-visible { color: var(--primary); border-color: currentColor; }
+.list-row { transition: background-color 0.14s var(--ease-smooth); }
+.list-row:hover,
+a.list-row:focus-visible { background: var(--surface-hover); }
+
+.data-table thead th {
+  background: var(--muted);
+  padding: 0.625rem 1.25rem;
+  text-align: left;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--muted-foreground);
+  border-bottom: 1px solid var(--border);
+}
+.data-table tbody td { padding: 0.6875rem 1.25rem; border-bottom: 1px solid var(--border); }
+.data-table tbody tr:last-child td { border-bottom: 0; }
+.data-table tbody tr { transition: background-color 0.14s var(--ease-smooth); }
+.data-table tbody tr:hover { background: var(--surface-hover); }
+
+.header-search { transition: border-color 0.16s var(--ease-smooth), background-color 0.16s var(--ease-smooth); }
+.header-search:hover { border-color: var(--primary); background: var(--surface-hover); }
+
+.sidebar-shell { transition: width 0.2s var(--ease-smooth); }
+
+.nav-star {
+  position: absolute;
+  right: 0.375rem;
+  top: 50%;
+  display: grid;
+  place-items: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: calc(var(--radius) * 0.8);
+  color: var(--muted-foreground);
+  opacity: 0;
+  transform: translateY(-50%);
+  transition: opacity 0.14s var(--ease-smooth), color 0.14s var(--ease-smooth), background-color 0.14s var(--ease-smooth);
+}
+.nav-row:hover .nav-star,
+.nav-row:focus-within .nav-star { opacity: 1; }
+.nav-star:hover { background: var(--card); color: var(--primary); }
+.nav-star[aria-pressed="true"] { color: var(--warning); }
+.nav-star:disabled { cursor: not-allowed; opacity: 0.35 !important; }
+@media (hover: none) { .nav-star { opacity: 0.7; } }
+
+.metric-card:hover { background: var(--surface-hover); }
+.nav-item { transition: color 0.16s var(--ease-smooth), background-color 0.16s var(--ease-smooth); }
+
+/* Legacy palitra ko‘prigi: eski sahifalardagi qattiq ranglar yangi tokenlarga ulanadi. */
+[class~="text-[#303e6d]"],
+[class~="text-[#253259]"],
+[class~="text-[#1f2d5a]"] { color: var(--primary); }
+[class~="border-[#303e6d]"] { border-color: var(--primary); }
+[class~="ring-[#303e6d]"] { --tw-ring-color: var(--primary); }
+[class~="text-[#2563eb]"],
+[class~="text-[#5374c8]"],
+[class~="text-[#52679d]"] { color: var(--brand-blue); }
+[class~="text-[#1e293b]"],
+[class~="text-[#18243a]"],
+[class~="text-[#263455]"] { color: var(--foreground); }
+
+.dark [class~="bg-white"] { background-color: var(--card) !important; }
+.dark [class~="bg-white/95"],
+.dark [class~="bg-white/90"],
+.dark [class~="bg-white/70"] { background-color: rgb(13 22 36 / 0.95) !important; }
+.dark [class~="bg-[#f3f6fb]"] { background-color: var(--background) !important; }
+.dark [class~="bg-[#f4f7fb]"] { background-color: var(--background) !important; }
+.dark [class~="bg-[#f8fafc]"],
+.dark [class~="bg-[#f0f4f9]"],
+.dark [class~="bg-[#eef3fb]"] { background-color: var(--muted) !important; }
+.dark [class~="text-[#1e293b]"],
+.dark [class~="text-[#18243a]"],
+.dark [class~="text-slate-900"],
+.dark [class~="text-slate-800"],
+.dark [class~="text-slate-700"] { color: var(--foreground) !important; }
+.dark [class~="text-slate-600"],
+.dark [class~="text-slate-500"],
+.dark [class~="text-slate-400"] { color: var(--muted-foreground) !important; }
+.dark [class~="text-[#303e6d]"],
+.dark [class~="text-[#253259]"],
+.dark [class~="text-[#1f2d5a]"] { color: var(--primary) !important; }
+.dark [class~="border-[#e2e8f0]"],
+.dark [class~="border-[#e4eaf2]"],
+.dark [class~="border-[#e5ebf3]"],
+.dark [class~="border-[#d8e2ee]"],
+.dark [class~="border-[#f1f5f9]"],
+.dark [class~="border-[#edf2f7]"],
+.dark [class~="border-[#cbd5e1]"],
+.dark [class~="border-slate-100"],
+.dark [class~="border-slate-200"] { border-color: var(--border) !important; }
+/* Light panel surfaces. Without these the surface stayed near-white while the
+   text rules above turned the text near-white too, leaving 1.15:1 contrast. */
+.dark [class~="bg-[#fafcff]"],
+.dark [class~="bg-[#fbfcfe]"],
+.dark [class~="bg-[#f9fbfe]"] { background-color: var(--card) !important; }
+.dark [class~="bg-[#f4f7fc]"],
+.dark [class~="bg-[#f5f7fb]"],
+.dark [class~="bg-[#eef3f9]"],
+.dark [class~="bg-[#eef3ff]"] { background-color: var(--muted) !important; }
+.dark [class~="bg-[#e8edf5]"],
+.dark [class~="bg-[#e8edf7]"],
+.dark [class~="bg-[#e2ebf6]"] { background-color: var(--secondary) !important; }
+.dark [class~="from-[#e8edf7]"] { --tw-gradient-from: var(--secondary) !important; }
+.dark [class~="via-[#f7f9fc]"] { --tw-gradient-via: var(--muted) !important; }
+.dark [class~="to-[#dce5f3]"] { --tw-gradient-to: var(--accent) !important; }
+.dark [class~="text-[#52679d]"],
+.dark [class~="text-[#5374c8]"],
+.dark [class~="text-[#2563eb]"] { color: var(--brand-blue) !important; }
+.dark [class~="text-[#b47b48]"] { color: #dcab7a !important; }
+.dark [class~="text-[#263455]"] { color: var(--foreground) !important; }
+.dark [class~="ring-white"] { --tw-ring-color: var(--card) !important; }
+.dark ::-webkit-scrollbar-thumb { background: #3a4b62; background-clip: padding-box; }
+.dark ::-webkit-scrollbar-thumb:hover { background: #52667f; background-clip: padding-box; }
+
+.banner-cta,
+.dark .banner-cta {
+  border-color: rgb(255 255 255 / 0.34) !important;
+  background: #ffffff !important;
+  color: var(--gov-navy) !important;
+}
+.banner-cta:hover,
+.dark .banner-cta:hover { background: #eaf1fa !important; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Sinf akkauntlari varag‘i: ekranda ko‘rinmaydi, faqat chop etishda chiqadi. */
+@media print {
+  body.printing-credentials > *:not(.credentials-sheet) {
+    display: none !important;
+  }
+
+  body.printing-credentials {
+    /* Qorong‘u mavzuda ham varaq oq qog‘ozda qora matn bo‘lib chiqadi. */
+    background: #fff !important;
+  }
+
+  body.printing-credentials .credentials-sheet {
+    display: block !important;
+    background: #fff;
+    color: #000;
+    font-size: 11pt;
+  }
+
+  .credentials-sheet h1 { font-size: 15pt; font-weight: 700; margin: 0 0 4px; }
+  .credentials-sheet p { margin: 0 0 10px; font-size: 10pt; }
+  .credentials-sheet table { width: 100%; border-collapse: collapse; }
+  .credentials-sheet th,
+  .credentials-sheet td { border: 1px solid #333; padding: 4px 6px; text-align: left; }
+  .credentials-sheet th { background: #eee; font-size: 9pt; text-transform: uppercase; }
+  .credentials-sheet .mono { font-family: ui-monospace, Menlo, monospace; font-weight: 600; }
+  .credentials-sheet tr { break-inside: avoid; }
+  .credentials-sheet .note { margin-top: 10px; font-size: 9pt; }
+}
+
+@page { margin: 14mm; }
+
+@media print {
+  aside,
+  header,
+  footer,
+  .gov-stripe,
+  .gov-utility,
+  .skip-link,
+  .no-print,
+  .timetable-compact {
+    display: none !important;
+  }
+
+  main {
+    max-width: none !important;
+    padding: 0 !important;
+  }
+
+  .timetable-desktop {
+    display: block !important;
+    margin-top: 12px !important;
+    overflow: visible !important;
+  }
+
+  .timetable-desktop > div {
+    min-width: 0 !important;
+    box-shadow: none !important;
+  }
+}

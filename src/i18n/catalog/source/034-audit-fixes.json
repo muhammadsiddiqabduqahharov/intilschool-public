@@ -1,0 +1,15 @@
+{
+  "Boshqa aniq faoliyat": ["Другая конкретная деятельность", "Other specific activity", "Basqa anıq iskerlik"],
+  "Bu tur va fan bo‘yicha sertifikat allaqachon kiritilgan. Avval mavjud yozuvni tekshiring.": ["Сертификат этого типа по этому предмету уже добавлен. Проверьте существующую запись.", "A certificate of this type and subject already exists. Check the existing record first.", "Bul túr hám pán boyınsha sertifikat aldın kirgizilgen. Bar jazıwdı tekseriń."],
+  "Bu voqea uchun XP avval berilgan. Mavjud yozuvni tekshiring.": ["За это событие XP уже начислен. Проверьте существующую запись.", "XP has already been awarded for this event. Check the existing record.", "Bul waqıya ushın XP aldın berilgen. Bar jazıwdı tekseriń."],
+  "Hujjatdagi berilgan sanani kiriting.": ["Введите дату выдачи, указанную в документе.", "Enter the issue date shown on the document.", "Hújjettegi berilgen sánesin kirgiziń."],
+  "Loyiha": ["Проект", "Project", "Joybar"],
+  "Maktabga yordam": ["Помощь школе", "Service to the school", "Mektepke járdem"],
+  "Masalan: loyiha-2026-10-13-01": ["Например: проект-2026-10-13-01", "Example: project-2026-10-13-01", "Mısalı: joybar-2026-10-13-01"],
+  "Mukofot sababi": ["Основание награды", "Reason for the award", "Sıylıq sebebi"],
+  "Mukofot sababini tanlang, tadbir yoki ishning yagona raqamini va batafsil izohini kiriting. Sertifikat uchun Sertifikatlar bo‘limidan foydalaning.": ["Выберите основание награды, укажите уникальный номер мероприятия или работы и подробное пояснение. Для сертификатов используйте раздел Сертификаты.", "Choose the award reason and enter a unique event or work reference with a detailed explanation. Use Certificates for certificate awards.", "Sıylıq sebebin tańlań, ilaj yamasa jumıstıń birden-bir nomerin hám tolıq túsindirmesin kirgiziń. Sertifikat ushın Sertifikatlar bóliminen paydalanıń."],
+  "Musobaqadagi faollik": ["Активность на соревновании", "Participation in a competition", "Jarısıstaǵı belsendilik"],
+  "Ro‘yxatni qayta olish muddati tugagan. Parollar qayta almashtirilmadi. Yangi ro‘yxat kerak bo‘lsa, yangi amalni alohida boshlang.": ["Срок повторного получения списка истёк. Пароли не изменены повторно. Для нового списка отдельно начните новую операцию.", "The recovery window has expired. Passwords were not reset again. Start a new operation explicitly if you need a new list.", "Dizimdi qayta alıw múddeti pitken. Parollar qayta ózgertilmedi. Jańa dizim kerek bolsa, jańa ámeldi bólek baslań."],
+  "Sertifikat uchun XP faqat Sertifikatlar bo‘limida beriladi. Bu yerda aniq tadbir yoki bajarilgan ishni ko‘rsating.": ["XP за сертификат начисляется только в разделе Сертификаты. Здесь укажите конкретное мероприятие или выполненную работу.", "Certificate XP is awarded only through Certificates. Specify a concrete event or completed work here.", "Sertifikat ushın XP tek Sertifikatlar bóliminde beriledi. Bul jerde anıq ilaj yamasa orınlanǵan jumıstı kórsetiń."],
+  "Tadbir yoki ishning yagona raqami (majburiy)": ["Уникальный номер мероприятия или работы (обязательно)", "Unique event or work reference (required)", "Ilaj yamasa jumıstıń birden-bir nomeri (májbúriy)"]
+}

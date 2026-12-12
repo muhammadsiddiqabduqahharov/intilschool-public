@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">INTILSCHOOL ta’lim emblemasi</title>
+  <desc id="desc">Geometrik yulduz, bilim halqasi, ochiq kitob va yuksalish ramzidan tuzilgan original ta’lim emblemasi.</desc>
+  <defs>
+    <linearGradient id="ink" x1="86" y1="70" x2="430" y2="448" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#263563"/>
+      <stop offset="0.55" stop-color="#34478A"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+
+  <g fill="none" stroke="url(#ink)" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Eight-sided institutional frame -->
+    <path stroke-width="16" d="M256 30 326 82l86-2 20 83 50 93-50 93-20 83-86-2-70 52-70-52-86 2-20-83-50-93 50-93 20-83 86 2Z"/>
+    <path stroke-width="9" opacity=".42" d="M256 62 315 106l72-2 17 69 42 83-42 83-17 69-72-2-59 44-59-44-72 2-17-69-42-83 42-83 17-69 72 2Z"/>
+
+    <!-- Knowledge sphere -->
+    <circle cx="256" cy="218" r="126" stroke-width="16"/>
+    <path stroke-width="13" d="M147 218h218M256 93c-48 44-70 84-70 125s22 82 70 125c48-43 70-84 70-125s-22-81-70-125ZM166 147c28 18 58 27 90 27s62-9 90-27M166 289c28-18 58-27 90-27s62 9 90 27"/>
+
+    <!-- Protective leaves / progress -->
+    <path stroke-width="15" d="M105 190c-17 64 5 125 59 166M121 229c24 2 44 13 59 33M117 282c23-3 45 4 65 22M407 190c17 64-5 125-59 166M391 229c-24 2-44 13-59 33M395 282c-23-3-45 4-65 22"/>
+
+    <!-- Open book -->
+    <path fill="#fff" stroke-width="17" d="M112 306c53-8 101 2 144 32 43-30 91-40 144-32v103c-52-8-100 3-144 35-44-32-92-43-144-35Z"/>
+    <path stroke-width="13" d="M256 338v106M135 337c38-2 70 6 96 24M135 370c38-2 70 6 96 24M377 337c-38-2-70 6-96 24M377 370c-38-2-70 6-96 24"/>
+
+    <!-- Central aspiration / pen-flame -->
+    <path fill="#fff" stroke-width="16" d="M256 136c-35 39-52 74-52 105 0 30 23 54 52 54s52-24 52-54c0-31-17-66-52-105Z"/>
+    <path fill="url(#ink)" stroke-width="10" d="M256 187c-17 22-25 40-25 54 0 15 11 27 25 27s25-12 25-27c0-14-8-32-25-54Z"/>
+  </g>
+
+  <!-- Four precise knowledge nodes -->
+  <g fill="#fff" stroke="url(#ink)" stroke-width="12">
+    <circle cx="256" cy="92" r="17"/>
+    <circle cx="382" cy="218" r="17"/>
+    <circle cx="130" cy="218" r="17"/>
+    <circle cx="256" cy="343" r="17"/>
+  </g>
+</svg>
